@@ -143,6 +143,7 @@ code {
   color: #1e293b;
   background: transparent;
   padding: 0;
+  overflow-wrap: anywhere;
 }
 
 .cite, .xref {
