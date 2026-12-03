@@ -102,10 +102,10 @@ p {
 }
 
 .abstract-block {
-  margin-top: 18pt;
-  margin-bottom: 14pt;
-  font-size: 10pt;
-  line-height: 1.47;
+  margin-top: 12pt;
+  margin-bottom: 10pt;
+  font-size: 9.2pt;
+  line-height: 1.38;
   color: #0f172a;
 }
 
@@ -115,11 +115,11 @@ p {
 
 .page1-footnote {
   position: relative;
-  margin-top: 26pt;
-  padding-top: 7pt;
+  margin-top: 14pt;
+  padding-top: 6pt;
   border-top: 0.5pt solid #444444;
-  font-size: 8.2pt;
-  line-height: 1.38;
+  font-size: 8.0pt;
+  line-height: 1.35;
   color: #333333;
 }
 

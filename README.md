@@ -20,8 +20,10 @@ Integrating **AlphaGenome** (1 Mb multi-tissue tracks + 7,368-SNV mutagenesis), 
 
 1. **Poised-promoter, dormant-enhancer state in pancreas (AlphaGenome, Figure 2):** Pancreas/Panc1 poises the upstream *CLDN18.2* promoter (CAGE = 7.56, DNASE = 0.28) while keeping lung *CLDN18.1* silent (RNA = 0.08), yet productive *CLDN18* RNA stays 11.8-fold below stomach because two stomach-specific distal enhancers (E-10.5kb and E+21kb) remain inactive. Mutagenesis resolves a shared *FOXA1/2* + *GATA4/6* + *HNF1* + *KLF5* + *AP-1* motif grammar across all three *CLDN18.2* elements.
 2. **Five lung-sparing repurposable drug axes (Tahoe-100M, Figures 3–4):** Unbiased MOA enrichment identifies mTOR (*p* = 0.0019), proteasome (*p* = 0.0048), microtubule (*p* = 0.0216), and PI3K/AKT (*p* = 0.0127) inhibitors, alongside ROCK (Hydroxyfasudil *padj* = 7.79×10⁻²⁵; FDA oral Belumosudil cross-line in KATO III and PANC-1), HIF-2α (Belzutifan cross-line in KATO III and PANC-1), and translation (4EGI-1, Harringtonine) inhibitors—all with zero prior *CLDN18.2* clinical trials—while recovering the published benchmark irinotecan (PMID: 42133042). Across 1,290 KATO III tests, *CLDN18* induction correlates with *FOXA2* (*p* = 2.53×10⁻¹²), *HNF1B* (*p* = 2.32×10⁻¹¹), *JUN* (*p* = 8.51×10⁻¹⁰), *GATA6* (*p* = 3.43×10⁻⁴), and *KLF5* (*p* = 2.68×10⁻³).
-3. **Purity-controlled human tumor biomarker and lung protection (TCGA, *n* = 1,099, Figure 5):** A four-factor GI score (*GATA4+GATA6+HNF1B+FOXA2*) predicts *CLDN18* even after controlling for epithelial purity (*EPCAM/KRT8/KRT18/KRT19*): PAAD purity-adjusted *ρ* = +0.533 (*p* = 2.19×10⁻¹⁴), STAD *ρ* = +0.494 (*p* = 1.01×10⁻²⁶), while lung *NKX2-1* correlates exclusively in LUAD (*p* = 2.59×10⁻³). Roughly **24.9% of PAAD** and **28.2% of STAD** patients are *CLDN18*-low yet GI-TF-poised. Gastric *ROCK2* anti-correlates independently of purity (*ρ* = -0.203, *p* = 3.43×10⁻⁵), lung *EPAS1* correlates positively with *CLDN18* (*ρ* = +0.255, *p* = 5.32×10⁻⁹; opposite sign to PAAD), and HM450 DNA methylation forms a purity-independent epigenetic gate (PAAD *ρ* = -0.692; STAD *ρ* = -0.647).
-4. **CellGemma (`google/cellgemma-e4b`) benchmark (Figure 6):** Direct *CLDN18* prediction yields 0/600 hits (ROC-AUC = 0.500) because *CLDN18* ranks `#6,457` out of 19,593 genes even in KATO III, outside CellGemma's top-1,000 `Source:` input cutoff. However, global predicted `top15_up` signatures recover exact wet-lab mechanism twins zero-shot for three unseen FDA analogs: Omacetaxine–Harringtonine (rank 1/59, 100th pct), Inavolisib–Alpelisib (4/59, 94.8th pct), and Netarsudil–Hydroxyfasudil (5/59, 93.1st pct).
+3. **Isoform-resolved human tumor specificity & external proteomic validation (TCGA + UCSC Xena TOIL + CPTAC-PDAC, Figures 5–6):**
+   - **UCSC Xena TOIL (*n* = 1,094 TCGA tumors):** 99.56% (PAAD) and 99.44% (STAD) of expressed *CLDN18* transcripts are *CLDN18.2* (Exon 1b), whereas LUAD flips to 99.38% *CLDN18.1* (Exon 1a). After epithelial-purity adjustment (*EPCAM/KRT8/KRT18/KRT19*), our *GI-4* TF score predicts isoform-specific *CLDN18.2* in PAAD (*ρ* = +0.484, *p* = 8.4×10⁻¹²) and STAD (*ρ* = +0.487, *p* = 8.9×10⁻²⁶), gastric *ROCK2* anti-correlates with *CLDN18.2* (*ρ* = -0.166, *p* = 7.6×10⁻⁴), lung *NKX2-1* correlates exclusively with *CLDN18.1* (*p* = 7.3×10⁻⁵; *CLDN18.2* *p* = 0.64), and lung *EPAS1* correlates specifically with *CLDN18.1* (*ρ* = +0.321, *p* = 1.2×10⁻¹³). Roughly **24.9% of PAAD** and **28.2% of STAD** patients are *CLDN18*-low yet GI-TF-poised.
+   - **Independent external CPTAC-PDAC cohort (*n* = 140, *Cell* 2021):** *CLDN18* mRNA strongly predicts mass-spec CLDN18 protein (purity-adjusted *ρ* = +0.873, *p* = 6.6×10⁻⁴⁵), *GI-4* predicts CLDN18 protein (*ρ* = +0.546, *p* = 3.0×10⁻¹²), EPIC methylation replicates against protein (*ρ* = -0.428, *p* = 8.7×10⁻⁶), and *MTOR* remains negatively correlated after purity adjustment (*ρ* = -0.233, *p* = 5.6×10⁻³).
+4. **CellGemma (`google/cellgemma-e4b`) benchmark (Figure 7):** Direct *CLDN18* prediction yields 0/600 hits (ROC-AUC = 0.500) because *CLDN18* ranks `#6,457` out of 19,593 genes even in KATO III, outside CellGemma's top-1,000 `Source:` input cutoff. However, global predicted `top15_up` signatures recover exact wet-lab mechanism twins zero-shot for three unseen FDA analogs: Omacetaxine–Harringtonine (rank 1/59, 100th pct), Inavolisib–Alpelisib (4/59, 94.8th pct), and Netarsudil–Hydroxyfasudil (5/59, 93.1st pct).
 
 ---
 
@@ -78,10 +80,12 @@ uv run python scripts/08a_build_poised_drug_panel.py
 uv run modal run scripts/08b_modal_cellgemma_poised_screen.py
 uv run python scripts/08c_analyze_poised_cellgemma.py
 
-# 4. TCGA-PAAD / TCGA-STAD / TCGA-LUAD validation
+# 4. TCGA-PAAD / TCGA-STAD / TCGA-LUAD, CPTAC-PDAC proteomics & UCSC Xena isoform validation
 uv run python scripts/09_tcga_patient_validation.py
+uv run python scripts/12_external_cptac_validation.py
+uv run python scripts/13_xena_isoform_and_tahoe_audit.py
 
-# 5. Regenerate all six 300-DPI figures and typeset A4 preprint (requires pandoc + Chrome)
+# 5. Regenerate all seven 300-DPI figures and typeset A4 preprint (requires pandoc + Chrome)
 uv run python scripts/10_generate_publication_figures.py
 uv run python scripts/11_build_preprint_pdf_tex.py
 ```

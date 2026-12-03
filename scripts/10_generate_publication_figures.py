@@ -613,9 +613,132 @@ def make_fig5_tcga() -> None:
 
 
 # =============================================================================
-# FIGURE 6: CellGemma Visibility Limit vs. Zero-Shot Analog Twin Matching
+# FIGURE 6: External CPTAC-PDAC Mass-Spec Protein & UCSC Xena Isoform Proof
 # =============================================================================
-def make_fig6_cellgemma() -> None:
+def make_fig6_cptac_and_isoforms() -> None:
+    cptac = pd.read_parquet(DATA_DIR / "cptac_pdac_protein_rna.parquet")
+    tcga = pd.read_parquet(DATA_DIR / "tcga_paad_stad_luad_patients.parquet")
+    iso_corr = pd.read_csv(RESULTS_DIR / "tcga_xena_isoform_correlations.csv")
+
+    fig, axes = plt.subplots(2, 2, figsize=(12.8, 8.6))
+    fig.subplots_adjust(hspace=0.44, wspace=0.38)
+
+    # (a) UCSC Xena TOIL true isoform fraction (CLDN18.2 Exon 1b vs CLDN18.1 Exon 1a)
+    ax = axes[0, 0]
+    panel_tag(ax, "a", x=-0.14, y=1.06)
+    cancers = ["PAAD", "STAD", "LUAD"]
+    clabels = ["TCGA-PAAD\n(n=149 expr.)", "TCGA-STAD\n(n=367 expr.)", "TCGA-LUAD\n(n=330 expr.)"]
+    frac_2, frac_1 = [], []
+    for c in cancers:
+        sub = tcga[(tcga["cancer"] == c) & ((tcga["CLDN18_2_tpm"] + tcga["CLDN18_1_tpm"]) >= 1.0)]
+        f2 = float(sub["CLDN18_2_frac"].median() * 100.0)
+        frac_2.append(f2)
+        frac_1.append(100.0 - f2)
+    y = np.arange(len(cancers))
+    ax.barh(y, frac_2, height=0.52, color=C_CORAL, label="CLDN18.2 (ENST00000343735.8, Exon 1b)")
+    ax.barh(y, frac_1, left=frac_2, height=0.52, color=C_BLUE, label="CLDN18.1 (ENST00000183605.9, Exon 1a)")
+    for i in range(len(cancers)):
+        if frac_2[i] > 15:
+            ax.text(frac_2[i] / 2, y[i], f"{frac_2[i]:.2f}% CLDN18.2", ha="center", va="center", color="white", fontweight="bold", fontsize=8.5)
+        else:
+            ax.text(frac_2[i] + frac_1[i] / 2, y[i], f"{frac_1[i]:.2f}% CLDN18.1", ha="center", va="center", color="white", fontweight="bold", fontsize=8.5)
+    ax.set_yticks(y)
+    ax.set_yticklabels(clabels, fontweight="bold", fontsize=8.3)
+    ax.set_xlim(0, 102)
+    ax.set_ylim(-0.55, 2.95)
+    ax.set_xlabel("Median transcript isoform share (%) in expressed tumors (TPM ≥ 1)")
+    ax.legend(frameon=False, fontsize=7.6, loc="upper left")
+
+    # (b) Isoform-specific purity-adjusted correlations in LUAD vs PAAD/STAD
+    ax = axes[0, 1]
+    panel_tag(ax, "b", x=-0.18, y=1.06)
+    items = [
+        ("PAAD", "CLDN18.2_Exon1b", "gi4_tf_score", "PAAD: GI-4 -> CLDN18.2\n(p=8.4e-12)", C_CORAL),
+        ("STAD", "CLDN18.2_Exon1b", "gi4_tf_score", "STAD: GI-4 -> CLDN18.2\n(p=8.9e-26)", C_VIOLET),
+        ("STAD", "CLDN18.2_Exon1b", "ROCK2_log2", "STAD: ROCK2 -> CLDN18.2\n(p=7.6e-4)", C_VIOLET),
+        ("LUAD", "CLDN18.1_Exon1a", "NKX2-1_log2", "LUAD: NKX2-1 -> CLDN18.1\n(p=7.3e-5)", C_BLUE),
+        ("LUAD", "CLDN18.2_Exon1b", "NKX2-1_log2", "LUAD: NKX2-1 -> CLDN18.2\n(p=0.64, ns)", "#B0BEC5"),
+        ("LUAD", "CLDN18.1_Exon1a", "EPAS1_log2", "LUAD: EPAS1 -> CLDN18.1\n(p=1.2e-13)", C_TEAL),
+    ]
+    vals, lbls, cols = [], [], []
+    for c, iso, feat, lbl, col in items:
+        r = iso_corr[(iso_corr["cancer"] == c) & (iso_corr["isoform"] == iso) & (iso_corr["feature"] == feat)].iloc[0]
+        vals.append(float(r["purity_adj_rho"]))
+        lbls.append(lbl)
+        cols.append(col)
+    y2 = np.arange(len(items))[::-1]
+    ax.barh(y2, vals, height=0.58, color=cols)
+    ax.axvline(0, color=C_DARK, lw=0.8)
+    for yi, v in zip(y2, vals):
+        ax.text(v + (0.015 if v >= 0 else -0.015), yi, f"{v:+.2f}", va="center",
+                ha="left" if v >= 0 else "right", fontsize=8.0, fontweight="bold", color=C_DARK)
+    ax.set_yticks(y2)
+    ax.set_yticklabels(lbls, fontsize=7.6)
+    ax.set_xlim(-0.28, 0.62)
+    ax.set_xlabel("Purity-adjusted partial Spearman ρ (isoform-resolved)")
+    ax.grid(axis="x", alpha=0.4)
+
+    # (c) External CPTAC-PDAC (n=140): CLDN18 RNA vs Mass-Spec CLDN18 Protein
+    ax = axes[1, 0]
+    panel_tag(ax, "c", x=-0.14, y=1.06)
+    sub_c = cptac[["RNA_CLDN18", "PROT_CLDN18", "GI4_RNA"]].dropna()
+    sc = ax.scatter(
+        sub_c["RNA_CLDN18"], sub_c["PROT_CLDN18"],
+        c=sub_c["GI4_RNA"], cmap="coolwarm", vmin=-1.5, vmax=1.5,
+        s=30, alpha=0.88, edgecolors="#334155", lw=0.3,
+    )
+    cbar = fig.colorbar(sc, ax=ax, pad=0.02, shrink=0.86)
+    cbar.set_label("GI-4 TF score (z)", fontsize=7.8)
+    ax.text(0.05, 0.90, "CPTAC-PDAC (n=140)\nPurity-adj ρ = +0.873\np = 6.6×10⁻⁴⁵",
+            transform=ax.transAxes, fontsize=8.0, fontweight="bold", color=C_DARK, va="top",
+            bbox=dict(boxstyle="round,pad=0.32", facecolor="#F8FAFC", edgecolor="#CBD5E1"))
+    ax.set_xlabel("CLDN18 mRNA, log2(RSEM-UQ)")
+    ax.set_ylabel("CLDN18 mass-spec protein abundance")
+    ax.grid(alpha=0.35)
+
+    # (d) External CPTAC-PDAC (n=140): GI-4 TF Score vs Mass-Spec CLDN18 Protein + EPIC Methylation
+    ax = axes[1, 1]
+    panel_tag(ax, "d", x=-0.16, y=1.06)
+    ext = pd.read_csv(RESULTS_DIR / "external_cohort_validation.csv")
+    c_prot = ext[(ext["cohort"] == "CPTAC_PDAC_2021") & (ext["target"] == "CLDN18_MassSpec_Protein")]
+    show = [
+        ("GI4_TF_Score_RNA", "GI-4 TF score (RNA)"),
+        ("GATA6_RNA", "GATA6 (RNA)"),
+        ("FOXA2_RNA", "FOXA2 (RNA)"),
+        ("HNF1B_RNA", "HNF1B (RNA)"),
+        ("GATA6_Protein", "GATA6 (MS protein, n=90)"),
+        ("FOXA2_Protein", "FOXA2 (MS protein, n=90)"),
+        ("NKX2-1_RNA_LungCtrl", "NKX2-1 (lung ctrl, ns)"),
+        ("CLDN18_EPIC_Methylation", "CLDN18 EPIC methylation"),
+    ]
+    p_vals, p_lbls, p_cols, p_txts = [], [], [], []
+    for fkey, flbl in show:
+        r = c_prot[c_prot["feature"] == fkey].iloc[0]
+        rv = float(r["purity_adj_rho"])
+        pv = float(r["purity_adj_p"])
+        p_vals.append(rv)
+        p_lbls.append(flbl)
+        p_cols.append(C_CORAL if (rv > 0 and pv < 0.05) else (C_BLUE if (rv < 0 and pv < 0.05) else "#B0BEC5"))
+        p_txts.append(f"p={pv:.1e}" if pv < 0.001 else f"p={pv:.3f}")
+    y3 = np.arange(len(show))[::-1]
+    ax.barh(y3, p_vals, height=0.58, color=p_cols)
+    ax.axvline(0, color=C_DARK, lw=0.8)
+    for yi, v, pt in zip(y3, p_vals, p_txts):
+        ax.text(v + (0.02 if v >= 0 else -0.02), yi, f"{v:+.2f} ({pt})", va="center",
+                ha="left" if v >= 0 else "right", fontsize=7.4, color=C_DARK)
+    ax.set_yticks(y3)
+    ax.set_yticklabels(p_lbls, fontsize=7.8)
+    ax.set_xlim(-0.96, 0.96)
+    ax.set_xlabel("Purity-adjusted ρ with mass-spec CLDN18 protein (CPTAC-PDAC)")
+    ax.grid(axis="x", alpha=0.4)
+
+    save_fig(fig, "fig6_cptac_and_isoforms.png")
+
+
+# =============================================================================
+# FIGURE 7: CellGemma Visibility Limit vs. Zero-Shot Analog Twin Matching
+# =============================================================================
+def make_fig7_cellgemma() -> None:
     base = pd.read_csv(RESULTS_DIR / "poised_dmso_baselines_summary.csv")
     twins = pd.read_csv(RESULTS_DIR / "cellgemma_unseen_analog_twins.csv")
 
@@ -673,7 +796,7 @@ def make_fig6_cellgemma() -> None:
     ax2.set_xlabel("Transcriptome similarity percentile to exact wet-lab twin (59 drugs)")
     ax2.grid(axis="x", alpha=0.4)
 
-    save_fig(fig, "fig6_cellgemma_audit_and_twins.png")
+    save_fig(fig, "fig7_cellgemma_audit_and_twins.png")
 
 
 def main() -> None:
@@ -682,7 +805,8 @@ def main() -> None:
     make_fig3_wetlab()
     make_fig4_tf_validation()
     make_fig5_tcga()
-    make_fig6_cellgemma()
+    make_fig6_cptac_and_isoforms()
+    make_fig7_cellgemma()
 
 
 if __name__ == "__main__":

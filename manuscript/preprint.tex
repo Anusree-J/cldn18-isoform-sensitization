@@ -102,41 +102,49 @@ Pharmacologically elevating CLDN18.2 could substantially expand
 eligibility, but requires sparing its alternative first-exon isoform,
 CLDN18.1, which is constitutively expressed in healthy lung alveolar
 epithelium from an independent promoter 11.43 kb downstream. Here, we
-integrate four orthogonal public resources---AlphaGenome 1 Mb
-cis-regulatory prediction and 7,368-variant saturation mutagenesis, an
-exhaustive audit of 64,066 single-cell pseudobulk DESeq2 records (5,338
-CLDN18 drug tests) in Tahoe-100M, a controlled 1,436-generation
-benchmark of CellGemma (google/cellgemma-e4b), and multi-omic analysis
-of 1,099 primary human tumors across TCGA-PAAD, TCGA-STAD, and
-TCGA-LUAD---to define the isoform-selective transcriptional architecture
-of CLDN18. AlphaGenome reveals a poised-promoter, dormant-enhancer state
-in pancreas: the upstream CLDN18.2 promoter is transcriptionally poised
-while lung CLDN18.1 remains silent, yet productive RNA stays 11.8-fold
-below stomach because two stomach-specific distal enhancers (E-10.5kb
-and E+21kb) remain dormant. Mutagenesis resolves a shared FOXA1/2 +
-GATA4/6 + HNF1 + KLF5 + AP-1 motif code that validates dynamically
-across 1,290 wet-lab perturbations in KATO III (FOXA2 p = 2.53×10⁻¹²,
-HNF1B p = 2.32×10⁻¹¹, JUN p = 8.51×10⁻¹⁰) and clinically in human tumors
-after controlling for epithelial purity (GI-4 score: PAAD
-purity-adjusted ρ = +0.533, p = 2.19×10⁻¹⁴; STAD purity-adjusted ρ =
-+0.494, p = 1.01×10⁻²⁶), while lung NKX2-1 remains exclusive to LUAD.
-Across Tahoe-100M, unbiased enrichment identifies five lung-sparing
-repurposable axes---PI3K/AKT/mTOR, ROCK1/2, proteasome, HIF-2α, and
-translation inhibitors---all with zero prior CLDN18.2 clinical trials,
-while recovering the published benchmark irinotecan. In TCGA, 24.9\% of
-PAAD and 28.2\% of STAD patients form a CLDN18-low, GI-TF-poised
-subgroup with elevated ROCK2 in gastric tumors (purity-adjusted ρ =
--0.203, p = 3.43×10⁻⁵) and opposite-sign EPAS1 regulation in lung
-(purity-adjusted ρ = +0.255, p = 5.32×10⁻⁹), gated by promoter DNA
-methylation (purity-adjusted ρ = -0.692 in PAAD, -0.647 in STAD).
-Finally, benchmarking CellGemma exposes an input-truncation blind spot
-for low-abundance surface targets (CLDN18 ranks \#6,457 even in KATO
-III; direct ROC-AUC = 0.500) alongside zero-shot transcriptome twin
-recovery for unseen FDA analogs (Omacetaxine--Harringtonine rank 1/59,
-Inavolisib--Alpelisib 4/59, Netarsudil--Hydroxyfasudil 5/59). Together,
-these findings define a mechanistic patient-selection signature and a
-two-week bench protocol to test isoform-selective CLDN18.2
-sensitization.}
+integrate five public multi-omic and modeling resources---AlphaGenome 1
+Mb cis-regulatory prediction and 7,368-variant saturation mutagenesis,
+an exhaustive audit of 64,066 single-cell pseudobulk DESeq2 records
+(5,338 CLDN18 drug tests) in Tahoe-100M, a controlled 1,436-generation
+benchmark of CellGemma (google/cellgemma-e4b), isoform-resolved and
+purity-controlled multi-omics across 1,099 TCGA tumors (PAAD, STAD,
+LUAD; UCSC Xena TOIL), and an independent external proteogenomic cohort
+(CPTAC-PDAC, n = 140)---to define the isoform-selective transcriptional
+architecture of CLDN18. AlphaGenome reveals a poised-promoter,
+dormant-enhancer state in pancreas: the upstream CLDN18.2 promoter is
+transcriptionally poised while lung CLDN18.1 remains silent, yet
+productive RNA stays 11.8-fold below stomach because two
+stomach-specific distal enhancers (E-10.5kb and E+21kb) remain dormant.
+Mutagenesis resolves a shared FOXA1/2 + GATA4/6 + HNF1 + KLF5 + AP-1
+motif code that validates dynamically across 1,290 wet-lab perturbations
+in KATO III (FOXA2 p = 2.53×10⁻¹², HNF1B p = 2.32×10⁻¹¹, JUN p =
+8.51×10⁻¹⁰), independently of cell viability (relative viability ρ =
++0.009, p = 0.76). In human tumors, UCSC Xena isoform quantification
+confirms that 99.56\% of PAAD and 99.44\% of STAD CLDN18 transcripts are
+CLDN18.2 (Exon 1b) whereas LUAD flips to 99.38\% CLDN18.1 (Exon 1a); our
+four-factor GI-4 score predicts isoform-specific CLDN18.2 after
+epithelial-purity adjustment (PAAD ρ = +0.484, p = 8.4×10⁻¹²; STAD ρ =
++0.487, p = 8.9×10⁻²⁶), while lung NKX2-1 correlates exclusively with
+CLDN18.1 (p = 7.3×10⁻⁵; CLDN18.2 p = 0.64). In external CPTAC-PDAC
+tumors, CLDN18 mRNA strongly predicts mass-spectrometry CLDN18 protein
+(purity-adjusted ρ = +0.873, p = 6.6×10⁻⁴⁵), GI-4 predicts CLDN18
+protein (ρ = +0.546, p = 3.0×10⁻¹²), EPIC DNA methylation replicates
+against protein (ρ = -0.428, p = 8.7×10⁻⁶), and MTOR remains negatively
+correlated with CLDN18 after purity adjustment (ρ = -0.233, p =
+5.6×10⁻³). Across Tahoe-100M, unbiased enrichment identifies five
+lung-sparing repurposable axes---PI3K/AKT/mTOR, ROCK1/2, proteasome,
+HIF-2α, and translation inhibitors---all with zero prior CLDN18.2
+clinical trials, corroborated in human tumors by purity-independent
+gastric ROCK2 anti-correlation with CLDN18.2 (p = 7.6×10⁻⁴) and
+opposite-sign lung EPAS1 association specifically with CLDN18.1 (ρ =
++0.321, p = 1.2×10⁻¹³). Finally, benchmarking CellGemma exposes an
+input-truncation blind spot for low-abundance targets (CLDN18 ranks
+\#6,457 even in KATO III; direct ROC-AUC = 0.500) alongside zero-shot
+transcriptome twin recovery for unseen FDA analogs
+(Omacetaxine--Harringtonine 1/59, Inavolisib--Alpelisib 4/59,
+Netarsudil--Hydroxyfasudil 5/59). Together, these findings define a
+validated patient-selection signature and a two-week bench protocol for
+isoform-selective CLDN18.2 sensitization.}
 
 \emph{Preclinical computational research; not intended for clinical use
 or patient management. All analysis code, processed tables, and figure
@@ -417,13 +425,31 @@ axes (Figure 3b, Table 2):
 As an independent positive benchmark, the same unbiased screen recovered
 irinotecan (KATO III plate 13, 0.5 µM: +1.35 log₂FC, \emph{padj} = 4.5 ×
 10⁻¹⁰, \emph{n} = 2,652 cells), matching the recent experimental report
-by Takiguchi et al.~{[}11{]}. Two red-team controls refined
-translational guidance: Mebendazole was excluded as a pan-GI candidate
-despite induction in Hs 766T (+2.15, \emph{padj} = 2.0 × 10⁻⁵) because
-it significantly repressed \emph{CLDN18} in KATO III (-0.93, \emph{padj}
-= 0.0022), and Harringtonine exhibited a strict sub-micromolar
-activation window (0.5 µM induction reversing to -2.50 at 5.0 µM due to
-global translational arrest).
+by Takiguchi et al.~{[}11{]}. To guard against cell-death artifacts and
+single-plate noise, we conducted a systematic viability and cross-plate
+replicate audit across all 16 lead compounds
+(\texttt{results/tahoe\_cross\_plate\_replicate\_audit.csv}). Across all
+1,290 KATO III perturbations (\emph{n} ≥ 200 cells), \emph{CLDN18}
+log₂FC showed zero correlation with relative cell survival
+(\emph{n}\_trt / \emph{n}\_ctrl: Spearman \emph{ρ} = +0.0086, \emph{p} =
+0.76), ruling out non-specific cytotoxicity as a global driver.
+Multi-plate replication was strongest for bortezomib (3/3 KATO III
+plates/doses, median log₂FC +1.25, 0 down-hits, A549 -0.13), 4EGI-1 (2/3
+KATO III plates, median +1.24, A549 -0.40), hydroxyfasudil (2/3 KATO III
+plates, median +0.66, A549 +0.05), alpelisib (2/3 KATO III plates), and
+vincristine (2/3 KATO III plates, A549 -2.11), while ipatasertib,
+sapanisertib, belzutifan, and belumosudil (mesylate) each replicated
+across two distinct GI cell lines with zero significant lung inductions.
+The same audit flagged four transparent caveats: (i) Mebendazole was
+excluded due to opposite-sign divergence between Hs 766T (+2.15) and
+KATO III (-0.93, \emph{padj} = 0.0022); (ii) Harringtonine reversed to
+-2.50 at 5.0 µM due to translational shutdown; (iii) Ixazomib showed a
+positive trend in A549 (median +1.45, \emph{padj} = 0.062), nominating
+bortezomib as the cleaner lung-sparing proteasome lead; and (iv)
+salt/plate variability was observed for belumosudil (mesylate salt
+active in KATO III and PANC-1 vs.~free base median +0.20,
+non-significant) and irinotecan (hydrochloride active on plate 13
+vs.~free base -0.57 on plate 2).
 
 Across all 1,290 independent perturbation tests in KATO III (\emph{n} ≥
 200 cells), wet-lab \emph{CLDN18} log₂FC correlated strongly with the
@@ -714,10 +740,92 @@ and purity-independent ROCK2 elevation in gastric cancer (*).
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
-\subsubsection{\texorpdfstring{2.4 Controlled Benchmark of CellGemma
+\subsubsection{2.4 Isoform-Resolved Human Tumor Proof (UCSC Xena TOIL)
+and External Protein Validation
+(CPTAC-PDAC)}\label{isoform-resolved-human-tumor-proof-ucsc-xena-toil-and-external-protein-validation-cptac-pdac}
+
+To directly test whether our TCGA findings reflect true \emph{CLDN18.2}
+(Exon 1b) versus \emph{CLDN18.1} (Exon 1a) expression---and whether
+transcriptional biomarkers translate to actual CLDN18 protein in an
+independent patient cohort---we integrated UCSC Xena TOIL
+transcript-level TPM (\texttt{ENST00000343735.8}
+vs.~\texttt{ENST00000183605.9}) across 1,094 matched TCGA tumors {[}13,
+14{]} with mass-spectrometry proteomics, RNA-seq, and EPIC DNA
+methylation from the independent CPTAC-PDAC cohort (\emph{n} = 140
+primary pancreatic tumors) {[}15{]} (Figure 6).
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Isoform specificity in human primary tumors (UCSC Xena TOIL):}
+  Among expressed tumors (combined \emph{CLDN18} TPM ≥ 1),
+  \textbf{99.56\%} of transcripts in TCGA-PAAD (median \emph{CLDN18.2}
+  56.02 vs.~\emph{CLDN18.1} 0.28 TPM; 96.0\% of tumors \textgreater90\%
+  \emph{CLDN18.2}-dominant; 0.0\% \emph{CLDN18.1}-dominant) and
+  \textbf{99.44\%} in TCGA-STAD (median 79.73 vs.~0.41 TPM; 97.3\%
+  \textgreater90\% \emph{CLDN18.2}-dominant; 0.0\%
+  \emph{CLDN18.1}-dominant) were \emph{CLDN18.2} (Figure 6a).
+  Conversely, TCGA-LUAD flipped to \textbf{99.38\% \emph{CLDN18.1}}
+  (median \emph{CLDN18.1} 3.10 vs.~\emph{CLDN18.2} 0.04 TPM). Testing
+  purity-adjusted correlations directly on the resolved isoforms
+  confirmed that \emph{GI-4} predicts \emph{CLDN18.2} Exon 1b in PAAD
+  (\emph{ρ} = +0.484, \emph{p} = 8.4 × 10⁻¹²) and STAD (\emph{ρ} =
+  +0.487, \emph{p} = 8.9 × 10⁻²⁶), gastric \emph{ROCK2} anti-correlates
+  specifically with \emph{CLDN18.2} (\emph{ρ} = -0.166, \emph{p} = 7.6 ×
+  10⁻⁴), and lung \emph{NKX2-1} correlates \textbf{exclusively with
+  \emph{CLDN18.1} Exon 1a} (\emph{ρ} = +0.175, \emph{p} = 7.3 × 10⁻⁵)
+  while remaining null for \emph{CLDN18.2} even within the same lung
+  tumors (\emph{ρ} = -0.021, \emph{p} = 0.64) (Figure 6b). Strikingly,
+  lung \emph{EPAS1} (HIF-2α) correlated nearly three-fold more strongly
+  with lung \emph{CLDN18.1} (purity-adjusted \emph{ρ} = +0.321, \emph{p}
+  = 1.20 × 10⁻¹³) than with \emph{CLDN18.2} (\emph{ρ} = +0.110),
+  providing isoform-specific human evidence for belzutifan's
+  lung-sparing profile.
+\item
+  \textbf{Independent external proteomic validation (CPTAC-PDAC,
+  \emph{n} = 140):} In the higher-purity CPTAC-PDAC cohort {[}15{]},
+  \emph{CLDN18} mRNA correlated tightly with mass-spectrometry CLDN18
+  protein abundance (purity-adjusted \emph{ρ} = +0.873, \emph{p} = 6.61
+  × 10⁻⁴⁵), confirming direct mRNA-to-protein translation in human
+  pancreatic cancer (Figure 6c). Our \emph{GI-4} TF score strongly
+  predicted \textbf{mass-spectrometry CLDN18 protein} (purity-adjusted
+  \emph{ρ} = +0.546, \emph{p} = 3.00 × 10⁻¹²; vs.~RNA \emph{ρ} = +0.632,
+  \emph{p} = 5.54 × 10⁻¹⁷), reinforced directly at the protein level by
+  mass-spec GATA6 (\emph{n} = 90, \emph{ρ} = +0.269, \emph{p} = 0.010)
+  and FOXA2 (\emph{n} = 90, \emph{ρ} = +0.266, \emph{p} = 0.011), while
+  lung \emph{NKX2-1} remained completely null (\emph{ρ} = -0.019,
+  \emph{p} = 0.83) (Figure 6d). EPIC promoter methylation replicated
+  against mass-spec CLDN18 protein (\emph{n} = 100, purity-adjusted
+  \emph{ρ} = -0.428, \emph{p} = 8.73 × 10⁻⁶). Importantly, in this
+  higher-purity cohort, \emph{MTOR} mRNA retained a statistically
+  significant negative correlation with \emph{CLDN18} even after purity
+  adjustment (\emph{ρ} = -0.233, \emph{p} = 5.64 × 10⁻³; protein trend
+  \emph{ρ} = -0.139, \emph{p} = 0.10), resolving the bulk stromal
+  attenuation observed in TCGA-PAAD.
+\end{enumerate}
+
+\pandocbounded{\includegraphics[keepaspectratio,alt={Figure 6}]{../results/fig6_cptac_and_isoforms.png}}
+Figure 6 \textbar{} Isoform-resolved human tumor specificity (UCSC Xena
+TOIL) and external proteomic validation (CPTAC-PDAC). (a) Median
+transcript isoform share across expressed TCGA tumors (TPM ≥ 1),
+demonstrating 99.56\% (PAAD) and 99.44\% (STAD) CLDN18.2 Exon 1b
+dominance versus 99.38\% CLDN18.1 Exon 1a dominance in lung LUAD. (b)
+Purity-adjusted partial Spearman correlations directly on resolved
+isoforms, confirming GI-4 and ROCK2 associations with CLDN18.2 alongside
+lung-exclusive NKX2-1 and EPAS1 associations specifically with CLDN18.1
+(p = 1.2 × 10⁻¹³). (c) External CPTAC-PDAC cohort (n = 140) showing
+tight mRNA-to-mass-spec CLDN18 protein coupling (purity-adjusted ρ =
++0.873, p = 6.6 × 10⁻⁴⁵), colored by GI-4 TF score. (d) Purity-adjusted
+correlations with mass-spec CLDN18 protein in CPTAC-PDAC validating GI-4
+RNA, GATA6/FOXA2 protein, null NKX2-1, and EPIC DNA methylation.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsubsection{\texorpdfstring{2.5 Controlled Benchmark of CellGemma
 (\texttt{google/cellgemma-e4b}): Visibility Limit vs.~Zero-Shot Analog
 Twin
-Matching}{2.4 Controlled Benchmark of CellGemma (google/cellgemma-e4b): Visibility Limit vs.~Zero-Shot Analog Twin Matching}}\label{controlled-benchmark-of-cellgemma-googlecellgemma-e4b-visibility-limit-vs.-zero-shot-analog-twin-matching}
+Matching}{2.5 Controlled Benchmark of CellGemma (google/cellgemma-e4b): Visibility Limit vs.~Zero-Shot Analog Twin Matching}}\label{controlled-benchmark-of-cellgemma-googlecellgemma-e4b-visibility-limit-vs.-zero-shot-analog-twin-matching}
 
 Wang et al.~{[}7{]} recently showed that CellGemma can prioritize
 small-molecule modulators of surface \emph{GPNMB} to enhance CAR T cell
@@ -731,10 +839,10 @@ baselines (836 generations); and (ii) a calibrated 60-drug panel (12
 Tahoe wet-lab positive benchmarks, 8 wet-lab negative controls, 10
 mechanism-matched FDA analogs, and 30 broad unseen FDA drugs) across
 four poised GI lines (KATO III, Hs 766T, Panc 03.27, CFPAC-1) plus A549
-at 0.5 µM (600 generations) (Figure 6).
+at 0.5 µM (600 generations) (Figure 7).
 
 This controlled evaluation uncovered a sharp architectural boundary
-condition (Figure 6a). Even in KATO III---the highest
+condition (Figure 7a). Even in KATO III---the highest
 \emph{CLDN18}-expressing line in Tahoe-100M (DESeq2 baseMean =
 56.3)---\emph{CLDN18} ranked \texttt{\#6,457} out of 19,593 genes in
 CellGemma's normalized DMSO baseline (\texttt{\#9,893} in Hs 766T,
@@ -757,7 +865,7 @@ Consistent with this interpretation, evaluating CellGemma's global
 predicted perturbation signatures (\texttt{top15\_up} Jaccard similarity
 across GI lines) revealed strong zero-shot generalization from chemical
 SMILES to exact wet-lab mechanism twins for three brand-new FDA drugs
-absent from Tahoe-100M (Figure 6b): \textbf{Omacetaxine Mepesuccinate}
+absent from Tahoe-100M (Figure 7b): \textbf{Omacetaxine Mepesuccinate}
 matched its translation-inhibitor twin Harringtonine at \textbf{rank
 1/59 (100.0th percentile)} while ranking \texttt{\#1} overall on GI core
 TF activation; \textbf{Inavolisib} (FDA-approved PI3Kα inhibitor, Oct
@@ -766,8 +874,8 @@ TF activation; \textbf{Inavolisib} (FDA-approved PI3Kα inhibitor, Oct
 (FDA-approved ROCK1/2 inhibitor) matched Hydroxyfasudil at \textbf{rank
 5/59 (93.1st percentile, \emph{J} = 0.44, 37 shared genes)}.
 
-\pandocbounded{\includegraphics[keepaspectratio,alt={Figure 6}]{../results/fig6_cellgemma_audit_and_twins.png}}
-Figure 6 \textbar{} Controlled benchmark of CellGemma
+\pandocbounded{\includegraphics[keepaspectratio,alt={Figure 7}]{../results/fig7_cellgemma_audit_and_twins.png}}
+Figure 7 \textbar{} Controlled benchmark of CellGemma
 (google/cellgemma-e4b) on poised CLDN18 baselines. (a) Baseline CLDN18
 abundance rank in Tahoe-100M DMSO pseudobulks (out of 19,593 genes)
 relative to CellGemma's top-1,000 Source: prompt cutoff (dashed red
@@ -809,38 +917,39 @@ gates required next:
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Isoform resolution:} 3'-end scRNA-seq (Tahoe-100M) and bulk
-  gene-level RSEM (TCGA) measure aggregate \emph{CLDN18} transcripts
-  rather than directly separating Exon 1b (\emph{CLDN18.2}) from Exon 1a
-  (\emph{CLDN18.1}). Although AlphaGenome chromatin maps, lung A549
-  counter-screening, and \emph{NKX2-1} orthogonality support
-  \emph{CLDN18.2} specificity, exon-junction RT-qPCR is the mandatory
-  first bench assay.
+  \textbf{Drug-induced isoform resolution:} While UCSC Xena TOIL
+  confirms \textgreater99.4\% \emph{CLDN18.2} isoform specificity in
+  baseline human PAAD/STAD tumors, 3'-end scRNA-seq in Tahoe-100M still
+  measures aggregate \emph{CLDN18} after drug treatment; exon-junction
+  RT-qPCR (Exon 1b vs.~Exon 1a) remains the mandatory first bench gate
+  to confirm that pharmacological induction preserves \emph{CLDN18.2}
+  selectivity.
 \item
-  \textbf{mRNA-to-membrane translation:} Transcriptional upregulation
-  does not guarantee folded ECL1 display at the plasma membrane or
-  improved antibody-dependent cellular cytotoxicity (ADCC); live-cell
-  zolbetuximab flow cytometry and PBMC ADCC killing assays are required.
+  \textbf{Plasma-membrane display and functional killing:} Although
+  CPTAC-PDAC confirms tight baseline mRNA-to-protein translation
+  (\emph{ρ} = +0.873), acute drug-induced mRNA upregulation must still
+  be verified for folded ECL1 display at the plasma membrane by
+  live-cell zolbetuximab flow cytometry and PBMC ADCC killing assays.
 \item
   \textbf{Alveolar safety model:} A549 is a lung adenocarcinoma cell
   line and imperfectly approximates primary healthy human alveolar type
   I/II pneumocytes; confirmatory hits must be counter-screened in
   primary human alveolar epithelial cells.
 \item
-  \textbf{Tumor purity in bulk TCGA-PAAD:} Explicit epithelial-purity
-  adjustment demonstrated that while \emph{GI-4} TFs (\emph{ρ} = +0.533,
-  \emph{p} = 2.2 × 10⁻¹⁴), gastric \emph{ROCK2} (\emph{ρ} = -0.203,
-  \emph{p} = 3.4 × 10⁻⁵), lung \emph{EPAS1} (\emph{ρ} = +0.255, \emph{p}
-  = 5.3 × 10⁻⁹), and promoter DNA methylation (\emph{ρ} = -0.692) are
-  tumor-intrinsic, bulk PAAD \emph{EPAS1} and \emph{MTOR} correlations
-  partially reflect stromal admixture. Single-cell or laser-capture
-  microdissected PDAC cohorts---and our pure cell-line wet-lab
-  assay---are therefore essential to isolate tumor-intrinsic signaling
-  in pancreas.
+  \textbf{Formulation and stromal context:} Cross-plate auditing
+  revealed salt/plate sensitivity for belumosudil and irinotecan and an
+  A549 trend for ixazomib, while TCGA-PAAD vs.~CPTAC-PDAC comparison
+  showed that bulk \emph{MTOR} anti-correlation strengthens in
+  higher-purity microdissected PDAC (\emph{ρ} = -0.233, \emph{p} = 5.6 ×
+  10⁻³) whereas bulk PAAD \emph{EPAS1} reflects partial stromal
+  contribution. Pure tumor cell-line perturbation and primary organoid
+  models are therefore needed to isolate tumor-intrinsic signaling in
+  pancreas.
 \item
   \textbf{Promoter DNA methylation gate:} Because 81.7\%--84.1\% of
   poised \emph{CLDN18}-low TCGA tumors carry promoter hypermethylation
-  (\emph{β} ≥ 0.85), single-agent pathway inhibitors should be
+  (\emph{β} ≥ 0.85)---replicated against CLDN18 protein in CPTAC-PDAC
+  (\emph{ρ} = -0.428)---single-agent pathway inhibitors should be
   benchmarked in parallel with and without a low-dose hypomethylating
   pre-pulse (100 nM azacitidine or decitabine) as specified in
   \texttt{docs/wetlab\_validation\_protocol.md}.
@@ -922,21 +1031,37 @@ via Benjamini-Hochberg FDR, and epithelial-purity adjustment via partial
 Spearman correlation residualized on the standardized mean of
 \emph{EPCAM}, \emph{KRT8}, \emph{KRT18}, and \emph{KRT19}.
 
+\subsubsection{4.6 External CPTAC-PDAC Proteomics and UCSC Xena Isoform
+Quantification}\label{external-cptac-pdac-proteomics-and-ucsc-xena-isoform-quantification}
+
+External human proteogenomic validation queried
+\texttt{paad\_cptac\_2021} (\emph{n} = 140 tumors; log₂ RSEM-UQ mRNA,
+mass-spectrometry protein abundance ratios, and EPIC DNA methylation)
+from cBioPortal (\texttt{scripts/12\_external\_cptac\_validation.py})
+{[}15{]}. Transcript-level isoform TPM for \emph{CLDN18.2}
+(\texttt{ENST00000343735.8}) and \emph{CLDN18.1}
+(\texttt{ENST00000183605.9}) across 1,094 matched TCGA tumors was
+queried from the UCSC Xena TOIL recompute hub
+(\texttt{TcgaTargetGtex\_rsem\_isoform\_tpm};
+\texttt{scripts/13\_xena\_isoform\_and\_tahoe\_audit.py}) {[}13, 14{]}.
+
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
 \subsection{5. Data and Code
 Availability}\label{data-and-code-availability}
 
-All scripts, curated compound panels, TCGA tables, purity-adjusted
-statistics, and figure-generation code are openly available under the
-MIT License (\texttt{scripts/01}--\texttt{scripts/11}). Primary data and
-models are publicly accessible from AlphaGenome
+All scripts, curated compound panels, TCGA and CPTAC tables, UCSC Xena
+isoform analyses, Tahoe cross-plate replicate audits, and
+figure-generation code are openly available under the MIT License
+(\texttt{scripts/01}--\texttt{scripts/13}; archived at Zenodo DOI
+\texttt{10.5281/zenodo.24771650}). Primary data and models are publicly
+accessible from AlphaGenome
 (\texttt{deepmind.google/science/alphagenome}), CellGemma
 (\texttt{huggingface.co/google/cellgemma-e4b}, Apache 2.0), Tahoe-100M
 (\texttt{huggingface.co/datasets/tahoebio/Tahoe-100M}, CC0-1.0), TCGA
-via cBioPortal (\texttt{cbioportal.org}), Ensembl
-(\texttt{ensembl.org}), GTEx (\texttt{gtexportal.org}), and ChEMBL
-(\texttt{ebi.ac.uk/chembl}).
+and CPTAC via cBioPortal (\texttt{cbioportal.org}), UCSC Xena TOIL
+(\texttt{toil.xenahubs.net}), Ensembl (\texttt{ensembl.org}), GTEx
+(\texttt{gtexportal.org}), and ChEMBL (\texttt{ebi.ac.uk/chembl}).
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
@@ -994,15 +1119,29 @@ via cBioPortal (\texttt{cbioportal.org}), Ensembl
   \emph{Cancer Discov}. 2012;2:401--404.
   doi:10.1158/2159-8290.CD-12-0095 (PMID: 22588877).
 \item
-  Takiguchi C, et al.~Chemotherapy-induced cell cycle arrest is
-  associated with increased claudin-18 isoform 2 expression and enhanced
-  zolbetuximab-mediated cytotoxicity in gastric cancer. \emph{J
-  Gastroenterol}. 2026. doi:10.1007/s00535-026-02443-z (PMID: 42133042).
+  Takiguchi C, Nakajima S, Matsuida H, et al.~Chemotherapy-induced cell
+  cycle arrest is associated with increased claudin-18 isoform 2
+  expression and enhanced zolbetuximab-mediated cytotoxicity in gastric
+  cancer. \emph{J Gastroenterol}. 2026;61:1269--1283.
+  doi:10.1007/s00535-026-02443-z (PMID: 42133042).
 \item
   Moffitt RA, Marayati R, Flate EL, et al.~Virtual microdissection
   identifies distinct tumor- and stroma-specific subtypes of pancreatic
   ductal adenocarcinoma. \emph{Nat Genet}. 2015;47:1168--1178.
   doi:10.1038/ng.3398 (PMID: 26343385).
+\item
+  Vivian J, Rao AA, Nothaft FA, et al.~Toil enables reproducible, open
+  source, big biomedical data analyses. \emph{Nat Biotechnol}.
+  2017;35:314--316. doi:10.1038/nbt.3772 (PMID: 28398314).
+\item
+  Goldman MJ, Craft B, Hastie M, et al.~Visualizing and interpreting
+  cancer genomics data via the Xena platform. \emph{Nat Biotechnol}.
+  2020;38:675--678. doi:10.1038/s41587-020-0546-8 (PMID: 32444850).
+\item
+  Cao L, Huang C, Cui Zhou D, et al.~Proteogenomic characterization of
+  pancreatic ductal adenocarcinoma. \emph{Cell}.
+  2021;184:5031--5052.e26. doi:10.1016/j.cell.2021.08.023 (PMID:
+  34534465).
 \end{enumerate}
 
 \end{document}

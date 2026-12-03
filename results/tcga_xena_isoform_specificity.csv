@@ -1,0 +1,4 @@
+cancer,n_matched,n_expressed_ge1tpm,med_CLDN18_2_tpm,med_CLDN18_1_tpm,mean_CLDN18_2_tpm,mean_CLDN18_1_tpm,med_CLDN18_2_frac_expressed,pct_CLDN18_2_dominant_gt90,pct_CLDN18_1_dominant_gt90
+PAAD,177,149,56.024,0.28,152.62,0.59,99.56,96.0,0.0
+STAD,410,367,79.727,0.41,237.64,2.11,99.44,97.3,0.0
+LUAD,507,330,0.04,3.101,17.06,14.72,0.62,6.4,77.9
