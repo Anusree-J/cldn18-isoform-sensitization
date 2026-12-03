@@ -1,0 +1,138 @@
+[
+  {
+    "pmid": "40460847",
+    "title": "Claudin-18 isoform 2-specific CAR T-cell therapy (satri-cel) versus treatment of physician's choice for previously treated advanced gastric or gastro-oesophageal junction cancer (CT041-ST-01): a randomised, open-label, phase 2 trial.",
+    "authors": [
+      "Qi C",
+      "Liu C",
+      "Peng Z",
+      "Zhang Y",
+      "Wei J",
+      "Qiu W",
+      "Zhang X",
+      "Pan H",
+      "Niu Z",
+      "Qiu M",
+      "Qin Y",
+      "Fang W",
+      "Ye F",
+      "Li N",
+      "Liu T",
+      "Liu A",
+      "Zhang X",
+      "Hu C",
+      "Zhang J",
+      "Cui J",
+      "Lin X",
+      "Wang S",
+      "Zhang J",
+      "Lin T",
+      "Qu X",
+      "Yuan X",
+      "Gong J",
+      "Li J",
+      "Gao W",
+      "Gai L",
+      "Wang Y",
+      "Yuan D",
+      "Li Z",
+      "Shen L"
+    ],
+    "journal": "Lancet (London, England)",
+    "pubdate": "2025 Jun 07",
+    "doi": "10.1016/S0140-6736(25)00860-8",
+    "abstract": "BACKGROUND: Claudin-18 isoform 2 (CLDN18.2) has emerged as a promising therapeutic target in gastric or gastro-oesophageal junction cancer. Satricabtagene autoleucel (satri-cel; also known as CT041), an autologous CLDN18.2-specific chimeric antigen receptor (CAR) T-cell therapy, showed encouraging activity in previously treated patients with advanced gastric or gastro-oesophageal junction cancer in phase 1 clinical trials. In this Article, we report the primary results from the phase 2 pivotal trial (CT041-ST-01) investigating the efficacy and safety of satri-cel for gastric or gastro-oesophageal junction cancer.\nMETHODS: In this open-label, multicentre, randomised controlled trial conducted in China, patients with CLDN18.2-positive (immunohistochemistry expression intensity \u22652+ and positive tumour cells \u226540%) advanced gastric or gastro-oesophageal junction cancer, who were refractory to at least two previous lines of treatment, were randomly allocated (2:1) to receive satri-cel or treatment of physician's choice (TPC). In the satri-cel group, satri-cel was infused up to three times at a dose of 250\u2008\u00d7\u2008106 cells. For the TPC group, one of the standard-of-care drugs (nivolumab, paclitaxel, docetaxel, irinotecan, or rivoceranib [apatinib]) was given, per the physician's decision. Those who had disease progression or drug intolerance in the TPC group could receive subsequent satri-cel, if eligible. The primary endpoint was progression-free survival, assessed by an independent review committee, in the intention-to-treat population. This study is registered with ClinicalTrials.gov (NCT04581473), and is closed to new patients.\nFINDINGS: Between March 22, 2022, and July 29, 2024, 266 patients were screened, of whom 156 were randomly allocated to the satri-cel group (n=104) or TPC group (n=52). 88 (85%) patients in the satri-cel group and 48 (92%) patients in the TPC group received study drug. In the satri-cel group, 28 (27%) patients had previously received three or more lines of treatment and 72 (69%) patients had peritoneal metastasis. In the TPC group, ten (19%) patients had previously received three or more lines of treatment and 31 (60%) patients had peritoneal metastasis. The median follow-up time for progression-free survival was 9\u00b707 months (95% CI 6\u00b721-13\u00b701) in the satri-cel group and 3\u00b745 months (2\u00b789-not estimable) in the TPC group, based on the reverse Kaplan-Meier method. In the intention-to-treat population, median progression-free survival was 3\u00b725 months (95% CI 2\u00b786-4\u00b753) in the satri-cel group and 1\u00b777 months (1\u00b761-2\u00b704) in the TPC group (hazard ratio 0\u00b737 [95% CI 0\u00b724-0\u00b756]; one-sided log-rank p<0\u00b70001). In the safety analysis set (all patients who received at least one dose of study drug), grade 3 or higher treatment-emergent adverse events occurred in 87 (99%) of 88 patients in the satri-cel group and 30 (63%) of 48 patients in the TPC group. The most common grade 3 or worse treatment-emergent adverse events related to treatment were decreased lymphocyte count (86 [98%] of 88 patients), decreased white blood cell count (68 [77%] patients), and decreased neutrophil count (58 [66%] patients) in the satri-cel group. Cytokine release syndrome occurred in 84 (95%) of 88 patients in the satri-cel group.\nINTERPRETATION: This is the first randomised controlled trial of CAR T-cell therapy in solid tumours globally. Satri-cel treatment resulted in a significant improvement in progression-free survival, with a manageable safety profile. These results support satri-cel as a new third-line treatment for advanced gastric or gastro-oesophageal junction cancer patients.\nFUNDING: CARsgen Therapeutics."
+  },
+  {
+    "pmid": "40853034",
+    "title": "Pharmacotherapy for previously treated gastric cancer patients: current options and future developments.",
+    "authors": [
+      "Sato S",
+      "Nakayama I",
+      "Shitara K"
+    ],
+    "journal": "Expert review of clinical pharmacology",
+    "pubdate": "2025 Aug",
+    "doi": "10.1080/17512433.2025.2551748",
+    "abstract": "INTRODUCTION: Several clinical trials have demonstrated that chemotherapy contributes to prolonged survival in patients with previously treated advanced gastric cancer (AGC).\nAREAS COVERED: Currently, cytotoxic agents with established efficacy for previously treated AGC include paclitaxel (PTX), irinotecan (IRI), and trifluridine/tipiracil (FTD/TPI), while the anti-vascular endothelial growth factor(VEGF) agent ramucirumab (RAM) has also shown efficacy. Pembrolizumab is indicated for AGC with microsatellite instability-high (MSI-H) or high tumor mutational burden (TMB). For human epidermal growth factor receptor 2 (HER2)-positive previously treated AGC, trastuzumab deruxtecan (T-DXd) has emerged as the first molecular targeted therapy. Additionally, claudin-18 isoform 2 (CLDN18.2)-targeting antibody therapy has been established as a first-line treatment, with numerous ongoing clinical trials in later-line settings. Other promising molecular targets include trophoblast cell surface antigen 2 (TROP2), cytoplasmic activation/proliferation-associated protein 1(CAPRIN-1), and KRAS. Furthermore, innovative therapeutic approaches such as antibody-drug conjugates (ADCs), bispecific antibodies (BsAbs), and chimeric antigen receptor T-cell (CAR-T) therapy are being developed. This review summarizes the historical and established evidence from clinical trials on previously treated AGC and discusses ongoing clinical trials and future perspectives in treatment development, with a focus on targeted therapies.\nEXPERT OPINION: Biomarker-driven treatment is expected to become the mainstream approach in the future."
+  },
+  {
+    "pmid": "42669571",
+    "title": "Ivonescimab in combination with chemotherapy in advanced or metastatic gastric cancer (GC) or esophagogastric junction cancer (EGJC): The UCGI 52 - GRACIE trial.",
+    "authors": [
+      "Raimbourg J",
+      "Botsen D",
+      "Pernot S",
+      "Boige V",
+      "Dos Santos M",
+      "Coutzac C",
+      "De Sousa Carvalho N",
+      "Smolenschi C",
+      "de la Fouchardi\u00e8re C"
+    ],
+    "journal": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver",
+    "pubdate": "2026 Oct",
+    "doi": "10.1016/j.dld.2026.08.003",
+    "abstract": "BACKGROUND: While the addition of Ivonescimab to chemotherapy has demonstrated promising results in non-small cell lung cancer compared with chemotherapy alone, its efficacy as a first- or second-line treatment in advanced/metastatic gastric cancer remains to be established.\nAIMS: GRACIE aims to evaluate the efficacy and safety of Ivonescimab combined with FOLFOX chemotherapy as first-line treatment (Arm-1) or as second-line when combined with paclitaxel or irinotecan or FOLFIRI following progression (Arm-2), in patients with advanced/metastatic gastric cancer and esophageal adenocarcinoma, regardless of actionable targets' presence (PD-L1/HER2/CLDN-18.2).\nMETHODS: This multicenter, two-arm, non-randomized, open-label exploratory phase II study is recruiting 88 patients, with an Eastern Cooperative Oncology Group (ECOG) performance status of 0-1, over 18 French centers. The primary objective is the Objective Response Rate (ORR) after central review according to RECIST v1.1 in HER2- and CLDN-18.2-negative, treatment-na\u00efve patients (Arm-1) and patients with a single previous line for advanced disease, regardless of biomarkers expression (Arm-2). Secondary objectives are investigator-assessed ORR, Duration-of-Response, Progression-Free Survival, Overall Survival, time to ECOG performance status deterioration, Safety and Quality-of-life.\nDISCUSSION: GRACIE will provide crucial information about Ivonescimab plus chemotherapy regimens efficacy either as a first- or second-line treatment in molecularly defined advanced/metastatic gastric and esophageal adenocarcinomas to inform future phase III trials.\nTRIAL REGISTRATION: EU-CTIS: 2025-520694-39-00, ClinicalTRials.gov: NCT06846346."
+  },
+  {
+    "pmid": "42133042",
+    "title": "Chemotherapy-induced cell cycle arrest is associated with increased claudin-18 isoform 2 expression and enhanced zolbetuximab-mediated cytotoxicity in gastric cancer.",
+    "authors": [
+      "Takiguchi C",
+      "Nakajima S",
+      "Matsuida H",
+      "Hanayama H",
+      "Matsuishi A",
+      "Saito K",
+      "Hayashishita S",
+      "Mitsui D",
+      "Fujii A",
+      "Yamaguchi D",
+      "Saito M",
+      "Okayama H",
+      "Mimura K",
+      "Nakano H",
+      "Kikuchi T",
+      "Saze Z",
+      "Momma T",
+      "Sekine R",
+      "Kono K"
+    ],
+    "journal": "Journal of gastroenterology",
+    "pubdate": "2026 Sep",
+    "doi": "10.1007/s00535-026-02443-z",
+    "abstract": "BACKGROUND: Claudin-18 isoform 2 (CLDN18.2) is a tight junction protein expressed in gastric mucosa and gastric cancer (GC) cells. Although chemotherapeutic agents are suggested to increase CLDN18.2 expression in GC cells, their impact on GC tissues and their underlying mechanisms remain unclear.\nMETHODS: We examined the effects of chemotherapy on CLDN18.2 expression in human GC tissues and cell lines, and investigated the role of cell-cycle regulation in this process.\nRESULTS: We found that CLDN18.2 expression was upregulated in GC tissues after chemotherapy. In GC cell lines (SNU-601, NUGC4, GSU), chemotherapeutic agents, including 5-fluorouracil, irinotecan, paclitaxel, and cisplatin, increased CLDN18.2 expression at the transcriptional level, although the response patterns varied among cell lines and agents. Since cell-cycle regulation appeared to be involved, we tested cyclin-dependent kinase (CDK) inhibitors and found that CDK1- and CDK4/6-specific inhibitors similarly enhanced CLDN18.2 expression. Importantly, both chemotherapeutic agents and CDK inhibitors significantly increased zolbetuximab-mediated antibody-dependent cellular cytotoxicity in GC cells.\nCONCLUSION: These results suggest that chemotherapeutic agents upregulate CLDN18.2 in GC cells at least in part through cell cycle arrest, and support combining zolbetuximab with chemotherapy and/or CDK inhibitors for GC treatment."
+  },
+  {
+    "pmid": "42205758",
+    "title": "Zolbetuximab combined with chemotherapy in a patient with CLDN18.2-positive advanced gastric cancer undergoing hemodialysis: a case report.",
+    "authors": [
+      "Zhao Y",
+      "Jin Y",
+      "Fu L",
+      "Yao D",
+      "Zhou Z",
+      "Dong Y",
+      "Tan Y"
+    ],
+    "journal": "Frontiers in oncology",
+    "pubdate": "2026",
+    "doi": "10.3389/fonc.2026.1798282",
+    "abstract": "BACKGROUND: Despite meaningful advances in systemic therapy, the prognosis of patients with unresectable advanced or metastatic gastric cancer remains poor. Targeted and immunotherapeutic approaches benefit only selected subpopulations, while the majority of patients continue to lack effective treatment options. Claudin 18.2 (CLDN18.2) has recently emerged as a promising therapeutic target, and the CLDN18.2-targeted monoclonal antibody zolbetuximab has demonstrated clinically meaningful efficacy in multiple international clinical trials. However, evidence for its use in patients with severe renal impairment requiring maintenance hemodialysis is lacking. In this population, conventional chemotherapy is often limited by altered pharmacokinetics and the risk of heightened toxicity, highlighting an important unmet clinical need.\nCASE SUMMARY: We report the case of a 46-year-old woman with metastatic CLDN18.2-positive, HER2-negative gastric adenocarcinoma who subsequently developed end-stage renal disease (ESRD) secondary to tumor progression, necessitating regular hemodialysis. Following multidisciplinary evaluation, irinotecan combined with zolbetuximab was initiated on the basis of individualized adjustment of the hemodialysis schedule. The regimen was well tolerated, associated with stabilization of renal function, and resulted in a marked decline in serum CA19-9 accompanied by a significant shrinkage of peritoneal metastatic lesions on CT imaging, with sustained disease control during treatment.\nCONCLUSION: This case highlights that in patients with advanced gastric cancer undergoing hemodialysis, CLDN18.2-targeted therapy combined with chemotherapy may be feasible and safe with close laboratory monitoring and individualized dialysis management and may serve as a valuable reference for personalized treatment in gastric cancer complicated by renal failure."
+  },
+  {
+    "pmid": "42955495",
+    "title": "Treatment Options After Recurrence Following Perioperative Durvalumab Plus FLOT for Gastric and Gastroesophageal Junction Adenocarcinoma: A Biology-First Sequencing Framework.",
+    "authors": [
+      "Sagawa T",
+      "Hirakawa M",
+      "Nagashima H",
+      "Fujikawa K"
+    ],
+    "journal": "Current treatment options in oncology",
+    "pubdate": "2026 Oct 28",
+    "doi": "10.1007/s11864-026-01416-x",
+    "abstract": "Perioperative durvalumab plus fluorouracil, leucovorin, oxaliplatin, and docetaxel (FLOT) has established a new curative-intent standard for resectable gastric and gastroesophageal junction adenocarcinoma. Recurrence after this regimen creates a clinically distinct, pre-exposed metastatic state for which no prospective sequencing standard exists. Because direct post-D-FLOT evidence is absent, treatment decisions should distinguish exposure-analogous evidence from extrapolation from conventional metastatic trials.\u00a0In practice, we first determine whether recurrence after perioperative durvalumab plus fluorouracil, leucovorin, oxaliplatin, and docetaxel (FLOT) is potentially amenable to local treatment and, if systemic therapy is required, document the recurrence phase, the dates of the last FLOT and durvalumab doses, prior radiographic and pathological response, residual neuropathy, immune-related adverse events, organ function, performance status, and disease tempo. We then obtain recurrent-tumor tissue when feasible and reassess human epidermal growth factor receptor 2 (HER2), claudin 18.2 (CLDN18.2), and microsatellite instability/mismatch repair status; programmed death-ligand 1 results are interpreted in the context of assay differences and prior durvalumab exposure.\u00a0If HER2 is positive and no prior HER2-directed therapy was given, we prioritize a HER2-directed strategy. If CLDN18.2 is positive and HER2 negative, zolbetuximab-based therapy is reasonable when oxaliplatin re-use is clinically defensible, but very early relapse or persistent neuropathy should favor an alternative strategy or a clinical trial. Microsatellite instability-high or mismatch repair-deficient disease remains immunologically compelling, although checkpoint-inhibitor re-use after durvalumab is not established. In biomarker-negative disease recurring during treatment or within about 6 months, we favor a non-cross-resistant approach, using ramucirumab- or irinotecan-based therapy according to prior taxane exposure, neuropathy, and regional availability. With a longer treatment-free interval and recovered toxicity, selective fluoropyrimidine/platinum reintroduction becomes more reasonable. We avoid routine checkpoint-inhibitor rechallenge solely because programmed death-ligand 1 is positive. For trial eligibility and line-of-therapy nomenclature, we count recurrence within 12 months of the last administered perioperative systemic dose (chemotherapy or durvalumab, whichever was later) as one prior systemic line, while recognizing that this is a pragmatic classification rather than a validated biologic cutoff."
+  }
+]

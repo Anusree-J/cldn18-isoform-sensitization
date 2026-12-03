@@ -1,0 +1,23 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Large intermediate caches / downloadable HF files
+*.h5ad
+*.tmp
+data/cellgemma_controls_sample.json
+manuscript/*.html

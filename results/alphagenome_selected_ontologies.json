@@ -1,0 +1,164 @@
+{
+  "stomach": [
+    {
+      "ontology_curie": "UBERON:0000945",
+      "biosample_name": "stomach",
+      "modality": [
+        "atac",
+        "cage",
+        "chip_histone",
+        "dnase",
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "UBERON:0001199",
+      "biosample_name": "mucosa of stomach",
+      "modality": [
+        "chip_histone"
+      ]
+    },
+    {
+      "ontology_curie": "UBERON:0004222",
+      "biosample_name": "stomach smooth muscle",
+      "modality": [
+        "chip_histone"
+      ]
+    }
+  ],
+  "lung": [
+    {
+      "ontology_curie": "CL:0010003",
+      "biosample_name": "epithelial cell of alveolus of lung",
+      "modality": [
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "EFO:0001086",
+      "biosample_name": "A549",
+      "modality": [
+        "atac",
+        "cage",
+        "chip_histone",
+        "dnase",
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "UBERON:0002048",
+      "biosample_name": "lung",
+      "modality": [
+        "atac",
+        "cage",
+        "chip_histone",
+        "dnase",
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "UBERON:0002170",
+      "biosample_name": "upper lobe of right lung",
+      "modality": [
+        "atac",
+        "chip_histone",
+        "dnase",
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "UBERON:0002171",
+      "biosample_name": "lower lobe of right lung",
+      "modality": [
+        "atac",
+        "cage",
+        "chip_histone",
+        "dnase",
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "UBERON:0008952",
+      "biosample_name": "upper lobe of left lung",
+      "modality": [
+        "atac",
+        "chip_histone",
+        "dnase",
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "UBERON:0008953",
+      "biosample_name": "lower lobe of left lung",
+      "modality": [
+        "atac",
+        "chip_histone",
+        "dnase",
+        "rna_seq"
+      ]
+    }
+  ],
+  "pancreas": [
+    {
+      "ontology_curie": "CL:0000169",
+      "biosample_name": "type B pancreatic cell",
+      "modality": [
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "CL:0002351",
+      "biosample_name": "progenitor cell of endocrine pancreas",
+      "modality": [
+        "dnase",
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "CL:0002574",
+      "biosample_name": "stromal cell of pancreas",
+      "modality": [
+        "cage"
+      ]
+    },
+    {
+      "ontology_curie": "EFO:0002713",
+      "biosample_name": "Panc1",
+      "modality": [
+        "atac",
+        "chip_histone",
+        "dnase",
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "UBERON:0000016",
+      "biosample_name": "endocrine pancreas",
+      "modality": [
+        "chip_histone",
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "UBERON:0001150",
+      "biosample_name": "body of pancreas",
+      "modality": [
+        "atac",
+        "chip_histone",
+        "dnase",
+        "rna_seq"
+      ]
+    },
+    {
+      "ontology_curie": "UBERON:0001264",
+      "biosample_name": "pancreas",
+      "modality": [
+        "atac",
+        "cage",
+        "chip_histone",
+        "dnase",
+        "rna_seq"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+analog_drug,wetlab_twin,mechanism,in_tahoe,jaccard_top15_up,n_shared_top15_genes,rank_among_59_drugs,percentile,tumor_core_tf_lfc,shared_sample_genes
+Omacetaxine Mepesuccinate,Harringtonine,Translation inhibitor (FDA analog),False,0.1905,20,1,100.0,0.02681,"BIRC3,DDX60,G0S2,H3-3B,HDAC9,HES1,IFI27,IFIT3,ISG15,KLF6,LAMB3,MT1G"
+Inavolisib,Alpelisib,PI3Ka inhibitor (FDA analog),False,0.2685,29,4,94.8,0.01322,"ANXA1,APLP2,B2M,CALR,CHMP4B,DDIT4,DSP,HNRNPA1,HNRNPA2B1,HNRNPA3,HSP90AB1,IFI27"
+Netarsudil,Hydroxyfasudil,ROCK1/2 inhibitor (FDA analog),False,0.4405,37,5,93.1,0.00807,"AGR3,B2M,C15ORF48,EIF1,FTL,G0S2,H3-3B,HES1,HLA-A,HLA-B,IFI27,IFI6"
+Capivasertib,Ipatasertib,"AKT1/2/3 inhibitor (FDA, also in Tahoe)",True,0.05,7,22,62.1,0.00807,"APLP2,BARX2,HLA-A,HNRNPDL,NUPR1,POLR2A,RPS2"
+Belumosudil,Hydroxyfasudil,"ROCK2 inhibitor (FDA, also in Tahoe)",True,0.1316,15,23,62.1,0.02193,"APLP2,DSP,EIF1,FTL,G0S2,H3-3B,MT2A,RPL12,RPL19,RPL37A,RPS12,RPS19"
+Fasudil,Hydroxyfasudil,ROCK1/2 inhibitor (parent drug),False,0.1905,20,27,55.2,0.00807,"ANGPTL4,ANXA1,APLP2,B2M,C15ORF48,DSP,EIF1,FTL,HES1,HLA-A,MT1E,MT1X"
+Carfilzomib,Ixazomib,Proteasome inhibitor (FDA analog),False,0.161,19,33,43.1,0.01496,"AGR3,APLP2,CALR,DSP,HES1,HNRNPA1,MT2A,MYL6,NCL,PABPC1,PCBP2,PPP1R15A"
+Carfilzomib,Bortezomib,Proteasome inhibitor (FDA analog),False,0.1391,16,43,25.9,0.01496,"AGR3,APLP2,DSP,HES1,MT2A,PABPC1,RPL18,RPL21,RPL26,RPS12,RPS13,RPS17"

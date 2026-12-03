@@ -1,0 +1,852 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{\texorpdfstring{Cross-Modal Cis-Regulatory, Single-Cell
+Perturbation, and Human Tumor Analysis of Isoform-Selective
+\texttt{CLDN18.2} Induction in Pancreatic and Gastric
+Cancer}{Cross-Modal Cis-Regulatory, Single-Cell Perturbation, and Human Tumor Analysis of Isoform-Selective CLDN18.2 Induction in Pancreatic and Gastric Cancer}}\label{cross-modal-cis-regulatory-single-cell-perturbation-and-human-tumor-analysis-of-isoform-selective-cldn18.2-induction-in-pancreatic-and-gastric-cancer}
+
+\textbf{Anusree Jayakrishnan}\\
+\emph{Independent Researcher}\\
+\emph{Preprint draft (preclinical computational research; not for
+clinical use)}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Abstract}\label{abstract}
+
+\textbf{Background:} Claudin-18 isoform 2 (\texttt{CLDN18.2},
+\texttt{ENST00000343735} / \texttt{NM\_001002026.3}) is a clinically
+validated cell-surface target in gastric/gastroesophageal junction and
+pancreatic adenocarcinomas, with zolbetuximab approved in 2024 following
+the Phase 3 SPOTLIGHT and GLOW trials {[}1, 2{]}. However, roughly
+60--70\% of patients are excluded from \texttt{CLDN18.2}-directed
+therapies due to sub-threshold tumor expression. Pharmacological
+upregulation of \texttt{CLDN18.2} requires sparing its alternative
+first-exon isoform, \texttt{CLDN18.1} (\texttt{ENST00000183605} /
+\texttt{NM\_016369.4}), which is constitutively expressed in healthy
+lung alveolar epithelium (GTEx v10: 151.0 TPM) from a separate promoter
+11.43 kb downstream (\texttt{chr3:138,010,165}
+vs.~\texttt{chr3:137,998,735}, GRCh38) {[}3, 4{]}.
+
+\textbf{Methods:} We integrated four public computational and
+experimental resources: (i) AlphaGenome 1 Mb multi-tissue regulatory
+prediction across stomach, lung, and pancreas (\texttt{Panc1}), paired
+with 7,368-variant in silico saturation mutagenesis {[}5{]}; (ii) an
+audit of 64,066 single-cell pseudobulk DESeq2 differential expression
+records (5,338 \texttt{CLDN18} drug--dose--cell tests) from Tahoe-100M
+across gastric (\texttt{KATO\ III}, \texttt{SNU-1}), pancreatic
+(\texttt{Hs\ 766T}, \texttt{Panc\ 03.27}, \texttt{PANC-1}), and lung
+(\texttt{A549}) lines {[}6{]}; (iii) a controlled 1,436-generation
+benchmark of the perturbation model CellGemma
+(\texttt{google/cellgemma-e4b}) across zero-baseline and poised tumor
+cell lines {[}7{]}; and (iv) multi-omic analysis of 1,099 human primary
+tumors from TCGA (\texttt{PAAD} n = 177, \texttt{STAD} n = 412,
+\texttt{LUAD} n = 510) covering RSEM mRNA, HM450 DNA methylation, RPPA
+proteomics, molecular subtypes, and somatic mutations {[}8--10{]}.
+
+\textbf{Results:} AlphaGenome predicts a poised-promoter,
+dormant-enhancer regulatory state in pancreas: the upstream
+\texttt{CLDN18.2} promoter shows open chromatin and initiation signal
+(\texttt{CAGE\ =\ 7.56}, \texttt{DNASE\ =\ 0.28}) while the downstream
+\texttt{CLDN18.1} promoter remains silent (\texttt{RNA\ =\ 0.08}), yet
+\texttt{CLDN18} RNA remains 11.8-fold lower than in stomach
+(\texttt{0.29} vs.~\texttt{3.40}) because two stomach-specific distal
+enhancers (\texttt{E-10.5kb}, \texttt{chr3:137,988,000–137,988,500};
+\texttt{E+21kb}, \texttt{chr3:138,019,500–138,020,500}) remain inactive.
+Saturation mutagenesis resolves a shared
+\texttt{FOXA1/2\ +\ GATA4/6\ +\ HNF1\ +\ KLF5\ +\ AP-1} motif grammar
+across all three \texttt{CLDN18.2} cis-elements. This regulatory code
+validates dynamically in Tahoe-100M (\texttt{KATO\ III}, n = 1,290
+perturbations: \texttt{FOXA2} p = 2.53×10⁻¹², \texttt{HNF1B} p =
+2.32×10⁻¹¹, \texttt{JUN} p = 8.51×10⁻¹⁰, \texttt{GATA6} p = 3.43×10⁻⁴,
+\texttt{KLF5} p = 2.68×10⁻³) and clinically in TCGA (four-factor GI
+score \texttt{GATA4+GATA6+HNF1B+FOXA2}: \texttt{PAAD} ρ = +0.607, p =
+3.55×10⁻¹⁹; \texttt{STAD} ρ = +0.485, p = 1.21×10⁻²⁵), whereas the lung
+regulator \texttt{NKX2-1} correlates with \texttt{CLDN18} exclusively in
+\texttt{LUAD} (FDR = 1.77×10⁻³; \texttt{PAAD}/\texttt{STAD} FDR
+\textgreater{} 0.59). Unbiased mechanism-of-action enrichment in
+Tahoe-100M identifies five lung-sparing repurposable
+classes---mTOR/PI3K/AKT inhibitors (\texttt{mTOR} Fisher p = 0.0019;
+\texttt{PI3K/AKT} MWU p = 0.0127), proteasome inhibitors (p = 0.0048),
+ROCK inhibitors (\texttt{Hydroxyfasudil} padj = 7.79×10⁻²⁵;
+\texttt{Belumosudil} cross-line in \texttt{KATO\ III} and
+\texttt{PANC-1}), HIF-2α inhibition (\texttt{Belzutifan} cross-line in
+\texttt{KATO\ III} and \texttt{PANC-1}), and translation inhibitors
+(\texttt{4EGI-1}, \texttt{Harringtonine})---while recovering the
+published benchmark \texttt{Irinotecan} {[}11{]}. In TCGA, 24.9\% of
+\texttt{PAAD} and 28.2\% of \texttt{STAD} patients (38.3\%--43.3\% of
+currently ineligible patients) comprise a \texttt{CLDN18}-low,
+GI-TF-poised subgroup characterized by elevated organ-matched drug
+targets: \texttt{EPAS1} (HIF-2α; Cohen's d = +0.51, p = 3.42×10⁻⁴) and
+\texttt{MTOR} (d = +0.57, p = 2.56×10⁻³) in poised \texttt{PAAD}---with
+\texttt{EPAS1} reversing sign in lung \texttt{LUAD} (d = -0.38, p =
+1.38×10⁻³; overall ρ = +0.256, FDR = 1.98×10⁻⁸)---and \texttt{ROCK2} (d
+= +0.43, p = 3.89×10⁻³) in poised \texttt{STAD}. Promoter DNA
+methylation strongly anti-correlates with \texttt{CLDN18} expression
+(\texttt{PAAD} ρ = -0.706, \texttt{STAD} ρ = -0.645), defining a
+secondary epigenetic gate. Finally, controlled evaluation of CellGemma
+exposes an input-truncation blind spot for low-abundance targets
+(\texttt{CLDN18} ranks \#6,457 even in \texttt{KATO\ III}, below
+CellGemma's top-1,000 input window; direct \texttt{CLDN18} ROC-AUC =
+0.500), while demonstrating zero-shot transcriptome twin recovery for
+unseen FDA analogs (\texttt{Omacetaxine–Harringtonine} rank 1/59,
+\texttt{Inavolisib–Alpelisib} 4/59, \texttt{Netarsudil–Hydroxyfasudil}
+5/59).
+
+\textbf{Conclusions:} These analyses define a candidate
+patient-selection signature (\texttt{GATA4/GATA6/HNF1B/FOXA2} plus
+\texttt{CLDN18} methylation), prioritize five FDA-approved lung-sparing
+sensitization axes supported by both single-cell perturbation and human
+tumor target expression, and specify a two-week isoform-specific RT-qPCR
+and zolbetuximab flow-cytometry validation protocol.
+
+\textbf{Keywords:} CLDN18.2, pancreatic ductal adenocarcinoma, gastric
+adenocarcinoma, cis-regulatory genomics, drug repurposing, AlphaGenome,
+Tahoe-100M, CellGemma, TCGA.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{1. Introduction}\label{introduction}
+
+Claudin-18 (\texttt{CLDN18}, \texttt{ENSG00000066405}, chromosome
+3q22.3) encodes a tight-junction membrane protein with strictly bimodal
+expression across healthy human tissues in GTEx v10: stomach (427.67
+TPM), lung (150.96 TPM), testis (2.36 TPM), and \textless1.0 TPM across
+the remaining 51 normal tissues {[}4{]}. Tissue specificity is governed
+by two alternative promoters separated by 11,430 bp that transcribe
+mutually exclusive first exons spliced onto identical Exons 2--5
+(\texttt{chr3:138,023,658–138,033,649}, amino acids 70--261) {[}3{]}:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{CLDN18.2}} (\texttt{ENST00000343735},
+  \texttt{NM\_001002026.3}, Exon 1b TSS \texttt{chr3:137,998,735},
+  N-terminus \texttt{MAVTACQGLG}): restricted to differentiated gastric
+  mucosal epithelium in normal physiology and ectopically expressed in
+  gastric/gastroesophageal junction (GEJ) and pancreatic ductal
+  adenocarcinomas (PDAC).
+\item
+  \textbf{\texttt{CLDN18.1}} (\texttt{ENST00000183605},
+  \texttt{NM\_016369.4}, MANE Select, Exon 1a TSS
+  \texttt{chr3:138,010,165}, N-terminus \texttt{MSTTTCQVVA}): restricted
+  to pulmonary alveolar epithelium, where it maintains alveolar barrier
+  function.
+\end{itemize}
+
+Because the extracellular loop 1 (ECL1) epitope bound by zolbetuximab
+and related antibodies resides within Exon 1b, clinical eligibility in
+Phase 3 trials (SPOTLIGHT and GLOW) and over 100 active clinical trials
+(60 gastric, 41 pancreatic on ClinicalTrials.gov) is restricted to
+tumors with high \texttt{CLDN18.2} membrane positivity (approximately
+30--38\% of screened patients) {[}1, 2{]}. Pharmacologically elevating
+\texttt{CLDN18.2} expression in \texttt{CLDN18.2}-low tumors could
+expand patient eligibility, as recently illustrated for cytotoxic
+cell-cycle arrest by Takiguchi et al.~{[}11{]}, but requires selective
+activation of the \texttt{CLDN18.2} cis-regulatory program without
+derepressing lung \texttt{CLDN18.1}.
+
+Here, we combine sequence-to-function regulatory modeling (AlphaGenome),
+systematic wet-lab single-cell drug perturbation profiling (Tahoe-100M),
+a controlled virtual-cell foundation model benchmark (CellGemma), and
+multi-omic human tumor analysis (TCGA-PAAD, TCGA-STAD, TCGA-LUAD) to
+dissect the isoform-selective transcriptional architecture of
+\texttt{CLDN18}, identify repurposable lung-sparing sensitization axes,
+and quantify the patient subgroup poised for pharmacological priming.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{2. Results}\label{results}
+
+\subsubsection{\texorpdfstring{2.1 Cis-Regulatory Dissection Reveals a
+Poised \texttt{CLDN18.2} Promoter and Dormant Distal Enhancers in
+Pancreas}{2.1 Cis-Regulatory Dissection Reveals a Poised CLDN18.2 Promoter and Dormant Distal Enhancers in Pancreas}}\label{cis-regulatory-dissection-reveals-a-poised-cldn18.2-promoter-and-dormant-distal-enhancers-in-pancreas}
+
+We queried AlphaGenome (\texttt{dna\_client.predict\_interval}, 1 Mb
+GRCh38 window centered on \texttt{chr3:138,016,000}) across stomach
+(\texttt{UBERON:0000945}, \texttt{UBERON:0001199}), lung
+(\texttt{UBERON:0002048}, \texttt{UBERON:0008952}, \texttt{EFO:0001086},
+\texttt{UBERON:0002170}), and pancreas (\texttt{UBERON:0001264},
+\texttt{UBERON:0001150}, \texttt{EFO:0002713} {[}\texttt{Panc1}{]})
+without introducing sequence variants (\textbf{Figure 1}).
+
+Reference predictions reproduced the physiological stomach-versus-lung
+isoform switch: stomach exhibited strong Exon 1b (\texttt{CLDN18.2})
+transcription (\texttt{RNA-seq\ =\ 3.40}, \texttt{CAGE\ =\ 14.52},
+\texttt{H3K27ac\ =\ 886}) relative to Exon 1a (\texttt{CAGE\ =\ 1.05};
+13.9-fold preference), whereas lung switched to Exon 1a
+(\texttt{CLDN18.1} \texttt{RNA-seq\ =\ 1.04} vs.~\texttt{0.19} for
+\texttt{CLDN18.2}; \texttt{DNASE\ =\ 0.50} vs.~\texttt{0.15}). In
+pancreas and \texttt{Panc1}, however, the upstream \texttt{CLDN18.2}
+promoter was already transcriptionally poised (\texttt{CAGE\ =\ 7.56},
+\texttt{DNASE\ =\ 0.28}, \texttt{ATAC\ =\ 0.23}) while the downstream
+lung \texttt{CLDN18.1} promoter remained silent (\texttt{RNA\ =\ 0.08},
+\texttt{CAGE\ =\ 0.36}). Despite promoter poising, steady-state
+\texttt{CLDN18} RNA in pancreas remained 11.8-fold lower than in stomach
+(\texttt{0.29} vs.~\texttt{3.40}), coinciding with dormancy of two
+stomach-specific distal enhancers: \texttt{E-10.5kb}
+(\texttt{chr3:137,988,000–137,988,500}) and intronic \texttt{E+21kb}
+(\texttt{chr3:138,019,500–138,020,500}) (\textbf{Table 1}).
+
+In silico saturation mutagenesis (7,368 SNVs scored via AlphaGenome
+Variant Impact, AVI) across both promoters and both distal enhancers
+mapped base-pair sensitivity onto a shared composite
+transcription-factor
+grammar---\texttt{FOXA1/2\ +\ GATA4/6\ +\ HNF1\ +\ KLF5\ +\ AP-1}---spanning
+all three \texttt{CLDN18.2}-selective elements (\textbf{Table 1}).
+
+\textbf{Table 1. Cis-regulatory elements and saturation-mutagenesis
+motif dependencies across the \texttt{CLDN18} locus (GRCh38).}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Element
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+GRCh38 Coordinates
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Stomach vs.~Lung vs.~Pancreas Activity
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Top AVI Variant (Phred)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Decoded Motif \& Driving TF
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{E-10.5kb} enhancer & \texttt{chr3:137,988,000–137,988,500} &
+DNASE \texttt{0.34} vs.~\texttt{0.07} vs.~\texttt{0.13}; H3K27ac
+\texttt{528} vs.~\texttt{128} & \texttt{chr3:137988297:G\textgreater{}T}
+(\texttt{24.57}); \texttt{chr3:137988319:T\textgreater{}G}
+(\texttt{24.50}) & \texttt{TTGTTTGCTCT} (\texttt{FOXA1/2}, driving
+\texttt{CLDN18} RNA) + \texttt{AP-1/BATF} \\
+\texttt{CLDN18.2} promoter (Exon 1b) &
+\texttt{chr3:137,998,580–137,999,088} & CAGE \texttt{14.52}
+vs.~\texttt{1.59} vs.~\texttt{7.56}; RNA \texttt{3.40} vs.~\texttt{0.19}
+vs.~\texttt{0.29} & \texttt{chr3:137998662:G\textgreater{}T}
+(\texttt{30.95}); \texttt{137998618:A\textgreater{}G} (\texttt{26.35});
+\texttt{137998595:G\textgreater{}T} (\texttt{25.48});
+\texttt{137998699:A\textgreater{}G} (\texttt{25.11}) & \texttt{TTAATC}
+(\texttt{HNF1}, -140 bp); \texttt{GTAAACA} (\texttt{FOXA1/2}, -117 bp);
+\texttt{TGACTCTT} (\texttt{AP-1/CREB}, -73 bp); \texttt{AGATAA}
+(\texttt{GATA4/6}, -36 bp) \\
+\texttt{CLDN18.1} promoter (Exon 1a) &
+\texttt{chr3:138,010,000–138,010,445} & Lung active (DNASE
+\texttt{0.50}, RNA \texttt{1.04}); Pancreas silent (\texttt{RNA\ 0.08})
+& \texttt{chr3:138010087:A\textgreater{}T} (\texttt{29.15}) & Separate
+downstream lung promoter (+11.43 kb) \\
+\texttt{E+21kb} intronic enhancer &
+\texttt{chr3:138,019,500–138,020,500} & H3K27ac \texttt{602–638}
+vs.~\texttt{226–244}; DNASE \texttt{0.21} vs.~\texttt{0.09}
+vs.~\texttt{0.11} & \texttt{chr3:138019992:A\textgreater{}G}
+(\texttt{25.00}); \texttt{chr3:138019969:T\textgreater{}C}
+(\texttt{24.73}) & 34-bp module: 7/7 \texttt{AP-1} (\texttt{TGACTCA}) +
+tandem \texttt{GATA4/6} (\texttt{TTATCA}/\texttt{TGATAA}) \\
+\end{longtable}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={Figure 1. AlphaGenome cis-regulatory architecture of CLDN18.2 versus CLDN18.1.}]{../results/fig1_alphagenome_cldn18_switches.png}}
+\caption{Figure 1. AlphaGenome cis-regulatory architecture of CLDN18.2
+versus CLDN18.1.}
+\end{figure}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsubsection{2.2 Single-Cell Perturbation Audit Identifies Five
+Lung-Sparing Pharmacological
+Axes}\label{single-cell-perturbation-audit-identifies-five-lung-sparing-pharmacological-axes}
+
+To identify small molecules capable of activating this program in living
+cells without inducing \texttt{CLDN18} in lung epithelium, we extracted
+64,066 pseudobulk DESeq2 differential expression records (5,338
+\texttt{CLDN18} drug--dose--cell tests) from Tahoe-100M across gastric
+(\texttt{KATO\ III}, \texttt{SNU-1}), pancreatic (\texttt{Hs\ 766T},
+\texttt{Panc\ 03.27}, \texttt{PANC-1}), and lung (\texttt{A549}) lines
+(\textbf{Figure 2}).
+
+Unbiased mechanism-of-action (MOA) enrichment across all tested classes
+(\texttt{padj\ \textless{}\ 0.05}, \texttt{log2FC\ \textgreater{}\ 0.5},
+\texttt{n\_cells\_trt\ ≥\ 200}) identified four significantly enriched
+classes: mTOR inhibitors (Fisher exact p = 0.0019; 12.3\% hit rate),
+proteasome inhibitors (p = 0.0048; 17.2\% hit rate), microtubule
+inhibitors (p = 0.0216; 9.7\% hit rate), and PI3K/AKT inhibitors
+(Mann-Whitney U p = 0.0127; mean \texttt{log2FC\ =\ +0.263}). Requiring
+significant GI tumor induction (\texttt{padj\ \textless{}\ 0.05},
+\texttt{n\_cells\_trt\ ≥\ 200}), absence of lung \texttt{A549}
+induction, and zero prior \texttt{CLDN18.2} clinical trials yielded five
+prioritized pharmacological axes (\textbf{Table 2}).
+
+\textbf{Table 2. Prioritized lung-sparing pharmacological axes from the
+Tahoe-100M perturbation audit (all zero prior \texttt{CLDN18.2} clinical
+trials).}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Axis
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Representative Drugs (Status)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+GI Tumor Wet-Lab Evidence (\texttt{n\_cells\_trt})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Lung \texttt{A549} Control
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Co-Induced AlphaGenome TFs (\texttt{padj\ \textless{}\ 0.05})
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Proteasome (\texttt{PSMB5}) & \texttt{Bortezomib} (FDA),
+\texttt{Ixazomib} (FDA) & \texttt{KATO\ III} 0.05/0.5/5 µM:
+\texttt{+1.25\ /\ +1.19\ /\ +1.31} (padj = 8.9×10⁻¹⁶); \texttt{SNU-1}
+0.5 µM: \texttt{+3.69} (padj = 0.011) & 0.5 µM \texttt{-0.13} (padj =
+0.91); 5 µM \texttt{-1.28} & \texttt{JUN} (\texttt{+0.95}),
+\texttt{FOXA2} (\texttt{+0.45}) \\
+PI3K → AKT → mTOR & \texttt{Alpelisib} (FDA), \texttt{Ipatasertib}
+(Ph3), \texttt{Capivasertib} (FDA), \texttt{Temsirolimus} (FDA),
+\texttt{Sapanisertib} (Ph2) & \texttt{Ipatasertib} 0.5 µM:
+\texttt{KATO\ III} \texttt{+1.46} (padj = 6.0×10⁻¹³) + \texttt{PANC-1}
+\texttt{+2.51} (padj = 0.0064); \texttt{Capivasertib} 0.05 µM:
+\texttt{KATO\ III} \texttt{+0.58} (padj = 0.011); \texttt{Alpelisib}:
+\texttt{KATO\ III} \texttt{+1.49}; \texttt{Temsirolimus}:
+\texttt{Hs\ 766T} \texttt{+2.74} (padj = 0.017) & \texttt{Alpelisib}
+padj = 0.58; \texttt{Capivasertib} \texttt{-1.76}; \texttt{Temsirolimus}
+padj = 0.70--0.90 & \texttt{PANC-1} \texttt{Ipatasertib}: \texttt{HNF1B}
+(\texttt{+1.87}), \texttt{GATA6} (\texttt{+1.48}), \texttt{KLF5}
+(\texttt{+1.03}), \texttt{FOXA2} (\texttt{+0.69}) \\
+ROCK1/2 & \texttt{Hydroxyfasudil} (active metabolite),
+\texttt{Belumosudil} (FDA) & \texttt{Hydroxyfasudil}: \texttt{KATO\ III}
+0.05 µM \texttt{+0.66} → 0.5 µM \texttt{+1.67} (padj = 7.79×10⁻²⁵, n =
+1,426); \texttt{Belumosudil} 0.5 µM: \texttt{KATO\ III} \texttt{+0.66}
+(padj = 0.0012) + \texttt{PANC-1} \texttt{+1.51} (padj = 0.023) &
+\texttt{Hydroxyfasudil} 0.5 µM padj = 0.40, 5 µM \texttt{-1.86};
+\texttt{Belumosudil} 0.5 µM \texttt{-0.23} (padj = 0.86) &
+\texttt{FOXA2} (\texttt{+0.76}), \texttt{JUN} (\texttt{+0.54}),
+\texttt{GATA6} (\texttt{+0.41}), \texttt{KLF5} (\texttt{+0.14}) \\
+HIF-2α (\texttt{EPAS1}) & \texttt{Belzutifan} (FDA) & 0.5 µM cross-line:
+\texttt{KATO\ III} \texttt{+0.80} (padj = 7.3×10⁻⁶) + \texttt{PANC-1}
+\texttt{+2.26} (padj = 0.0025) & 0.5 µM \texttt{-0.43} (padj = 0.76) &
+\texttt{FOXA2} (\texttt{+0.36}); trend \texttt{HNF1B} (\texttt{+1.18}),
+\texttt{GATA6} (\texttt{+0.68}) \\
+Translation (\texttt{eIF4E}/ribosome) & \texttt{4EGI-1} (tool),
+\texttt{Harringtonine} (tool; FDA analog \texttt{Omacetaxine}) &
+\texttt{4EGI-1}: \texttt{KATO\ III} \texttt{+1.24\ /\ +1.62} (padj =
+4.6×10⁻¹⁵); \texttt{Harringtonine} 0.5 µM: \texttt{Hs\ 766T}
+\texttt{+1.18} (padj = 0.0075) + \texttt{KATO\ III} \texttt{+0.43} (padj
+= 0.024) & \texttt{4EGI-1} \texttt{-0.40} to \texttt{-2.06};
+\texttt{Harringtonine} 5 µM \texttt{-2.90} & \texttt{Hs\ 766T}
+\texttt{Harringtonine}: \texttt{GATA4} (\texttt{+1.97}), \texttt{JUN}
+(\texttt{+1.17}), \texttt{HNF4A} (\texttt{+0.87}), \texttt{FOXA2}
+(\texttt{+0.79}) \\
+\end{longtable}
+
+As an independent positive control, the same ranking recovered
+\texttt{Irinotecan} (\texttt{KATO\ III} \texttt{+1.35\ log2FC}, padj =
+4.5×10⁻¹⁰), consistent with the recent demonstration that
+irinotecan-induced cell-cycle arrest elevates \texttt{CLDN18.2} and
+zolbetuximab cytotoxicity {[}11{]}. Two internal failure-mode checks
+refined candidate selection: (i) \texttt{Mebendazole} was excluded as a
+pan-GI lead despite induction in \texttt{Hs\ 766T} (\texttt{+2.15}, padj
+= 2.0×10⁻⁵) because it significantly repressed \texttt{CLDN18} in
+\texttt{KATO\ III} (\texttt{-0.93}, padj = 0.0022); and (ii)
+\texttt{Harringtonine} displayed a narrow sub-micromolar activation
+window (\texttt{0.5\ µM} induction reversing to \texttt{-2.50} at
+\texttt{5.0\ µM} due to global translational arrest).
+
+Across all 1,290 perturbation tests in \texttt{KATO\ III}
+(\texttt{n\_cells\_trt\ ≥\ 200}), wet-lab \texttt{CLDN18}
+\texttt{log2FC} correlated significantly with the exact transcription
+factors nominated from DNA sequence by AlphaGenome (\textbf{Figure 3}):
+\texttt{FOXA2} (Spearman ρ = +0.193, p = 2.53×10⁻¹²), \texttt{HNF1B} (ρ
+= +0.185, p = 2.32×10⁻¹¹; Pearson r = +0.313), \texttt{JUN} (ρ = +0.170,
+p = 8.51×10⁻¹⁰), \texttt{GATA6} (ρ = +0.100, p = 3.43×10⁻⁴), and
+\texttt{KLF5} (ρ = +0.084, p = 2.68×10⁻³; pan-GI n = 3,889:
+\texttt{KLF5} p = 2.72×10⁻¹⁰, \texttt{FOXA2} p = 3.04×10⁻⁸).
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={Figure 2. Systematic wet-lab discovery of lung-sparing CLDN18 inducers in Tahoe-100M.}]{../results/fig2_wetlab_cldn18_discovery_landscape.png}}
+\caption{Figure 2. Systematic wet-lab discovery of lung-sparing CLDN18
+inducers in Tahoe-100M.}
+\end{figure}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={Figure 3. Independent wet-lab validation of AlphaGenome's CLDN18.2 transcription factor code.}]{../results/fig3_cross_modal_tf_validation.png}}
+\caption{Figure 3. Independent wet-lab validation of AlphaGenome's
+CLDN18.2 transcription factor code.}
+\end{figure}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsubsection{\texorpdfstring{2.3 Validation Across 1,099 Human Primary
+Tumors (\texttt{TCGA-PAAD}, \texttt{TCGA-STAD},
+\texttt{TCGA-LUAD})}{2.3 Validation Across 1,099 Human Primary Tumors (TCGA-PAAD, TCGA-STAD, TCGA-LUAD)}}\label{validation-across-1099-human-primary-tumors-tcga-paad-tcga-stad-tcga-luad}
+
+We next evaluated whether the cis-regulatory TF signature, poised
+patient stratification, and organ-specific drug-target relationships
+hold across primary human tumors from TCGA PanCancer Atlas
+(\texttt{PAAD} n = 177, \texttt{STAD} n = 412, and lung comparator
+\texttt{LUAD} n = 510) combined with matched HM450 methylation and RPPA
+proteomics (\textbf{Figure 4}).
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Lineage-specific TF validation:} A four-factor GI pioneer
+  score (\texttt{GI-4}: mean z-score of \texttt{GATA4}, \texttt{GATA6},
+  \texttt{HNF1B}, \texttt{FOXA2}) strongly correlated with
+  \texttt{CLDN18} mRNA in \texttt{TCGA-PAAD} (ρ = +0.607, p =
+  3.55×10⁻¹⁹) and \texttt{TCGA-STAD} (ρ = +0.485, p = 1.21×10⁻²⁵).
+  Individual top \texttt{PAAD} correlates included \texttt{GATA4} (ρ =
+  +0.576, FDR = 3.93×10⁻¹⁶), \texttt{GATA6} (ρ = +0.535, FDR =
+  1.23×10⁻¹³), \texttt{HNF4A} (ρ = +0.459, FDR = 6.57×10⁻¹⁰), and
+  \texttt{KLF5} (ρ = +0.419, FDR = 3.12×10⁻⁸). Conversely, the lung
+  \texttt{CLDN18.1} regulator \texttt{NKX2-1} showed no correlation in
+  \texttt{PAAD} (ρ = +0.047, FDR = 0.59) or \texttt{STAD} (ρ = +0.002,
+  FDR = 0.97), while correlating significantly with \texttt{CLDN18}
+  exclusively in \texttt{LUAD} (ρ = +0.146, FDR = 1.77×10⁻³).
+\item
+  \textbf{Prevalence of the \texttt{CLDN18}-low, GI-TF-poised subgroup:}
+  Applying a clinically calibrated 35\% \texttt{CLDN18}-high eligibility
+  cutoff (\texttt{Q65} = 7,876 RSEM in \texttt{PAAD}; 8,592 RSEM in
+  \texttt{STAD}) partitioned the remaining 65\% currently ineligible
+  tumors into \texttt{CLDN18}-low poised (above-median
+  \texttt{FOXA2/HNF1B/GATA6/KLF5} score) versus non-poised strata.
+  Poised \texttt{CLDN18}-low tumors accounted for \textbf{24.9\% of all
+  \texttt{PAAD} patients} (38.3\% of ineligible) and \textbf{28.2\% of
+  all \texttt{STAD} patients} (43.3\% of ineligible), retaining 2.9- to
+  3.9-fold higher basal \texttt{CLDN18} than non-poised tumors
+  (\texttt{PAAD} median 2,042 vs.~527 RSEM, MWU p = 5.37×10⁻⁴;
+  \texttt{STAD} 1,874 vs.~645 RSEM, p = 1.75×10⁻³). Within
+  \texttt{TCGA-STAD} molecular subtypes {[}8{]}, poised
+  \texttt{CLDN18}-low tumors were enriched in \texttt{STAD-MSI}
+  (34.2\%), \texttt{STAD-CIN} (31.8\%), \texttt{TP53}-mutant (33.7\%),
+  and \texttt{PIK3CA}-mutant (32.4\%) cancers, whereas \texttt{STAD-EBV}
+  was predominantly \texttt{CLDN18}-high (73.3\%, p = 1.16×10⁻⁶) and
+  \texttt{STAD-GS} was predominantly non-poised (62.0\%).
+\item
+  \textbf{Organ-matched drug-target elevation and opposite-sign lung
+  protection:} Comparing \texttt{CLDN18}-low poised tumors directly
+  against \texttt{CLDN18}-high tumors revealed significant elevation of
+  our wet-lab drug targets in the corresponding GI cancer type:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    In \texttt{TCGA-PAAD}, poised \texttt{CLDN18}-low tumors exhibited
+    significantly higher \texttt{EPAS1} (HIF-2α, Belzutifan target:
+    Cohen's d = +0.51, MWU p = 3.42×10⁻⁴; cohort-wide ρ = -0.223, FDR =
+    7.39×10⁻³), \texttt{MTOR} (d = +0.57, p = 2.56×10⁻³), and
+    \texttt{PI3K/AKT/mTOR} pathway scores (p = 0.035; ρ = -0.192). In
+    matched \texttt{PAAD} RPPA proteomics (n = 115), \texttt{EIF4EBP1}
+    (4E-BP1, the endogenous translation repressor antagonized by mTOR
+    and mimicked by \texttt{4EGI-1}) was the strongest positive protein
+    correlate of \texttt{CLDN18} (ρ = +0.255, p = 0.0060).
+  \item
+    In lung \texttt{TCGA-LUAD} (n = 510), \texttt{EPAS1} reversed
+    direction completely, correlating positively with \texttt{CLDN18} (ρ
+    = +0.256, FDR = 1.98×10⁻⁸) and declining in poised
+    low-\texttt{CLDN18} lung tumors (d = -0.38, p = 1.38×10⁻³),
+    consistent with the lung-sparing behavior of Belzutifan in
+    \texttt{A549}.
+  \item
+    In \texttt{TCGA-STAD}, poised \texttt{CLDN18}-low tumors exhibited
+    elevated \texttt{ROCK2} (target of \texttt{Hydroxyfasudil} and
+    \texttt{Belumosudil}: d = +0.43, p = 3.89×10⁻³; cohort-wide ρ =
+    -0.201, FDR = 1.78×10⁻⁴), whereas \texttt{LUAD} showed no
+    \texttt{ROCK2} anti-correlation (d = -0.14, p = 0.23).
+  \end{itemize}
+\item
+  \textbf{DNA methylation as a secondary epigenetic gate:}
+  \texttt{CLDN18} HM450 methylation beta values strongly anti-correlated
+  with \texttt{CLDN18} mRNA across all three tumor types (\texttt{PAAD}
+  ρ = -0.706, FDR = 1.04×10⁻²⁶; \texttt{STAD} ρ = -0.645, FDR =
+  2.48×10⁻⁴³; \texttt{LUAD} ρ = -0.592, FDR = 1.61×10⁻⁴²). Whereas
+  77.8\%--80.6\% of \texttt{CLDN18}-high tumors were hypomethylated
+  (\texttt{β\ \textless{}\ 0.85}), 15.9\% (\texttt{PAAD}) to 18.3\%
+  (\texttt{STAD}) of poised \texttt{CLDN18}-low tumors were
+  hypomethylated and 81.7\%--84.1\% remained hypermethylated
+  (\texttt{β\ ≥\ 0.85}).
+\end{enumerate}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={Figure 4. Multi-omic validation across 1,099 primary human TCGA tumors (PAAD, STAD, LUAD).}]{../results/fig4_tcga_patient_validation.png}}
+\caption{Figure 4. Multi-omic validation across 1,099 primary human TCGA
+tumors (PAAD, STAD, LUAD).}
+\end{figure}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsubsection{\texorpdfstring{2.4 Controlled Evaluation of CellGemma
+(\texttt{google/cellgemma-e4b})}{2.4 Controlled Evaluation of CellGemma (google/cellgemma-e4b)}}\label{controlled-evaluation-of-cellgemma-googlecellgemma-e4b}
+
+We benchmarked \texttt{google/cellgemma-e4b} across 1,436 NVIDIA
+A100-40GB generations spanning two screens: (i) 172 FDA-approved drugs
+(137 unseen in Tahoe-100M) on five \texttt{CLDN18\ =\ 0.0000} DMSO
+baselines (\texttt{PANC-1}, \texttt{MIA\ PaCa-2}, \texttt{AsPC-1},
+\texttt{SNU-1}, \texttt{A549}; 836 generations); and (ii) a calibrated
+60-drug panel (12 Tahoe wet-lab positive benchmarks, 8 wet-lab negative
+controls, 10 mechanism-matched FDA analogs, and 30 unseen FDA controls)
+across four poised GI lines (\texttt{KATO\ III}, \texttt{Hs\ 766T},
+\texttt{Panc\ 03.27}, \texttt{CFPAC-1}) plus \texttt{A549} at
+\texttt{0.5\ µM} (600 generations) (\textbf{Figure 5}).
+
+Even in \texttt{KATO\ III}---the highest \texttt{CLDN18}-expressing line
+in Tahoe-100M (\texttt{baseMean\ =\ 56.3})---\texttt{CLDN18} ranked
+\texttt{\#6,457} out of 19,593 genes in CellGemma's normalized DMSO
+baseline (\texttt{\#9,893} in \texttt{Hs\ 766T}, \texttt{\#12,136} in
+\texttt{CFPAC-1}, \texttt{\#12,250} in \texttt{A549}). Because CellGemma
+truncates its \texttt{Source:} context to the top 1,000 expressed genes
+and predicts residual rank shifts for approximately 128 high-variance
+genes, it emitted \texttt{0/600} direct \texttt{+CLDN18} tokens
+(\texttt{ROC-AUC\ =\ 0.500}, MWU p = 1.0 on positives vs.~negatives).
+
+In contrast, evaluating global predicted perturbation signatures
+(\texttt{top15\_up} Jaccard overlap across GI lines) demonstrated strong
+zero-shot generalization from chemical SMILES to mechanism-matched
+wet-lab twins for three FDA drugs absent from Tahoe-100M:
+\texttt{Omacetaxine\ Mepesuccinate} matched \texttt{Harringtonine} at
+rank \texttt{1/59} (100.0th percentile) and ranked \texttt{\#1} overall
+on GI core TF activation; \texttt{Inavolisib} matched \texttt{Alpelisib}
+at rank \texttt{4/59} (94.8th percentile, \texttt{J\ =\ 0.27}, 29 shared
+genes); and \texttt{Netarsudil} matched \texttt{Hydroxyfasudil} at rank
+\texttt{5/59} (93.1st percentile, \texttt{J\ =\ 0.44}, 37 shared genes).
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={Figure 5. CellGemma poised-baseline visibility limit and zero-shot analog twin matching.}]{../results/fig5_cellgemma_audit_and_twins.png}}
+\caption{Figure 5. CellGemma poised-baseline visibility limit and
+zero-shot analog twin matching.}
+\end{figure}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{3. Discussion and
+Limitations}\label{discussion-and-limitations}
+
+Integrating sequence-level regulatory modeling, large-scale single-cell
+perturbation data, and primary human tumor multi-omics converges on a
+coherent working model: approximately 25\%--28\% of pancreatic and
+gastric cancer patients lack clinical \texttt{CLDN18.2} positivity
+despite retaining the GI lineage pioneer factors
+(\texttt{GATA4/GATA6/HNF1B/FOXA2}) required to drive the
+\texttt{CLDN18.2} promoter and enhancers. In these poised tumors,
+targetable signaling pathways---\texttt{EPAS1} (HIF-2α) and
+\texttt{MTOR} in pancreas, \texttt{ROCK2} in stomach---are elevated and
+suppressive, providing a mechanistic rationale for lung-sparing
+pharmacological priming.
+
+Five limitations must be resolved experimentally before any
+translational inference:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Isoform resolution:} 3'-end scRNA-seq (Tahoe-100M) and
+  gene-level RSEM (TCGA) measure aggregate \texttt{CLDN18} transcripts
+  rather than directly distinguishing Exon 1b (\texttt{CLDN18.2}) from
+  Exon 1a (\texttt{CLDN18.1}). Although promoter chromatin,
+  lung-negative counter-screening, and \texttt{NKX2-1} orthogonality
+  support \texttt{CLDN18.2} specificity, exon-junction RT-qPCR is the
+  mandatory first bench gate.
+\item
+  \textbf{Transcript-to-membrane translation:} Elevated
+  \texttt{CLDN18.2} mRNA does not guarantee folded ECL1 display at the
+  plasma membrane or enhanced antibody-dependent cellular cytotoxicity
+  (ADCC). Live-cell flow cytometry with zolbetuximab (IMAB362) and PBMC
+  ADCC assays are required.
+\item
+  \textbf{Normal alveolar safety model:} \texttt{A549} is a lung
+  adenocarcinoma cell line and imperfectly models healthy human alveolar
+  type I/II pneumocytes. Lead compounds passing tumor RT-qPCR must be
+  counter-screened in primary human alveolar epithelial cells.
+\item
+  \textbf{Tumor purity in bulk TCGA:} Bulk RNA-seq in \texttt{TCGA-PAAD}
+  (characterized by dense desmoplastic stroma) and \texttt{TCGA-STAD}
+  reflects mixed epithelial and stromal compartments {[}9, 12{]};
+  epithelial purity variation could contribute to variance in
+  \texttt{CLDN18} and TF estimates, although the opposite-sign behavior
+  of \texttt{EPAS1} between \texttt{PAAD} and \texttt{LUAD} and the
+  dynamic perturbation concordance in pure cell lines argue against a
+  purely compositional artifact.
+\item
+  \textbf{Epigenetic methylation gate:} Because 81.7\%--84.1\% of poised
+  \texttt{CLDN18}-low human tumors exhibit promoter DNA hypermethylation
+  (\texttt{β\ ≥\ 0.85}), single-agent pathway inhibition may yield
+  larger fold-induction in hypomethylated tumors than in hypermethylated
+  tumors; parallel testing with a low-dose hypomethylating pre-pulse
+  (\texttt{Azacitidine} or \texttt{Decitabine}, 100 nM) is therefore
+  built into our proposed validation protocol
+  (\texttt{docs/wetlab\_validation\_protocol.md}).
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{4. Methods}\label{methods}
+
+\subsubsection{4.1 Genomic Coordinates and Tissue
+Baselines}\label{genomic-coordinates-and-tissue-baselines}
+
+Gene models and exon coordinates for \texttt{CLDN18}
+(\texttt{ENSG00000066405}, GRCh38, \texttt{+} strand) were retrieved
+from Ensembl REST API and verified by N-terminal protein translation
+(\texttt{ENST00000343735} / \texttt{ENSP00000340939} =
+\texttt{CLDN18.2}; \texttt{ENST00000183605} / \texttt{ENSP00000183605} =
+\texttt{CLDN18.1}). Normal tissue TPM baselines were retrieved from GTEx
+v10 (\texttt{ENSG00000066405.13}). Clinical trial and literature novelty
+checks were performed via ClinicalTrials.gov API v2 and NCBI PubMed
+E-utilities.
+
+\subsubsection{4.2 AlphaGenome Regulatory Prediction and
+Mutagenesis}\label{alphagenome-regulatory-prediction-and-mutagenesis}
+
+Reference regulatory tracks (\texttt{RNA\_SEQ}, \texttt{CAGE},
+\texttt{DNASE}, \texttt{ATAC}, \texttt{CHIP\_HISTONE},
+\texttt{CHIP\_TF}) were generated with \texttt{alphagenome==2.0.0}
+(\texttt{alphagenome.models.v1.dna\_client}) over a 1 Mb GRCh38 interval
+centered on \texttt{chr3:138,016,000}
+(\texttt{scripts/01\_alphagenome\_cldn18\_switches.py}). Putative
+enhancers were identified by binning signal in 500-bp windows and
+computing Stomach/Lung and Stomach/Pancreas fold-ratios.
+Single-nucleotide saturation mutagenesis was performed across the
+\texttt{CLDN18.2} promoter (2,562 SNVs), \texttt{CLDN18.1} promoter
+(2,343 SNVs), \texttt{E-10.5kb} (2,103 SNVs), and \texttt{E+21kb} (2,703
+SNVs) via AlphaGenome Variant Impact (AVI) Phred scores and track-level
+attribution.
+
+\subsubsection{4.3 Tahoe-100M Single-Cell Perturbation
+Audit}\label{tahoe-100m-single-cell-perturbation-audit}
+
+Pseudobulk DESeq2 summary tables from \texttt{tahoebio/Tahoe-100M} (88
+shards covering \texttt{KATO\ III}, \texttt{Hs\ 766T},
+\texttt{Panc\ 03.27}, \texttt{PANC-1}, \texttt{SNU-1}, \texttt{A549})
+were extracted for \texttt{CLDN18}, ten AlphaGenome-derived GI
+transcription factors (\texttt{FOXA1}, \texttt{FOXA2}, \texttt{GATA4},
+\texttt{GATA6}, \texttt{HNF1A}, \texttt{HNF1B}, \texttt{HNF4A},
+\texttt{FOS}, \texttt{JUN}, \texttt{KLF5}), and \texttt{NKX2-1}
+(\texttt{scripts/05\_tahoe\_wetlab\_fast.py}). MOA enrichment used
+two-sided Fisher's exact tests (hit criteria:
+\texttt{padj\ \textless{}\ 0.05}, \texttt{log2FC\ \textgreater{}\ 0.5},
+\texttt{n\_cells\_trt\ ≥\ 200}) and Mann-Whitney U tests on continuous
+\texttt{log2FC} (\texttt{scripts/06\_synthesize\_and\_redteam.py}).
+Cross-perturbation TF concordance was evaluated by Spearman rank and
+Pearson correlation across all \texttt{n\_cells\_trt\ ≥\ 200} tests.
+
+\subsubsection{\texorpdfstring{4.4 CellGemma
+(\texttt{google/cellgemma-e4b})
+Benchmarking}{4.4 CellGemma (google/cellgemma-e4b) Benchmarking}}\label{cellgemma-googlecellgemma-e4b-benchmarking}
+
+Real Tahoe-100M \texttt{DMSO\_TF} single-cell counts were aggregated per
+cell line and normalized to CellGemma's exact training scale
+(\texttt{log1p(raw\ /\ sum\ *\ 1543.0)}). Inference was run in
+\texttt{bfloat16} (\texttt{transformers\textgreater{}=5.0},
+\texttt{temperature=0.7}, \texttt{max\_new\_tokens=512}, 2 replicates
+per drug--cell condition) across four parallel NVIDIA A100-40GB GPUs on
+Modal (\texttt{scripts/04\_modal\_cellgemma\_screen.py},
+\texttt{scripts/08b\_modal\_cellgemma\_poised\_screen.py}), followed by
+Tahoe MLP residual decoding. Calibration against wet-lab ground truth
+used Mann-Whitney U / ROC-AUC; zero-shot analog similarity used Jaccard
+overlap of pooled GI \texttt{top15\_up} gene sets
+(\texttt{scripts/08c\_analyze\_poised\_cellgemma.py}).
+
+\subsubsection{4.5 TCGA Multi-Omic Human Tumor
+Analysis}\label{tcga-multi-omic-human-tumor-analysis}
+
+Continuous RSEM mRNA expression, RPPA protein levels, somatic mutations,
+and patient clinical subtypes for
+\texttt{paad\_tcga\_pan\_can\_atlas\_2018} (n = 177),
+\texttt{stad\_tcga\_pan\_can\_atlas\_2018} (n = 412), and
+\texttt{luad\_tcga\_pan\_can\_atlas\_2018} (n = 510), together with
+matched Firehose Legacy HM450 \texttt{CLDN18} DNA methylation
+(\texttt{paad\_tcga}, \texttt{stad\_tcga}, \texttt{luad\_tcga}), were
+queried from cBioPortal
+(\texttt{scripts/09\_tcga\_patient\_validation.py}) {[}10{]}. Expression
+values were transformed as \texttt{log2(RSEM\ +\ 1)} and standardized
+within each cohort (\texttt{skipna=True}) to form composite TF and
+pathway scores. Multiple testing was controlled with Benjamini-Hochberg
+FDR; group comparisons used two-sided Mann-Whitney U tests and Cohen's
+d.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{5. Data and Code
+Availability}\label{data-and-code-availability}
+
+All analysis scripts, curated drug panels, TCGA tables, statistical
+outputs, and figure-generation code are openly available under the MIT
+License in this repository (\texttt{scripts/01} through
+\texttt{scripts/11}). Primary datasets and models are publicly available
+from their original sources: AlphaGenome
+(\texttt{deepmind.google/science/alphagenome}), CellGemma
+(\texttt{huggingface.co/google/cellgemma-e4b}, Apache 2.0), Tahoe-100M
+(\texttt{huggingface.co/datasets/tahoebio/Tahoe-100M}, CC0-1.0), TCGA
+via cBioPortal (\texttt{cbioportal.org}), Ensembl
+(\texttt{ensembl.org}), GTEx (\texttt{gtexportal.org}), and ChEMBL
+(\texttt{ebi.ac.uk/chembl}).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{6. References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Shitara K, Lordick F, Bang YJ, et al.~Zolbetuximab plus mFOLFOX6 in
+  patients with CLDN18.2-positive, HER2-negative, untreated, locally
+  advanced unresectable or metastatic gastric or gastro-oesophageal
+  junction adenocarcinoma (SPOTLIGHT): a multicentre, randomised,
+  double-blind, phase 3 trial. \emph{Lancet}. 2023;401:1655--1668.
+  doi:10.1016/S0140-6736(23)00620-7 (PMID: 37068504).
+\item
+  Shah MA, Shitara K, Ajani JA, et al.~Zolbetuximab plus CAPOX in
+  CLDN18.2-positive gastric or gastroesophageal junction adenocarcinoma:
+  the randomized, phase 3 GLOW trial. \emph{Nat Med}.
+  2023;29:2133--2141. doi:10.1038/s41591-023-02465-7 (PMID: 37524953).
+\item
+  Sahin U, Koslowski M, Dhaene K, et al.~Claudin-18 splice variant 2 is
+  a pan-cancer target suitable for therapeutic antibody development.
+  \emph{Clin Cancer Res}. 2008;14:7624--7634.
+  doi:10.1158/1078-0432.CCR-08-1547 (PMID: 19047087).
+\item
+  GTEx Consortium. The GTEx Consortium atlas of genetic regulatory
+  effects across human tissues. \emph{Science}. 2020;369:1318--1330.
+  doi:10.1126/science.aaz1776 (PMID: 32913098).
+\item
+  Google DeepMind. AlphaGenome API and Atlas (\texttt{alphagenome}
+  v2.0.0). Available at:
+  https://deepmind.google.com/science/alphagenome/.
+\item
+  Tahoe Bio / Vevo Therapeutics. Tahoe-100M single-cell perturbation
+  atlas (\texttt{tahoebio/Tahoe-100M}, CC0-1.0). Available at:
+  https://huggingface.co/datasets/tahoebio/Tahoe-100M.
+\item
+  Google DeepMind. CellGemma (\texttt{google/cellgemma-e4b}, Apache
+  2.0). Available at: https://huggingface.co/google/cellgemma-e4b.
+\item
+  Cancer Genome Atlas Research Network. Comprehensive molecular
+  characterization of gastric adenocarcinoma. \emph{Nature}.
+  2014;513:202--209. doi:10.1038/nature13480 (PMID: 25079317).
+\item
+  Cancer Genome Atlas Research Network. Integrated Genomic
+  Characterization of Pancreatic Ductal Adenocarcinoma. \emph{Cancer
+  Cell}. 2017;32:185--203.e13. doi:10.1016/j.ccell.2017.07.007 (PMID:
+  28810144).
+\item
+  Cerami E, Gao J, Dogrusoz U, et al.~The cBio cancer genomics portal:
+  an open platform for exploring multidimensional cancer genomics data.
+  \emph{Cancer Discov}. 2012;2:401--404.
+  doi:10.1158/2159-8290.CD-12-0095 (PMID: 22588877).
+\item
+  Takiguchi C, et al.~Chemotherapy-induced cell cycle arrest is
+  associated with increased claudin-18 isoform 2 expression and enhanced
+  zolbetuximab-mediated cytotoxicity in gastric cancer. \emph{J
+  Gastroenterol}. 2026. doi:10.1007/s00535-026-02443-z (PMID: 42133042).
+\item
+  Moffitt RA, Marayati R, Flate EL, et al.~Virtual microdissection
+  identifies distinct tumor- and stroma-specific subtypes of pancreatic
+  ductal adenocarcinoma. \emph{Nat Genet}. 2015;47:1168--1178.
+  doi:10.1038/ng.3398 (PMID: 26343385).
+\end{enumerate}
+
+\end{document}

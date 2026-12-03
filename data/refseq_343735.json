@@ -1,0 +1,22 @@
+[
+  {
+    "evalue": null,
+    "dbname": "RefSeq_mRNA",
+    "version": "3",
+    "display_id": "NM_001002026.3",
+    "primary_id": "NM_001002026",
+    "xref_end": 3347,
+    "score": 16735,
+    "synonyms": [],
+    "xref_start": 1,
+    "info_type": "DIRECT",
+    "description": null,
+    "ensembl_end": 3428,
+    "ensembl_identity": 97,
+    "db_display_name": "RefSeq mRNA",
+    "xref_identity": 100,
+    "cigar_line": "3347M",
+    "ensembl_start": 82,
+    "info_text": "Generated via otherfeatures"
+  }
+]

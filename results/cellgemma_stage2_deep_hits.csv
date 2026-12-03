@@ -1,0 +1,161 @@
+drug_name,chembl_id,in_tahoe,moa,cell_line,organ,dose,cldn18_lfc_mean,cldn18_lfc_std,cldn18_hit_rate,cldn18_best_rank,ag_tf_count_mean,ag_tf_lfc_mean,ag_tfs_seen
+Afatinib,,True,EGFR/ERBB inhibitor,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,1.0,0.0025799065828323365,FOS
+Afatinib,,True,EGFR/ERBB inhibitor,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Afatinib,,True,EGFR/ERBB inhibitor,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,1.0,0.0026239421975333245,GATA6
+Afatinib,,True,EGFR/ERBB inhibitor,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Afatinib,,True,EGFR/ERBB inhibitor,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Afatinib,,True,EGFR/ERBB inhibitor,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.0023728374013444412,
+Afatinib,,True,EGFR/ERBB inhibitor,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.5,0.01377692838141229,JUN
+Afatinib,,True,EGFR/ERBB inhibitor,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Afatinib,,True,EGFR/ERBB inhibitor,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,2.0,0.004004257617634722,"GATA6,JUN"
+Afatinib,,True,EGFR/ERBB inhibitor,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,0.5,0.006652862278860993,GATA6
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.0019713424146175383,
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.0022049457591492684,
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.0029552051884820683,
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00406132235948462,
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,0.5,0.004417546538752504,GATA6
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,1.0,0.014705969393253327,JUN
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00450715281185694,
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,1.0,0.004824515507789329,JUN
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,1.0,0.006341736353351735,JUN
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,1.0,0.016660031126230025,JUN
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,1.0,0.011262382639688439,JUN
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,0.5,0.006081981657189317,JUN
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.5,0.0037889525294303892,JUN
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,1.0,0.0029576050204923377,JUN
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00406132235948462,
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00406132235948462,
+Larotrectinib,,True,Other TK inhibitor,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.0003251418471336365,
+Larotrectinib,,True,Other TK inhibitor,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,1.0,0.0024701856076717378,JUN
+Larotrectinib,,True,Other TK inhibitor,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Larotrectinib,,True,Other TK inhibitor,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,1.0,0.0026527755719143896,JUN
+Larotrectinib,,True,Other TK inhibitor,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.5,0.006037532127811574,JUN
+Larotrectinib,,True,Other TK inhibitor,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Larotrectinib,,True,Other TK inhibitor,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.005037670032470487,
+Larotrectinib,,True,Other TK inhibitor,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,1.5,0.004697846630006097,"FOS,JUN"
+Larotrectinib,,True,Other TK inhibitor,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,1.5,0.017506103662890383,"GATA6,JUN"
+Larotrectinib,,True,Other TK inhibitor,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,2.0,0.025682338772458024,"GATA6,JUN"
+Larotrectinib sulfate,,True,Other TK inhibitor,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Larotrectinib sulfate,,True,Other TK inhibitor,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.5,-0.0037122905254364015,JUN
+Larotrectinib sulfate,,True,Other TK inhibitor,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Larotrectinib sulfate,,True,Other TK inhibitor,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,1.5,0.0010669489216525107,"GATA6,JUN"
+Larotrectinib sulfate,,True,Other TK inhibitor,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.5,0.005622367895557545,JUN
+Larotrectinib sulfate,,True,Other TK inhibitor,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.0025850806006928904,
+Larotrectinib sulfate,,True,Other TK inhibitor,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Larotrectinib sulfate,,True,Other TK inhibitor,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Larotrectinib sulfate,,True,Other TK inhibitor,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,2.0,0.03293759196822066,"GATA6,JUN"
+Larotrectinib sulfate,,True,Other TK inhibitor,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,2.0,0.034184458552044814,"GATA6,JUN"
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,-0.0050272329885046926,
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,1.0,0.019329800046398303,JUN
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,0.5,0.003937229959410616,JUN
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,1.5,0.0017516580206574871,"GATA6,JUN"
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,1.0,0.01651008509215899,KLF5
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,1.0,0.011001589594525286,JUN
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,1.5,0.006198267338913865,"GATA6,JUN"
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,1.5,0.02428043149411678,"FOXA2,JUN"
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,1.0,0.024462617933750153,JUN
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,1.5,0.016410112456651405,"FOS,JUN"
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,2.0,0.0387856893998105,"FOS,JUN"
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,2.0,0.03536595772893634,"FOS,JUN"
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,2.0,0.04463807973952498,"FOS,JUN"
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,2.0,0.01811231543251779,"FOXA2,JUN,KLF5"
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,1.0,0.012176661388366483,JUN
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,2.0,0.0432059337181272,"FOS,JUN"
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,2.0,0.04127917632285971,"FOS,JUN"
+Pioglitazone,,True,unclear,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Pioglitazone,,True,unclear,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004882983863353729,
+Pioglitazone,,True,unclear,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Pioglitazone,,True,unclear,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Pioglitazone,,True,unclear,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Pioglitazone,,True,unclear,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Pioglitazone,,True,unclear,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Pioglitazone,,True,unclear,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Pioglitazone,,True,unclear,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,1.0,0.0044847574812592935,KLF5
+Pioglitazone,,True,unclear,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,2.0,0.02318072885100264,"GATA6,JUN"
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004541575908660889,
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,1.0,0.006942370979231782,JUN
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,2.0,0.020412386654061268,"GATA6,JUN"
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.001630102173658088,
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,2.0,0.008183587042731233,"GATA6,JUN"
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,2.0,0.016567537633818574,"GATA6,JUN"
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.003337189750163816,
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00406132235948462,
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,1.0,0.010834861246985385,GATA6
+Trametinib,,True,MEK inhibitor,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.0033803373575210568,
+Trametinib,,True,MEK inhibitor,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,0.0025407597422599792,
+Trametinib,,True,MEK inhibitor,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,1.0,0.0035203330975491554,GATA6
+Trametinib,,True,MEK inhibitor,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+Trametinib,,True,MEK inhibitor,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Trametinib,,True,MEK inhibitor,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,-0.005315218531177379,
+Trametinib,,True,MEK inhibitor,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.003519101822166704,
+Trametinib,,True,MEK inhibitor,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.0010300865484168752,
+Trametinib,,True,MEK inhibitor,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,1.5,0.012922018094104714,"GATA6,JUN"
+Trametinib,,True,MEK inhibitor,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,2.0,0.014042825697106309,"GATA6,JUN"
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,-0.0019479073584079743,
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.002026966289849952,
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,-0.00012740708771161744,
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.0028496749786427245,
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,2.0,0.030719268022221514,"GATA6,JUN"
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,2.0,0.026426000220817515,"GATA6,JUN"
+palbociclib,,True,CDK inhibitor,A549,Lung,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+palbociclib,,True,CDK inhibitor,A549,Lung,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061320424079895,
+palbociclib,,True,CDK inhibitor,AsPC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,1.0,0.00705885782954283,GATA6
+palbociclib,,True,CDK inhibitor,AsPC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004122168646426871,
+palbociclib,,True,CDK inhibitor,MIA PaCa-2,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.5,0.004426335133030079,JUN
+palbociclib,,True,CDK inhibitor,MIA PaCa-2,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.00465700808854308,
+palbociclib,,True,CDK inhibitor,PANC-1,Pancreas,0.5 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+palbociclib,,True,CDK inhibitor,PANC-1,Pancreas,5.0 uM,0.0,0.0,0.0,-1,0.0,0.004061321364133619,
+palbociclib,,True,CDK inhibitor,SNU-1,Gastric,0.5 uM,0.0,0.0,0.0,-1,1.0,0.011410648821038195,JUN
+palbociclib,,True,CDK inhibitor,SNU-1,Gastric,5.0 uM,0.0,0.0,0.0,-1,2.0,0.0165837053937139,"GATA6,JUN"

@@ -1,0 +1,24 @@
+[
+  {
+    "pmid": "25653098",
+    "title": "Diabetes Induces Aberrant DNA Methylation in the Proximal Tubules of the Kidney.",
+    "authors": [
+      "Marumo T",
+      "Yagi S",
+      "Kawarazaki W",
+      "Nishimoto M",
+      "Ayuzawa N",
+      "Watanabe A",
+      "Ueda K",
+      "Hirahashi J",
+      "Hishikawa K",
+      "Sakurai H",
+      "Shiota K",
+      "Fujita T"
+    ],
+    "journal": "Journal of the American Society of Nephrology : JASN",
+    "pubdate": "2015 Oct",
+    "doi": "10.1681/ASN.2014070665",
+    "abstract": "Epigenetic mechanisms may underlie the progression of diabetic kidney disease. Because the kidney is a heterogeneous organ with different cell types, we investigated DNA methylation status of the kidney in a cell type-specific manner. We first identified genes specifically demethylated in the normal proximal tubules obtained from control db/m mice, and next delineated the candidate disease-modifying genes bearing aberrant DNA methylation induced by diabetes using db/db mice. Genes involved in glucose metabolism, including Sglt2, Pck1, and G6pc, were selectively hypomethylated in the proximal tubules in control mice. Hnf4a, a transcription factor regulating transporters for reabsorption, was also selectively demethylated. In diabetic mice, aberrant hypomethylation of Agt, Abcc4, Cyp4a10, Glut5, and Met and hypermethylation of Kif20b, Cldn18, and Slco1a1 were observed. Time-dependent demethylation of Agt, a marker of diabetic kidney disease, was accompanied by histone modification changes. Furthermore, inhibition of DNA methyltransferase or histone deacetylase increased Agt mRNA in cultured human proximal tubular cells. Aberrant DNA methylation and concomitant changes in histone modifications and mRNA expression in the diabetic kidney were resistant to antidiabetic treatment with pioglitazone. These results suggest that an epigenetic switch involving aberrant DNA methylation causes persistent mRNA expression of select genes that may lead to phenotype changes of the proximal tubules in diabetic kidney disease."
+  }
+]

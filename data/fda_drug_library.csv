@@ -1,0 +1,173 @@
+drug_name,drug_name_upper,chembl_id,canonical_smiles,first_approval,mw,oral,source,in_tahoe,moa
+Bortezomib,BORTEZOMIB,,B(C(CC(C)C)NC(=O)C(CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O,,,True,tahoe_calibration,True,Proteasome inhibitor
+Belinostat,BELINOSTAT,,C1=CC=C(C=C1)NS(=O)(=O)C2=CC=CC(=C2)C=CC(=O)NO,,,True,tahoe_calibration,True,HDAC inhibitor
+Decitabine,DECITABINE,,C1C(C(OC1N2C=NC(=NC2=O)N)CO)O,,,True,tahoe_calibration,True,DNA methyltransferase inhibitor
+Cobimetinib,COBIMETINIB,,C1CCNC(C1)C2(CN(C2)C(=O)C3=C(C(=C(C=C3)F)F)NC4=C(C=C(C=C4)I)F)O,,,True,tahoe_calibration,True,MEK inhibitor
+palbociclib,PALBOCICLIB,,CC1=C(C(=O)N(C2=NC(=NC=C12)NC3=NC=C(C=C3)N4CCNCC4)C5CCCC5)C(=O)C,,,True,tahoe_calibration,True,CDK inhibitor
+Panobinostat,PANOBINOSTAT,,CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)C=CC(=O)NO,,,True,tahoe_calibration,True,HDAC inhibitor
+Alpelisib,ALPELISIB,,CC1=C(SC(=N1)NC(=O)N2CCCC2C(=O)N)C3=CC(=NC=C3)C(C)(C)C(F)(F)F,,,True,tahoe_calibration,True,PI3K/AKT inhibitor
+Trametinib,TRAMETINIB,,CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5,,,True,tahoe_calibration,True,MEK inhibitor
+Celecoxib,CELECOXIB,,CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,,,True,tahoe_calibration,True,Cyclooxygenase inhibitor
+Bexarotene,BEXAROTENE,,CC1=CC2=C(C=C1C(=C)C3=CC=C(C=C3)C(=O)O)C(CCC2(C)C)(C)C,,,True,tahoe_calibration,True,Retinoic receptor agonist
+Dexamethasone,DEXAMETHASONE,,CC1CC2C3CCC4=CC(=O)C=CC4(C3(C(CC2(C1(C(=O)CO)O)C)O)F)C,,,True,tahoe_calibration,True,Glucocorticoid receptor agonist
+Temsirolimus,TEMSIROLIMUS,,CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)OC(=O)C(C)(CO)CO)C)C)O)OC)C)C)C)OC,,,True,tahoe_calibration,True,MTOR inhibitor
+Everolimus,EVEROLIMUS,,CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)OCCO)C)C)O)OC)C)C)C)OC,,,True,tahoe_calibration,True,MTOR inhibitor
+Tofacitinib,TOFACITINIB,,CC1CCN(CC1N(C)C2=NC=NC3=C2C=CN3)C(=O)CC#N,,,True,tahoe_calibration,True,JAK/STAT inhibitor
+Pioglitazone,PIOGLITAZONE,,CCC1=CN=C(C=C1)CCOC2=CC=C(C=C2)CC3C(=O)NC(=O)S3,,,True,tahoe_calibration,True,unclear
+Abemaciclib,ABEMACICLIB,,CCN1CCN(CC1)CC2=CN=C(C=C2)NC3=NC=C(C(=N3)C4=CC5=C(C(=C4)F)N=C(N5C(C)C)C)F,,,True,tahoe_calibration,True,CDK inhibitor
+Afatinib,AFATINIB,,CN(C)CC=CC(=O)NC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC(=C(C=C3)F)Cl)OC4CCOC4,,,True,tahoe_calibration,True,EGFR/ERBB inhibitor
+Rosiglitazone,ROSIGLITAZONE,,CN(CCOC1=CC=C(C=C1)CC2C(=O)NC(=O)S2)C3=CC=CC=N3,,,True,tahoe_calibration,True,unclear
+Erlotinib,ERLOTINIB,,COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC,,,True,tahoe_calibration,True,EGFR/ERBB inhibitor
+Ixazomib,IXAZOMIB,,B(C(CC(C)C)NC(=O)CNC(=O)C1=C(C=CC(=C1)Cl)Cl)(O)O,,,True,tahoe_calibration,True,Proteasome inhibitor
+Ixazomib citrate,IXAZOMIB CITRATE,,B1(OC(=O)C(O1)(CC(=O)O)CC(=O)O)C(CC(C)C)NC(=O)CNC(=O)C2=C(C=CC(=C2)Cl)Cl,,,True,tahoe_calibration,True,Proteasome inhibitor
+Bisoprolol (hemifumarate),BISOPROLOL (HEMIFUMARATE),,C.CC(C)NCC(COC1=CC=C(C=C1)COCCOC(C)C)O.C(=CC(=O)O)C(=O)O,,,True,tahoe_calibration,True,Adrenoceptor agonist
+Hydroxyurea,HYDROXYUREA,,C(=O)(N)NO,,,True,tahoe_calibration,True,DNA synthesis/repair inhibitor
+5-Fluorouracil,5-FLUOROURACIL,,C1=C(C(=O)NC(=O)N1)F,,,True,tahoe_calibration,True,DNA synthesis/repair inhibitor
+Vilanterol,VILANTEROL,,C1=CC(=C(C(=C1)Cl)COCCOCCCCCCNCC(C2=CC(=C(C=C2)O)CO)O)Cl,,,True,tahoe_calibration,True,Adrenoceptor agonist
+Balsalazide (sodium hydrate),BALSALAZIDE (SODIUM HYDRATE),,C1=CC(=CC=C1C(=O)NCCC(=O)[O-])N=NC2=CC(=C(C=C2)[O-])C(=O)O.O.O.[Na+].[Na+],,,True,tahoe_calibration,True,JAK/STAT inhibitor
+Tucidinostat,TUCIDINOSTAT,,C1=CC(=CN=C1)C=CC(=O)NCC2=CC=C(C=C2)C(=O)NC3=C(C=C(C=C3)F)N,,,True,tahoe_calibration,True,HDAC inhibitor
+Pexidartinib (hydrochloride),PEXIDARTINIB (HYDROCHLORIDE),,C1=CC(=NC=C1CC2=CNC3=C2C=C(C=N3)Cl)NCC4=CN=C(C=C4)C(F)(F)F.Cl,,,True,tahoe_calibration,True,Multi-TK inhibitor
+Salicylic acid,SALICYLIC ACID,,C1=CC=C(C(=C1)C(=O)O)O,,,True,tahoe_calibration,True,Cyclooxygenase inhibitor
+Oxaprozin,OXAPROZIN,,C1=CC=C(C=C1)C2=C(OC(=N2)CCC(=O)O)C3=CC=CC=C3,,,True,tahoe_calibration,True,Cyclooxygenase inhibitor
+Carbamazepine,CARBAMAZEPINE,,C1=CC=C2C(=C1)C=CC3=CC=CC=C3N2C(=O)N,,,True,tahoe_calibration,True,HDAC inhibitor
+5-Azacytidine,5-AZACYTIDINE,,C1=NC(=NC(=O)N1C2C(C(C(O2)CO)O)O)N,,,True,tahoe_calibration,True,DNA methyltransferase inhibitor
+Larotrectinib,LAROTRECTINIB,,C1CC(N(C1)C2=NC3=C(C=NN3C=C2)NC(=O)N4CCC(C4)O)C5=C(C=CC(=C5)F)F,,,True,tahoe_calibration,True,Other TK inhibitor
+Larotrectinib sulfate,LAROTRECTINIB SULFATE,,C1CC(N(C1)C2=NC3=C(C=NN3C=C2)NC(=O)N4CCC(C4)O)C5=C(C=CC(=C5)F)F.OS(=O)(=O)O,,,True,tahoe_calibration,True,Other TK inhibitor
+Filgotinib,FILGOTINIB,,C1CC1C(=O)NC2=NN3C(=N2)C=CC=C3C4=CC=C(C=C4)CN5CCS(=O)(=O)CC5,,,True,tahoe_calibration,True,JAK/STAT inhibitor
+Phenobarbital,PHENOBARBITAL,CHEMBL40,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,2022.0,232.24,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Neostigmine,NEOSTIGMINE,CHEMBL278020,CN(C)C(=O)Oc1cccc([N+](C)(C)C)c1,2013.0,223.3,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Benznidazole,BENZNIDAZOLE,CHEMBL110,O=C(Cn1ccnc1[N+](=O)[O-])NCc1ccccc1,2017.0,260.25,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Maralixibat Chloride,MARALIXIBAT CHLORIDE,CHEMBL17879,CCCCC1(CCCC)CS(=O)(=O)c2ccc(N(C)C)cc2[C@@H](c2ccc(OCc3ccc(C[N+]45CCN(CC4)CC5)cc3)cc2)[C@H]1O.[Cl-],2021.0,710.42,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Lofexidine,LOFEXIDINE,CHEMBL17860,CC(Oc1c(Cl)cccc1Cl)C1=NCCN1,2018.0,259.14,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Macimorelin,MACIMORELIN,CHEMBL278623,CC(C)(N)C(=O)N[C@H](Cc1c[nH]c2ccccc12)C(=O)N[C@H](Cc1c[nH]c2ccccc12)NC=O,2017.0,474.57,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Miltefosine,MILTEFOSINE,CHEMBL125,CCCCCCCCCCCCCCCCOP(=O)([O-])OCC[N+](C)(C)C,2014.0,407.58,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Xanomeline,XANOMELINE,CHEMBL21536,CCCCCCOc1nsnc1C1=CCCN(C)C1,2024.0,281.42,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Gepirone,GEPIRONE,CHEMBL284092,CC1(C)CC(=O)N(CCCCN2CCN(c3ncccn3)CC2)C(=O)C1,2023.0,359.47,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Nifurtimox,NIFURTIMOX,CHEMBL290960,CC1CS(=O)(=O)CCN1/N=C/c1ccc([N+](=O)[O-])o1,2020.0,287.3,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Edaravone,EDARAVONE,CHEMBL290916,CC1=NN(c2ccccc2)C(=O)C1,2017.0,174.2,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Ezogabine,EZOGABINE,CHEMBL41355,CCOC(=O)Nc1ccc(NCc2ccc(F)cc2)cc1N,2011.0,303.34,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Bosutinib,BOSUTINIB,CHEMBL288441,COc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,2012.0,530.46,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Pomalidomide,POMALIDOMIDE,CHEMBL43452,Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O,2013.0,273.25,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Cantharidin,CANTHARIDIN,CHEMBL48449,C[C@@]12C(=O)OC(=O)[C@]1(C)[C@H]1CC[C@@H]2O1,2023.0,196.2,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Levoketoconazole,LEVOKETOCONAZOLE,CHEMBL295698,CC(=O)N1CCN(c2ccc(OC[C@@H]3CO[C@@](Cn4ccnc4)(c4ccc(Cl)cc4Cl)O3)cc2)CC1,2021.0,531.44,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Tafenoquine,TAFENOQUINE,CHEMBL298470,COc1cc(C)c2c(Oc3cccc(C(F)(F)F)c3)c(OC)cc(NC(C)CCCN)c2n1,2018.0,463.5,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Safinamide Mesylate,SAFINAMIDE MESYLATE,CHEMBL48582,CS(=O)(=O)O.C[C@H](NCc1ccc(OCc2cccc(F)c2)cc1)C(N)=O,2015.0,398.46,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Levacetylleucine,LEVACETYLLEUCINE,CHEMBL56021,CC(=O)N[C@@H](CC(C)C)C(=O)O,2024.0,173.21,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Teriflunomide,TERIFLUNOMIDE,CHEMBL973,C/C(O)=C(\C#N)C(=O)Nc1ccc(C(F)(F)F)cc1,2012.0,270.21,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Tipiracil Hydrochloride,TIPIRACIL HYDROCHLORIDE,CHEMBL65375,Cl.N=C1CCCN1Cc1[nH]c(=O)[nH]c(=O)c1Cl,2015.0,279.13,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Crinecerfont,CRINECERFONT,CHEMBL291657,C#CCN(c1nc(-c2cc(C)c(OC)cc2Cl)c(C)s1)[C@@H](CC1CC1)c1ccc(C)c(F)c1,2024.0,483.05,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Viloxazine,VILOXAZINE,CHEMBL306700,CCOc1ccccc1OCC1CNCCO1,2021.0,237.3,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Fingolimod,FINGOLIMOD,CHEMBL314854,CCCCCCCCc1ccc(CCC(N)(CO)CO)cc1,2010.0,307.48,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Levomilnacipran,LEVOMILNACIPRAN,CHEMBL99946,CCN(CC)C(=O)[C@@]1(c2ccccc2)C[C@H]1CN,2013.0,246.35,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Migalastat,MIGALASTAT,CHEMBL110458,OC[C@H]1NC[C@H](O)[C@@H](O)[C@H]1O,2016.0,163.17,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Cangrelor,CANGRELOR,CHEMBL334966,CSCCNc1nc(SCCC(F)(F)F)nc2c1ncn2[C@@H]1O[C@H](COP(=O)(O)OP(=O)(O)C(Cl)(Cl)P(=O)(O)O)[C@@H](O)[C@H]1O,2015.0,776.37,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Peramivir Anhydrous,PERAMIVIR ANHYDROUS,CHEMBL139367,CCC(CC)[C@H](NC(C)=O)[C@@H]1[C@H](O)[C@@H](C(=O)O)C[C@H]1NC(=N)N,2014.0,328.41,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Phenobarbital Sodium,PHENOBARBITAL SODIUM,CHEMBL149972,CCC1(c2ccccc2)C(=O)N=C([O-])NC1=O.[Na+],2022.0,254.22,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Pixantrone,PIXANTRONE,CHEMBL167731,NCCNc1ccc(NCCN)c2c1C(=O)c1ccncc1C2=O,2012.0,325.37,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Lomitapide,LOMITAPIDE,CHEMBL354541,O=C(NC1CCN(CCCCC2(C(=O)NCC(F)(F)F)c3ccccc3-c3ccccc32)CC1)c1ccccc1-c1ccc(C(F)(F)F)cc1,2012.0,693.73,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Rilpivirine,RILPIVIRINE,CHEMBL175691,Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1,2011.0,366.43,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Sparsentan,SPARSENTAN,CHEMBL539423,CCCCC1=NC2(CCCC2)C(=O)N1Cc1ccc(-c2ccccc2S(=O)(=O)Nc2noc(C)c2C)c(COCC)c1,2023.0,592.76,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Lorcaserin,LORCASERIN,CHEMBL360328,C[C@H]1CNCCc2ccc(Cl)cc21,2012.0,195.69,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Vilazodone,VILAZODONE,CHEMBL439849,N#Cc1ccc2[nH]cc(CCCCN3CCN(c4ccc5oc(C(N)=O)cc5c4)CC3)c2c1,2011.0,441.54,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Methylene Blue Cation,METHYLENE BLUE CATION,CHEMBL191083,CN(C)c1ccc2nc3ccc(=[N+](C)C)cc-3sc2c1,2011.0,284.41,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Esflurbiprofen,ESFLURBIPROFEN,CHEMBL435298,C[C@H](C(=O)O)c1ccc(-c2ccccc2)c(F)c1,2015.0,244.26,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Cannabidiol,CANNABIDIOL,CHEMBL190461,C=C(C)[C@@H]1CCC(C)=C[C@H]1c1c(O)cc(CCCCC)cc1O,2018.0,314.47,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Roflumilast,ROFLUMILAST,CHEMBL193240,O=C(Nc1c(Cl)cncc1Cl)c1ccc(OC(F)F)c(OCC2CC2)c1,2010.0,403.21,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Samidorphan,SAMIDORPHAN,CHEMBL426084,NC(=O)c1ccc2c(c1O)[C@]13CCN(CC4CC4)[C@H](C2)[C@]1(O)CCC(=O)C3,2021.0,370.45,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Trofinetide,TROFINETIDE,CHEMBL197084,C[C@@]1(C(=O)N[C@@H](CCC(=O)O)C(=O)O)CCCN1C(=O)CN,2023.0,315.33,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Maralixibat,MARALIXIBAT,CHEMBL363392,CCCCC1(CCCC)CS(=O)(=O)c2ccc(N(C)C)cc2[C@@H](c2ccc(OCc3ccc(C[N+]45CCN(CC4)CC5)cc3)cc2)[C@H]1O,2021.0,674.97,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Cocaine,COCAINE,CHEMBL370805,COC(=O)[C@H]1[C@@H](OC(=O)c2ccccc2)C[C@@H]2CC[C@H]1N2C,2017.0,303.36,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Elvitegravir,ELVITEGRAVIR,CHEMBL204656,COc1cc2c(cc1Cc1cccc(Cl)c1F)c(=O)c(C(=O)O)cn2[C@H](CO)C(C)C,2012.0,447.89,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Brincidofovir,BRINCIDOFOVIR,CHEMBL203321,CCCCCCCCCCCCCCCCOCCCOP(=O)(O)CO[C@H](CO)Cn1ccc(N)nc1=O,2021.0,561.7,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Netupitant,NETUPITANT,CHEMBL206253,Cc1ccccc1-c1cc(N2CCN(C)CC2)ncc1N(C)C(=O)C(C)(C)c1cc(C(F)(F)F)cc(C(F)(F)F)c1,2014.0,578.6,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Cholic Acid,CHOLIC ACID,CHEMBL205596,C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C,2013.0,408.58,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Brexanolone,BREXANOLONE,CHEMBL207538,CC(=O)[C@H]1CC[C@H]2[C@@H]3CC[C@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C,2019.0,318.5,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Ephedrine,EPHEDRINE,CHEMBL211456,CN[C@@H](C)[C@H](O)c1ccccc1,2016.0,165.24,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Tavaborole,TAVABOROLE,CHEMBL443052,OB1OCc2cc(F)ccc21,2014.0,151.93,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Neostigmine Methylsulfate,NEOSTIGMINE METHYLSULFATE,CHEMBL211471,CN(C)C(=O)Oc1cccc([N+](C)(C)C)c1.COS(=O)(=O)[O-],2013.0,334.39,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Forodesine,FORODESINE,CHEMBL218291,O=c1[nH]cnc2c([C@@H]3N[C@H](CO)[C@@H](O)[C@H]3O)c[nH]c12,2017.0,266.26,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Boceprevir,BOCEPREVIR,CHEMBL218394,CC(C)(C)NC(=O)N[C@H](C(=O)N1C[C@H]2[C@@H]([C@H]1C(=O)NC(CC1CCC1)C(=O)C(N)=O)C2(C)C)C(C)(C)C,2011.0,519.69,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Diquafosol,DIQUAFOSOL,CHEMBL221326,O=c1ccn([C@@H]2O[C@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)OP(=O)(O)OC[C@H]3O[C@@H](n4ccc(=O)[nH]c4=O)[C@H](O)[C@@H]3O)[C@@H](O)[C@H]2O)c(=O)[nH]1,2010.0,790.31,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Favipiravir,FAVIPIRAVIR,CHEMBL221722,NC(=O)c1nc(F)cnc1O,2014.0,157.1,False,chembl_2010plus,False,ChEMBL_FDA_Approved
+Bedaquiline,BEDAQUILINE,CHEMBL376488,COc1nc2ccc(Br)cc2cc1[C@@H](c1ccccc1)[C@@](O)(CCN(C)C)c1cccc2ccccc12,2012.0,555.52,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Alogliptin Benzoate,ALOGLIPTIN BENZOATE,CHEMBL227529,Cn1c(=O)cc(N2CCC[C@@H](N)C2)n(Cc2ccccc2C#N)c1=O.O=C(O)c1ccccc1,2013.0,461.52,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Alogliptin,ALOGLIPTIN,CHEMBL376359,Cn1c(=O)cc(N2CCC[C@@H](N)C2)n(Cc2ccccc2C#N)c1=O,2013.0,339.4,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Pretomanid,PRETOMANID,CHEMBL227875,O=[N+]([O-])c1cn2c(n1)OC[C@@H](OCc1ccc(OC(F)(F)F)cc1)C2,2019.0,359.26,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Seladelpar,SELADELPAR,CHEMBL230158,CCO[C@H](COc1ccc(C(F)(F)F)cc1)CSc1ccc(OCC(=O)O)c(C)c1,2024.0,444.47,True,chembl_2010plus,False,ChEMBL_FDA_Approved
+Gemifloxacin,GEMIFLOXACIN,CHEMBL430,CO/N=C1\CN(c2nc3c(cc2F)c(=O)c(C(=O)O)cn3C2CC2)CC1CN,2003.0,389.39,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Melagatran,MELAGATRAN,CHEMBL266349,N=C(N)c1ccc(CNC(=O)[C@@H]2CCN2C(=O)[C@H](NCC(=O)O)C2CCCCC2)cc1,2004.0,429.52,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Melatonin,MELATONIN,CHEMBL45,COc1ccc2[nH]cc(CCNC(C)=O)c2c1,2007.0,232.28,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Apomorphine,APOMORPHINE,CHEMBL53,CN1CCc2cccc3c2[C@H]1Cc1ccc(O)c(O)c1-3,2001.0,267.33,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Iloprost,ILOPROST,CHEMBL494,CC#CCC(C)[C@H](O)/C=C/[C@@H]1[C@H]2C/C(=C/CCCC(=O)O)C[C@H]2C[C@H]1O,2003.0,360.49,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Agomelatine,AGOMELATINE,CHEMBL10878,COc1ccc2cccc(CCNC(C)=O)c2c1,2009.0,243.31,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Vorinostat,VORINOSTAT,CHEMBL98,O=C(CCCCCCC(=O)Nc1ccccc1)NO,2006.0,264.32,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Iloperidone,ILOPERIDONE,CHEMBL14376,COc1cc(C(C)=O)ccc1OCCCN1CCC(c2noc3cc(F)ccc23)CC1,2009.0,426.49,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Lapatinib,LAPATINIB,CHEMBL554,CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1,2007.0,581.07,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Plerixafor,PLERIXAFOR,CHEMBL18442,c1cc(CN2CCCNCCNCCCNCC2)ccc1CN1CCCNCCNCCCNCC1,2008.0,502.8,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Sitaxentan,SITAXENTAN,CHEMBL282724,Cc1cc2c(cc1CC(=O)c1sccc1S(=O)(=O)Nc1onc(C)c1Cl)OCO2,2006.0,454.91,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Linezolid,LINEZOLID,CHEMBL126,CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1,2000.0,337.35,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Atomoxetine,ATOMOXETINE,CHEMBL641,CNCC[C@@H](Oc1ccccc1C)c1ccccc1,2002.0,255.36,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Nebivolol,NEBIVOLOL,CHEMBL434394,OC(CNCC(O)C1CCc2cc(F)ccc2O1)C1CCc2cc(F)ccc2O1,2007.0,405.44,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Galantamine,GALANTAMINE,CHEMBL659,COc1ccc2c3c1O[C@H]1C[C@@H](O)C=C[C@@]31CCN(C)C2,2001.0,287.36,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Tetracaine,TETRACAINE,CHEMBL698,CCCCNc1ccc(C(=O)OCCN(C)C)cc1,2005.0,264.37,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Ziprasidone,ZIPRASIDONE,CHEMBL708,O=C1Cc2cc(CCN3CCN(c4nsc5ccccc45)CC3)c(Cl)cc2N1,2001.0,412.95,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Alfuzosin,ALFUZOSIN,CHEMBL709,COc1cc2nc(N(C)CCCNC(=O)C3CCCO3)nc(N)c2cc1OC,2003.0,389.46,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Entecavir Anhydrous,ENTECAVIR ANHYDROUS,CHEMBL713,C=C1[C@H](CO)[C@@H](O)C[C@@H]1n1cnc2c(=O)[nH]c(N)nc21,2005.0,277.28,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Zonisamide,ZONISAMIDE,CHEMBL750,NS(=O)(=O)Cc1noc2ccccc12,2000.0,212.23,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Pentetic Acid,PENTETIC ACID,CHEMBL780,O=C(O)CN(CCN(CC(=O)O)CC(=O)O)CCN(CC(=O)O)CC(=O)O,2004.0,393.35,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Nateglinide,NATEGLINIDE,CHEMBL783,CC(C)[C@H]1CC[C@H](C(=O)N[C@H](Cc2ccccc2)C(=O)O)CC1,2000.0,317.43,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Memantine,MEMANTINE,CHEMBL807,CC12CC3CC(C)(C1)CC(N)(C3)C2,2002.0,179.31,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Lumefantrine,LUMEFANTRINE,CHEMBL38827,CCCCN(CCCC)CC(O)c1cc(Cl)cc2c1-c1ccc(Cl)cc1/C2=C/c1ccc(Cl)cc1,2009.0,528.95,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Dexmethylphenidate,DEXMETHYLPHENIDATE,CHEMBL827,COC(=O)[C@H](c1ccccc1)[C@H]1CCCCN1,2001.0,233.31,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Lenalidomide,LENALIDOMIDE,CHEMBL848,Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O,2005.0,259.26,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Bazedoxifene,BAZEDOXIFENE,CHEMBL46740,Cc1c(-c2ccc(O)cc2)n(Cc2ccc(OCCN3CCCCCC3)cc2)c2ccc(O)cc12,2009.0,470.61,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Parecoxib Sodium,PARECOXIB SODIUM,CHEMBL296913,CCC(=O)[N-]S(=O)(=O)c1ccc(-c2c(-c3ccccc3)noc2C)cc1.[Na+],2002.0,392.41,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Mycophenolic Acid,MYCOPHENOLIC ACID,CHEMBL866,COc1c(C)c2c(c(O)c1C/C=C(\C)CCC(=O)O)C(=O)OC2,2004.0,320.34,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Omacetaxine Mepesuccinate,OMACETAXINE MEPESUCCINATE,CHEMBL46286,COC(=O)C[C@](O)(CCCC(C)(C)O)C(=O)O[C@@H]1C(OC)=C[C@]23CCCN2CCc2cc4c(cc2[C@H]13)OCO4,2009.0,545.63,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Emtricitabine,EMTRICITABINE,CHEMBL885,Nc1nc(=O)n([C@@H]2CS[C@H](CO)O2)cc1F,2003.0,247.25,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Rasagiline,RASAGILINE,CHEMBL887,C#CCN[C@@H]1CCc2ccccc21,2005.0,171.24,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Dexmethylphenidate Hydrochloride,DEXMETHYLPHENIDATE HYDROCHLORIDE,CHEMBL904,COC(=O)[C@H](c1ccccc1)[C@H]1CCCCN1.Cl,2001.0,269.77,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Adefovir Dipivoxil,ADEFOVIR DIPIVOXIL,CHEMBL922,CC(C)(C)C(=O)OCOP(=O)(COCCn1cnc2c(N)ncnc21)OCOC(=O)C(C)(C)C,2002.0,501.48,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Zoledronic Acid Anhydrous,ZOLEDRONIC ACID ANHYDROUS,CHEMBL924,O=P(O)(O)C(O)(Cn1ccnc1)P(=O)(O)O,2001.0,272.09,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Lacosamide,LACOSAMIDE,CHEMBL58323,COC[C@@H](NC(C)=O)C(=O)NCc1ccccc1,2008.0,250.3,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Imatinib,IMATINIB,CHEMBL941,Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1,2001.0,493.62,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Bisacodyl,BISACODYL,CHEMBL942,CC(=O)Oc1ccc(C(c2ccc(OC(C)=O)cc2)c2ccccn2)cc1,2004.0,361.4,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Capsaicin,CAPSAICIN,CHEMBL294199,COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O,2009.0,305.42,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Bosentan,BOSENTAN,CHEMBL957,COc1ccccc1Oc1c(NS(=O)(=O)c2ccc(C(C)(C)C)cc2)nc(-c2ncccn2)nc1OCCO,2001.0,551.63,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Guaifenesin,GUAIFENESIN,CHEMBL980,COc1ccccc1OCC(O)CO,2002.0,198.22,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Fenofibric Acid,FENOFIBRIC ACID,CHEMBL981,CC(C)(Oc1ccc(C(=O)c2ccc(Cl)cc2)cc1)C(=O)O,2008.0,318.76,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Clobazam,CLOBAZAM,CHEMBL70418,CN1C(=O)CC(=O)N(c2ccccc2)c2cc(Cl)ccc21,2005.0,300.75,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Etravirine,ETRAVIRINE,CHEMBL308954,Cc1cc(C#N)cc(C)c1Oc1nc(Nc2ccc(C#N)cc2)nc(N)c1Br,2008.0,435.29,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Nepafenac,NEPAFENAC,CHEMBL1021,NC(=O)Cc1cccc(C(=O)c2ccccc2)c1N,2005.0,254.29,False,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Tegaserod,TEGASEROD,CHEMBL76370,CCCCCNC(=N)N/N=C/c1c[nH]c2ccc(OC)cc12,2002.0,301.39,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Miglustat,MIGLUSTAT,CHEMBL1029,CCCCN1C[C@H](O)[C@@H](O)[C@H](O)[C@H]1CO,2002.0,219.28,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Pregabalin,PREGABALIN,CHEMBL1059,CC(C)C[C@H](CN)CC(=O)O,2004.0,159.23,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Oxcarbazepine,OXCARBAZEPINE,CHEMBL1068,NC(=O)N1c2ccccc2CC(=O)c2ccccc21,2000.0,252.27,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Eslicarbazepine Acetate,ESLICARBAZEPINE ACETATE,CHEMBL87992,CC(=O)O[C@H]1Cc2ccccc2N(C(N)=O)c2ccccc21,2009.0,296.33,True,chembl_2000_2009,False,ChEMBL_FDA_Approved
+Prazosin,PRAZOSIN,CHEMBL2,COc1cc2nc(N3CCN(C(=O)c4ccco4)CC3)nc(N)c2cc1OC,1976.0,383.41,True,chembl_classic,False,ChEMBL_FDA_Approved
+Nicotine,NICOTINE,CHEMBL3,CN1CCC[C@H]1c1cccnc1,1984.0,162.24,True,chembl_classic,False,ChEMBL_FDA_Approved
+Ofloxacin,OFLOXACIN,CHEMBL4,CC1COc2c(N3CCN(C)CC3)c(F)cc3c(=O)c(C(=O)O)cn1c23,1990.0,361.37,True,chembl_classic,False,ChEMBL_FDA_Approved
+Nalidixic Acid,NALIDIXIC ACID,CHEMBL5,CCn1cc(C(=O)O)c(=O)c2ccc(C)nc21,1964.0,232.24,True,chembl_classic,False,ChEMBL_FDA_Approved
+Indomethacin,INDOMETHACIN,CHEMBL6,COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1,1965.0,357.79,True,chembl_classic,False,ChEMBL_FDA_Approved
+Sulbactam,SULBACTAM,CHEMBL403,CC1(C)[C@H](C(=O)O)N2C(=O)C[C@H]2S1(=O)=O,1986.0,233.24,False,chembl_classic,False,ChEMBL_FDA_Approved
+Tazobactam,TAZOBACTAM,CHEMBL404,C[C@]1(Cn2ccnn2)[C@H](C(=O)O)N2C(=O)C[C@H]2S1(=O)=O,1993.0,300.3,False,chembl_classic,False,ChEMBL_FDA_Approved
+Ciprofloxacin,CIPROFLOXACIN,CHEMBL8,O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O,1987.0,331.35,True,chembl_classic,False,ChEMBL_FDA_Approved
+Norfloxacin,NORFLOXACIN,CHEMBL9,CCn1cc(C(=O)O)c(=O)c2cc(F)c(N3CCNCC3)cc21,1986.0,319.34,True,chembl_classic,False,ChEMBL_FDA_Approved
+Isosorbide Dinitrate,ISOSORBIDE DINITRATE,CHEMBL6622,O=[N+]([O-])O[C@H]1CO[C@H]2[C@@H]1OC[C@H]2O[N+](=O)[O-],1986.0,236.14,True,chembl_classic,False,ChEMBL_FDA_Approved
+Mianserin,MIANSERIN,CHEMBL6437,CN1CCN2c3ccccc3Cc3ccccc3C2C1,,264.37,False,chembl_classic,False,ChEMBL_FDA_Approved
+Imipramine,IMIPRAMINE,CHEMBL11,CN(C)CCCN1c2ccccc2CCc2ccccc21,1959.0,280.42,True,chembl_classic,False,ChEMBL_FDA_Approved
+Indapamide,INDAPAMIDE,CHEMBL406,CC1Cc2ccccc2N1NC(=O)c1ccc(Cl)c(S(N)(=O)=O)c1,1983.0,365.84,True,chembl_classic,False,ChEMBL_FDA_Approved
+Flumazenil,FLUMAZENIL,CHEMBL407,CCOC(=O)c1ncn2c1CN(C)C(=O)c1cc(F)ccc1-2,1991.0,303.29,False,chembl_classic,False,ChEMBL_FDA_Approved
+Troglitazone,TROGLITAZONE,CHEMBL408,Cc1c(C)c2c(c(C)c1O)CCC(C)(COc1ccc(CC3SC(=O)NC3=O)cc1)O2,1997.0,441.55,True,chembl_classic,False,ChEMBL_FDA_Approved
+Diazepam,DIAZEPAM,CHEMBL12,CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21,1963.0,284.75,True,chembl_classic,False,ChEMBL_FDA_Approved
+Metoprolol,METOPROLOL,CHEMBL13,COCCc1ccc(OCC(O)CNC(C)C)cc1,1978.0,267.37,True,chembl_classic,False,ChEMBL_FDA_Approved
+Diethylstilbestrol,DIETHYLSTILBESTROL,CHEMBL411,CC/C(=C(/CC)c1ccc(O)cc1)c1ccc(O)cc1,1973.0,268.36,True,chembl_classic,False,ChEMBL_FDA_Approved
+Mecamylamine,MECAMYLAMINE,CHEMBL267936,CNC1(C)C2CCC(C2)C1(C)C,1956.0,167.3,True,chembl_classic,False,ChEMBL_FDA_Approved
+Carbachol,CARBACHOL,CHEMBL14,C[N+](C)(C)CCOC(N)=O.[Cl-],1972.0,182.65,False,chembl_classic,False,ChEMBL_FDA_Approved
+Olaparib,OLAPARIB,CHEMBL521686,O=C(c1cc(Cc2n[nH]c(=O)c3ccccc23)ccc1F)N1CCN(C(=O)C2CC2)CC1,2014.0,434.47,True,chembl_targeted_gi_epi,True,Targeted_GI_Epigenetic_FDA
+Obeticholic Acid,OBETICHOLIC ACID,CHEMBL566315,CC[C@H]1[C@@H](O)[C@@H]2[C@H](CC[C@]3(C)[C@@H]([C@H](C)CCC(=O)O)CC[C@@H]23)[C@@]2(C)CC[C@@H](O)C[C@@H]12,2016.0,420.63,True,chembl_targeted_gi_epi,False,Targeted_GI_Epigenetic_FDA
+Azacitidine,AZACITIDINE,CHEMBL1489,Nc1ncn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c(=O)n1,2004.0,244.21,True,chembl_targeted_gi_epi,False,Targeted_GI_Epigenetic_FDA
+Tretinoin,TRETINOIN,CHEMBL38,CC1=C(/C=C/C(C)=C/C=C/C(C)=C/C(=O)O)C(C)(C)CCC1,1971.0,300.44,True,chembl_targeted_gi_epi,False,Targeted_GI_Epigenetic_FDA
+Irinotecan,IRINOTECAN,CHEMBL481,CCc1c2c(nc3ccc(OC(=O)N4CCC(N5CCCCC5)CC4)cc13)-c1cc3c(c(=O)n1C2)COC(=O)[C@]3(O)CC,1996.0,586.69,False,chembl_targeted_gi_epi,True,Targeted_GI_Epigenetic_FDA
+Valproic Acid,VALPROIC ACID,CHEMBL109,CCCC(CCC)C(=O)O,1978.0,144.21,True,chembl_targeted_gi_epi,False,Targeted_GI_Epigenetic_FDA
+Deferoxamine,DEFEROXAMINE,CHEMBL556,CC(=O)N(O)CCCCCNC(=O)CCC(=O)N(O)CCCCCNC(=O)CCC(=O)N(O)CCCCCN,1968.0,560.69,False,chembl_targeted_gi_epi,False,Targeted_GI_Epigenetic_FDA

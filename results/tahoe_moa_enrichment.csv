@@ -1,0 +1,26 @@
+moa,n_tests,n_sig_up,hit_rate_pct,mean_lfc,fisher_p,mwu_p,example_hits
+MTOR inhibitor,73,9,12.33,0.031,0.0018590032886980174,0.14994934,"AZD-8055,LY-2584702 (tosylate salt),Rapamycin,Sapanisertib"
+Proteasome inhibitor,29,5,17.24,0.174,0.004835952867956836,0.0625334,"Bortezomib,Ixazomib"
+Microtubule inhibitor,72,7,9.72,-0.056,0.021616971833803678,0.5224709,"Docetaxel,Mebendazole,Paclitaxel,Vinblastine (sulfate)"
+PI3K/AKT inhibitor,65,5,7.69,0.263,0.11194405555404553,0.012705845,"Alpelisib,Bimiralisib,GSK1059615,Ipatasertib"
+Multi-TK inhibitor,95,6,6.32,0.021,0.1712915028805747,0.06908241,"Cabozantinib (S-malate),Ponatinib,Vandetanib,crizotinib"
+Other MAPK inhibitor,111,6,5.41,-0.233,0.2752821887922842,0.92060417,"BI-78D3,LJI308,PF-06260933,PH-797804"
+Sonic inhibitor,26,2,7.69,0.138,0.276039651882282,0.04320114,Sonidegib
+RAF inhibitor,28,2,7.14,-0.331,0.30597488745685614,0.9522081,"Dabrafenib,Vemurafenib"
+Protein synthesis inhibitor,60,3,5.0,-0.36,0.4287346373882531,0.97163975,"4EGI-1,Harringtonine"
+GSK3 inhibitor,41,2,4.88,-0.121,0.4898776247928059,0.5249606,"9-ING-41,AZD2858"
+Glucocorticoid receptor agonist,45,2,4.44,-0.239,0.5403945118909504,0.84010917,"Dexamethasone,Methylprednisolone succinate"
+RAS inhibitor,77,3,3.9,-0.052,0.5985789966973654,0.49676672,"BI-3406,RMC-6236"
+JAK/STAT inhibitor,64,2,3.12,0.007,0.7322242357088169,0.30599007,"Tofacitinib,Tofacitinib (citrate)"
+DNA synthesis/repair inhibitor,293,10,3.41,-0.075,0.7499510720864309,0.6149605,"Clofarabine,Idoxuridine,Irinotecan (hydrochloride),Methotrexate"
+Glucose transporter inhibitor,34,1,2.94,-0.214,0.7507099466877432,0.7338991,Canagliflozin
+HDAC inhibitor,35,1,2.86,-0.768,0.7607850225725641,0.9979702,Tucidinostat
+Retinoic receptor agonist,36,1,2.78,0.182,0.7704581965231817,0.043378223,Bexarotene
+Other TK inhibitor,143,4,2.8,-0.101,0.8337807681937707,0.76164997,"Entrectinib,Futibatinib,Pemigatinib,Pralsetinib"
+CDK inhibitor,44,1,2.27,-0.173,0.8351503656004373,0.64404327,Dinaciclib
+MEK inhibitor,65,1,1.54,-0.323,0.9313576279782213,0.98407274,TAK-733
+Cyclooxygenase inhibitor,136,1,0.74,-0.044,0.996721100694771,0.5600395,Nimesulide
+DNA methyltransferase inhibitor,34,0,0.0,-0.103,1.0,0.7209812,
+Androgen receptor antagonist,34,0,0.0,0.088,1.0,0.22964013,
+EGFR/ERBB inhibitor,147,0,0.0,-0.022,1.0,0.17186075,
+Adrenoceptor agonist,78,0,0.0,0.159,1.0,0.032472946,

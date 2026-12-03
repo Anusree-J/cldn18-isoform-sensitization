@@ -1,0 +1,2945 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05008445",
+          "briefTitle": "Study of LM-102 in Patients With Advance Solid Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "LM-102 Dose Escalation Level 1, 3mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "The dose escalation scheme using the the accelerated titration design for dose 1 and the i3+3 design for the remaining doses.\n\nfirst dose: 3mg/kg, Q3W;",
+              "interventionNames": [
+                "Biological: LM-102 Injection"
+              ]
+            },
+            {
+              "label": "LM-102 Dose Escalation Level 2, 10mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "The dose escalation scheme using the the accelerated titration design for dose 1 and the i3+3 design for the remaining doses.\n\nSecond dose: 10mg/kg, Q3W;",
+              "interventionNames": [
+                "Biological: LM-102 Injection"
+              ]
+            },
+            {
+              "label": "LM-102 Dose Escalation Level 3, 20mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "The dose escalation scheme using the the accelerated titration design for dose 1 and the i3+3 design for the remaining doses.\n\nThird dose: 20mg/kg, Q3W;",
+              "interventionNames": [
+                "Biological: LM-102 Injection"
+              ]
+            },
+            {
+              "label": "LM-102 Dose Escalation Level 4, 30mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "The dose escalation scheme using the the accelerated titration design for dose 1 and the i3+3 design for the remaining doses.\n\nFour dose: 30mg/kg, Q3W;",
+              "interventionNames": [
+                "Biological: LM-102 Injection"
+              ]
+            },
+            {
+              "label": "LM-102 Dose Escalation Level 5, 40mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "The dose escalation scheme using the the accelerated titration design for dose 1 and the i3+3 design for the remaining doses.\n\nFive dose: 40mg/kg, Q3W;",
+              "interventionNames": [
+                "Biological: LM-102 Injection"
+              ]
+            },
+            {
+              "label": "LM-102 (RP2D-1) combined with SOC Dose Escalation",
+              "type": "EXPERIMENTAL",
+              "description": "During the dose escalation of LM-102 combined with SOC,the next lower dose groups (RP2D-1) of LM-102 monotherapy's RP2D will be adopted as the starting dose.",
+              "interventionNames": [
+                "Combination Product: LM-102 Injection combined with SOC"
+              ]
+            },
+            {
+              "label": "LM-102 (RP2D) combined with SOC Dose Escalation",
+              "type": "EXPERIMENTAL",
+              "description": "During the dose escalation of LM-102 combined with SOC,(If applicable) LM-102 monotherapy's RP2D will be adopted as the starting dose.",
+              "interventionNames": [
+                "Combination Product: LM-102 Injection combined with SOC"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "LM-102 Injection",
+              "description": "LM-102 Injection with dose escalation stage of 3mg/kg up to 40mg/kg, as well as dose expansion stage with recommended dose level from dose escalation stage.",
+              "armGroupLabels": [
+                "LM-102 Dose Escalation Level 1, 3mg/kg",
+                "LM-102 Dose Escalation Level 2, 10mg/kg",
+                "LM-102 Dose Escalation Level 3, 20mg/kg",
+                "LM-102 Dose Escalation Level 4, 30mg/kg",
+                "LM-102 Dose Escalation Level 5, 40mg/kg"
+              ]
+            },
+            {
+              "type": "COMBINATION_PRODUCT",
+              "name": "LM-102 Injection combined with SOC",
+              "description": "LM-102 Injection with appropriate dose level(s), combined with SOC.",
+              "armGroupLabels": [
+                "LM-102 (RP2D) combined with SOC Dose Escalation",
+                "LM-102 (RP2D-1) combined with SOC Dose Escalation"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07551362",
+          "briefTitle": "Dual-target CLDN18.2/HER2 CAR-NK Cells for Advanced Gastric/GEJ Cancer"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dose Escalation Cohort",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive fludarabine and cyclophosphamide lymphodepletion on Days -5 to -3, followed by EB-DT-CAR-NK infusions on Days 0, 3, and 7. Three planned dose levels are explored using a 3+3 design.",
+              "interventionNames": [
+                "Biological: EB-DT-CAR-NK",
+                "Drug: Fludarabine",
+                "Drug: Cyclophosphamide"
+              ]
+            },
+            {
+              "label": "Dose Expansion Cohort",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive the recommended phase 2 dose (RP2D) on the same lymphodepletion and infusion schedule. Expansion is centered on CLDN18.2-positive gastric/GEJ adenocarcinoma, with HER2 status captured for exploratory subgroup analysis.",
+              "interventionNames": [
+                "Biological: EB-DT-CAR-NK",
+                "Drug: Fludarabine",
+                "Drug: Cyclophosphamide"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "EB-DT-CAR-NK",
+              "description": "Allogeneic, cord-blood-derived CAR-NK cells engineered to target CLDN18.2 and HER2 (ERBB2). Planned phase 1 dose levels: 2 x 10\\^6, 4 x 10\\^6, and 8 x 10\\^6 cells/kg/infusion. Administered intravenously on Days 0, 3, and 7.",
+              "armGroupLabels": [
+                "Dose Escalation Cohort",
+                "Dose Expansion Cohort"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Fludarabine",
+              "description": "Lymphodepleting chemotherapy administered intravenously at 30 mg/m\\^2/day on Days -5 to -3.",
+              "armGroupLabels": [
+                "Dose Escalation Cohort",
+                "Dose Expansion Cohort"
+              ],
+              "otherNames": [
+                "FC lymphodepletion regimen"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cyclophosphamide",
+              "description": "Lymphodepleting chemotherapy administered intravenously at 500 mg/m\\^2/day on Days -5 to -3.",
+              "armGroupLabels": [
+                "Dose Escalation Cohort",
+                "Dose Expansion Cohort"
+              ],
+              "otherNames": [
+                "FC lymphodepletion regimen"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05043987",
+          "briefTitle": "Dose Escalation and Expansion Study of CPO102, an Anti-claudin 18.2 ADC in Patients With Advanced Cancers"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part A",
+              "type": "EXPERIMENTAL",
+              "description": "Part A will follow the standard 3+3 dose-escalation design and will be enrolled at dose levels of CPO102 at (0.5, 1, 1.8, 2.5, 3.5, 4.5, 5.5 mg/kg).\n\nEach subject group will receive one dose of CPO-102 every 3 weeks (1 cycle=21 days=1 treatment). For each cohort, the decision whether to dose-escalate will be made once all patients have been enrolled into the cohort and the last patient enrolled has been followed for 21 days (3-week DLT observation period).",
+              "interventionNames": [
+                "Drug: CPO102"
+              ]
+            },
+            {
+              "label": "Part B-Arm 1",
+              "type": "EXPERIMENTAL",
+              "description": "Upon attaining a RP2D, Part B-Arm 1 will include approximately 15 patients with pancreatic cancer patients. This subject group will receive multiple cycles of a weekly dose of CPO-102 (1 cycle=21 days=1 treatment).",
+              "interventionNames": [
+                "Drug: CPO102"
+              ]
+            },
+            {
+              "label": "Part B-Arm 2",
+              "type": "EXPERIMENTAL",
+              "description": "Upon attaining a RP2D, Part B-Arm 2 will include approximately 15 gastric (including gastric esophageal junction) cancer patients. This subject group will receive multiple cycles of a weekly dose of CPO-102 (1 cycle=21 days=1 treatment).",
+              "interventionNames": [
+                "Drug: CPO102"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "CPO102",
+              "description": "Anti-claudin 18.2 Antibody-MMAE Drug Conjugate",
+              "armGroupLabels": [
+                "Part A",
+                "Part B-Arm 1",
+                "Part B-Arm 2"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05867563",
+          "briefTitle": "Clinical Trial Evaluating the Safety of the TQB2103 for Injection"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "TQB2103 for Injection",
+              "type": "EXPERIMENTAL",
+              "description": "Dose escalation:\n\nintravenous infusion of TQB2103 for injection once every three weeks, 21 days as one treatment cycle.\n\n(0.5 mg/kg, 1.0 mg/kg, 2.0 mg/kg, 3.0 mg/kg, 4.0 mg/kg, 5.0mg/kg)\n\nDose expansion:\n\nChose one or two appropriate dose groups in the dose escalation experiment to expand.",
+              "interventionNames": [
+                "Drug: TQB2103 for injection"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "TQB2103 for injection",
+              "description": "TQB2103 for injection is an antibody-drug conjugate targeting CLDN18.2. The drug structure mainly includes anti-humanized CLDN 18.2 antibody, linker and cytotoxic DDDXD, with Drug antibody Ratio (DAR) of 8.",
+              "armGroupLabels": [
+                "TQB2103 for Injection"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07448493",
+          "briefTitle": "Local Treatment Strategies for Brain Metastases of Gastric and Esophageal Cancer"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Eligible Patients",
+              "description": "Adult patients (\u2265 18 years) with histologically confirmed adenocarcinoma of the stomach, adenocarcinoma or squamous cell carcinoma of the esophagus, or adenocarcinoma of the gastroesophageal junction, and radiologically \u00b1 histologically documented brain metastases.",
+              "interventionNames": [
+                "Procedure: Neurosurgical Resection (NRS): En-bloc (EBR), Total piecemeal (TPR), Subtotal (SPR) or Partial (PPR)",
+                "Radiation: Radiotherapy (RT): Stereotactic Radiosurgery/Radiotherapy (SRS/SRT), Whole-Brain Radiotherapy (WBRT)",
+                "Other: Combined Local Treatment Modalities",
+                "Other: No Local Treatment"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "PROCEDURE",
+              "name": "Neurosurgical Resection (NRS): En-bloc (EBR), Total piecemeal (TPR), Subtotal (SPR) or Partial (PPR)",
+              "description": "Patients in this cohort underwent neurosurgical resection as the primary local treatment for brain metastases. Surgical approaches include:\n\n* En-bloc resection (EBR): gross-total removal of the tumor as a single, intact specimen with no residual disease on postoperative MRI;\n* Total piecemeal resection (TPR): gross-total removal of the tumor in multiple fragments with no residual disease on postoperative MRI\n* Subtotal (SPR) or partial (PPR) piecemeal resection: incomplete removal of the tumor, with macroscopic residual disease on postoperative MRI. This includes:\n\n  * Subtotal resection: 75-90% of tumor volume removed\n  * Partial resection: 30-75% of tumor volume removed\n* Extent of resection unknown: surgical resection performed, but the precise extent could not be determined from available records",
+              "armGroupLabels": [
+                "Eligible Patients"
+              ]
+            },
+            {
+              "type": "RADIATION",
+              "name": "Radiotherapy (RT): Stereotactic Radiosurgery/Radiotherapy (SRS/SRT), Whole-Brain Radiotherapy (WBRT)",
+              "description": "Patients in this cohort received radiotherapy as the primary local treatment modality for brain metastases. Treatment modalities include:\n\n* Stereotactic radiosurgery (SRS): single-fraction, high-precision radiation with a prescribed dose \\> 12 Gy;\n* Staged stereotactic radiosurgery (stSRS): radiosurgery delivered in 2-3 stages, typically 2-4 weeks apart, allowing for tumor volume reduction between stages;\n* Stereotactic radiotherapy (hypofractionated) (SRT): stereotactic radiation delivered in multiple fractions, including:\n\n  * 3 fractions (single dose 7-9 Gy, total dose 21-27 Gy);\n  * 5 fractions (single dose 6-7 Gy, total dose 30-35 Gy);\n  * 7 fractions (single dose 5 Gy, total dose 35 Gy).\n* Whole-brain radiotherapy (WBRT): conventional fractionated radiation to the entire brain.",
+              "armGroupLabels": [
+                "Eligible Patients"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Combined Local Treatment Modalities",
+              "description": "Patients in this cohort received a combination of local treatment approaches. This includes:\n\n* NRS with postoperative WBRT;\n* NRS with postoperative SRT/SRS;\n* Preoperative SRS followed by NRS;\n* Combination radiotherapy (SRS and WBRT, SRT and WBRT, SRS and SRT)",
+              "armGroupLabels": [
+                "Eligible Patients"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "No Local Treatment",
+              "description": "Patients in this cohort did not receive any local treatment for their brain metastases. This may include patients receiving best supportive care (BSC) (typically includes the administration of corticosteroids for symptomatic control of peritumoral edema and neurological symptoms) or systemic therapy alone. Reasons for not receiving local treatment may include poor performance status, extensive intracranial disease, or patient preference.",
+              "armGroupLabels": [
+                "Eligible Patients"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05436093",
+          "briefTitle": "CLDN18.2 Targeting Nanobody Probe for PET Imaging in Solid Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "68Ga-NC-BCH",
+              "type": "EXPERIMENTAL",
+              "description": "Imaging cohort All study participants will be allocated to this arm (single-arm study). Study participants will undergo 68Ga-NC-BCH PET/CT scan.",
+              "interventionNames": [
+                "Drug: 18F-FDG"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "18F-FDG",
+              "description": "All study participants will undergo one 18F-FDG PET/CT scan.",
+              "armGroupLabels": [
+                "68Ga-NC-BCH"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07554742",
+          "briefTitle": "Non-Invasive Detection of claudin18.2 in Pancreatic and Gastric/Gastroesophageal Junction Cancer by [68Ga]Ga-NODAGA-SNA014 PET Imaging"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "participants with pancreatic cancer, gastric cancer or GEJ cancer and CLDN18.2 expression",
+              "description": "Participants with pancreatic cancer, gastric cancer or gastroesophageal junction (GEJ) cancer and immunohistochemistry (IHC)-confirmed CLDN18.2 expression at any level."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04805307",
+          "briefTitle": "Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy, Phase 1 Study of CMG901"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part A, Dose escalation",
+              "type": "EXPERIMENTAL",
+              "description": "CMG901 will be administered in treatment cycles once every 3 weeks (Q3W). Dose escalation will be carried out according to a modified 3+3 dose-escalation design. Accelerated dose titration design will be used for the first 2 dose levels (0.3mg/kg and 0.6mg/kg), and then traditional 3+3 dose escalation design will be used for the following levels (1.2mg/kg, 1.8mg/kg, 2.2mg/kg, 2.6mg/kg and 3.0mg/kg).",
+              "interventionNames": [
+                "Drug: CMG901"
+              ]
+            },
+            {
+              "label": "Part B, Dose expansion,2.2mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "This cohort will comprise subjects with Claudin 18.2 positive gastric cancer (including gastroesophageal junction adenocarcinoma), pancreatic cancer, and other solid cancer with prior failure of, progression on, or intolerance to, standard therapy.",
+              "interventionNames": [
+                "Drug: CMG901"
+              ]
+            },
+            {
+              "label": "art B, Dose expansion,3.0mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "This cohort will comprise subjects with Claudin 18.2 positive gastric cancer (including gastroesophageal junction adenocarcinoma), pancreatic cancer, and other solid cancer with prior failure of, progression on, or intolerance to, standard therapy.",
+              "interventionNames": [
+                "Drug: CMG901"
+              ]
+            },
+            {
+              "label": "Part B, Dose expansion,3.0mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "This cohort will comprise subjects with Claudin 18.2 positive gastric cancer (including gastroesophageal junction adenocarcinoma), pancreatic cancer, and other solid cancer with prior failure of, progression on, or intolerance to, standard therapy.",
+              "interventionNames": [
+                "Drug: CMG901"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "CMG901",
+              "description": "CMG901 will be administered intravenously (IV) on Day 1 of every 21-day cycle. Individual subjects may continue study treatment until confirmed Progressive Disease(PD), unacceptable toxicity, initiation of new anti-tumor therapy, withdrawal from the study, or death, whichever occurs first.",
+              "armGroupLabels": [
+                "Part A, Dose escalation",
+                "Part B, Dose expansion,2.2mg/kg",
+                "Part B, Dose expansion,3.0mg/kg",
+                "art B, Dose expansion,3.0mg/kg"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04495296",
+          "briefTitle": "A Trial to Evaluate Safety, Tolerability, Pharmacokinetics and Preliminary Efficacy of TST001 in Advanced or Metastatic Solid Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "dose escalation Q2W",
+              "type": "EXPERIMENTAL",
+              "description": "Dosed every 2 weeks IV with TST001, multiple dose levels will be tested.",
+              "interventionNames": [
+                "Drug: TST001"
+              ]
+            },
+            {
+              "label": "dose escalation Q3W",
+              "type": "EXPERIMENTAL",
+              "description": "Dosed every 3 weeks IV with TST001, multiple dose levels will be tested.",
+              "interventionNames": [
+                "Drug: TST001"
+              ]
+            },
+            {
+              "label": "Cohort A",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with gastric or gastroesophageal junction cancers and CLDN18.2 expression",
+              "interventionNames": [
+                "Drug: TST001"
+              ]
+            },
+            {
+              "label": "Cohort B",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with ductal adenocarcinoma of pancreas and CLDN18.2 expression and CLDN18.2 expression",
+              "interventionNames": [
+                "Drug: TST001"
+              ]
+            },
+            {
+              "label": "Cohort E",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with advanced or metastatic solid tumors other than G/GEJ adenocarcinoma and CLDN18.2 expression",
+              "interventionNames": [
+                "Drug: TST001"
+              ]
+            },
+            {
+              "label": "Cohort C",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with HER2 negative or unknown locally advanced or metastatic G/GEJ adenocarcinoma",
+              "interventionNames": [
+                "Drug: TST001",
+                "Drug: Oxaliplatin",
+                "Drug: Capecitabine"
+              ]
+            },
+            {
+              "label": "Cohort D",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with locally advanced or metastatic G/GEJ adenocarcinoma",
+              "interventionNames": [
+                "Drug: TST001",
+                "Drug: Paclitaxel"
+              ]
+            },
+            {
+              "label": "Cohort F",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with locally advanced or metastatic biliary tract cancer",
+              "interventionNames": [
+                "Drug: TST001",
+                "Drug: Gemcitabine",
+                "Drug: Cisplatin"
+              ]
+            },
+            {
+              "label": "Cohort G",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with HER2 negative or unknown locally advanced or metastatic G/GEJ adenocarcinoma",
+              "interventionNames": [
+                "Drug: TST001",
+                "Drug: Oxaliplatin",
+                "Drug: Capecitabine",
+                "Drug: Nivolumab"
+              ]
+            },
+            {
+              "label": "Cohort H (TST001 plus nivolumab)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with locally advanced or metastatic G/GEJ adenocarcinoma",
+              "interventionNames": [
+                "Drug: TST001",
+                "Drug: Nivolumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "TST001",
+              "description": "TST001 will be administered by specified doses on specified day",
+              "armGroupLabels": [
+                "Cohort A",
+                "Cohort B",
+                "Cohort C",
+                "Cohort D",
+                "Cohort E",
+                "Cohort F",
+                "Cohort G",
+                "Cohort H (TST001 plus nivolumab)",
+                "dose escalation Q2W",
+                "dose escalation Q3W"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Oxaliplatin",
+              "description": "Oxaliplatin will be administered by specified doses on specified day",
+              "armGroupLabels": [
+                "Cohort C",
+                "Cohort G"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Capecitabine",
+              "description": "Capecitabine will be administered by specified doses on specified day",
+              "armGroupLabels": [
+                "Cohort C",
+                "Cohort G"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Paclitaxel",
+              "description": "Paclitaxel will be administered by specified doses on specified day",
+              "armGroupLabels": [
+                "Cohort D"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Gemcitabine",
+              "description": "Gemcitabine will be administered by specified doses on specified day",
+              "armGroupLabels": [
+                "Cohort F"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cisplatin",
+              "description": "Cisplatin will be administered by specified doses on specified days Oxaliplatin will be administered by specified doses on specified day Drug: Capecitabine Capecitabine will be administered by specified doses on specified day",
+              "armGroupLabels": [
+                "Cohort F"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Nivolumab",
+              "description": "Nivolumab will be administered by specified doses on specified day",
+              "armGroupLabels": [
+                "Cohort G",
+                "Cohort H (TST001 plus nivolumab)"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07556640",
+          "briefTitle": "LM-302 and S-1 Plus Intraperitoneal Paclitaxel With or Without Cadonilimab for Claudin 18.2-positive Gastric or Gastroesophageal Junction Adenocarcinoma With Peritoneal Metastasis: a Prospective, Exploratory Study"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "LM-302 and S-1 Plus Intraperitoneal Paclitaxel",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: LM-302, S-1, paclitaxel"
+              ]
+            },
+            {
+              "label": "LM-302 and S-1 Plus Intraperitoneal Paclitaxel combined with Cadonilimab",
+              "type": "ACTIVE_COMPARATOR",
+              "interventionNames": [
+                "Drug: LM-302, Cadonilimab, S-1, paclitaxel"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "LM-302, S-1, paclitaxel",
+              "description": "LM-302 2.0mg/kg intravenous (IV) infusion on day 1, paclitaxel 20 mg/m2 intraperitoneal infusion on Days 1 and 8 plus oral S-1: BSA\\<1.25 m2, 40mg twice/day; BSA1.25-1.5m2, 50mg twice/day; BSA\u22651.5 m2, 60mg twice/day, po, d1-14, q3w.",
+              "armGroupLabels": [
+                "LM-302 and S-1 Plus Intraperitoneal Paclitaxel"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "LM-302, Cadonilimab, S-1, paclitaxel",
+              "description": "LM-302 2.0 mg/kg, Cadonilimab 10mg/kg intravenous (IV) infusion on day 1, paclitaxel 20 mg/m2 intraperitoneal infusion on Days 1 and 8 plus oral S-1: BSA\\<1.25 m2, 40mg twice/day; BSA1.25-1.5m2, 50mg twice/day; BSA\u22651.5 m2, 60mg twice/day, po, d1-14, q3w.",
+              "armGroupLabels": [
+                "LM-302 and S-1 Plus Intraperitoneal Paclitaxel combined with Cadonilimab"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04883970",
+          "briefTitle": "CLDN18.2 Targeting PET Imaging in Patients With Gastrointestinal Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Imaging cohort",
+              "type": "EXPERIMENTAL",
+              "description": "All study participants will be allocated to this arm (single-arm study). Study participants will undergo 124I-18B10(10L) PET/CT scans",
+              "interventionNames": [
+                "Other: 124I-18B10(10L) PET/CT"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "OTHER",
+              "name": "124I-18B10(10L) PET/CT",
+              "description": "Study participants will undergo 124I-18B10(10L) PET/CT scans",
+              "armGroupLabels": [
+                "Imaging cohort"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05161390",
+          "briefTitle": "Study of LM-302 in Patients With Advance Solid Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "LM-302 Dose Escalation at different dose levels",
+              "type": "EXPERIMENTAL",
+              "description": "LM-302 Dose Escalation. 6 dose levels were pre-defined, and the initial accelerated titration followed by the i3+3 design was adopted during phase I.",
+              "interventionNames": [
+                "Drug: LM-302 Injection"
+              ]
+            },
+            {
+              "label": "LM-302(RP2D) Dose Expansion",
+              "type": "EXPERIMENTAL",
+              "description": "LM-302 Dose Expansion, RP2D will be selected for dose expansion, with the aim to further evaluate the preliminary anti-tumor activity, safety and tolerability, etc.",
+              "interventionNames": [
+                "Drug: LM-302 Injection"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "LM-302 Injection",
+              "description": "LM-302 Injection with dose escalation stage of different dose levels, as well as dose expansion stage with recommended dose level from dose escalation stage.",
+              "armGroupLabels": [
+                "LM-302 Dose Escalation at different dose levels",
+                "LM-302(RP2D) Dose Expansion"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05620732",
+          "briefTitle": "Treatment of Advanced Malignant Solid Tumors With Claudin18.2CAR-T"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Treatment group",
+              "type": "EXPERIMENTAL",
+              "description": "Patients treated with Claudin 18.2 CAR-T cells.",
+              "interventionNames": [
+                "Biological: Claudin18.2 CAR-T cells"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "Claudin18.2 CAR-T cells",
+              "description": "patients treated with Claudin18.2 CAR-T cells",
+              "armGroupLabels": [
+                "Treatment group"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06134960",
+          "briefTitle": "NKG2D/CLDN18.21 CAR-T(KD-496) in the Treatment of Advanced NKG2DL+/CLDN18.2+ Solid Tumor"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "KD-496 cell infusion",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Biological: KD-496"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "KD-496",
+              "description": "Autologous genetically modified anti-NKG2DL/CLDN18.2 CAR transduced T cells",
+              "armGroupLabels": [
+                "KD-496 cell infusion"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06166472",
+          "briefTitle": "A Study to Evaluate the Safety, Tolerance, Pharmacokinetics, and Preliminary Antineoplastic Activity of AK132 in Advanced Malignant Solid Tumor"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "AK132",
+              "type": "EXPERIMENTAL",
+              "description": "Each subject will receive a single dose of AK132 every 2-week cycle (Q2W).",
+              "interventionNames": [
+                "Drug: AK132"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "AK132",
+              "description": "IV infusion, specified dose on specified days.",
+              "armGroupLabels": [
+                "AK132"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05837299",
+          "briefTitle": "A Study of IMC008 for Advanced Solid Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "IMC008 dose 1-3",
+              "type": "EXPERIMENTAL",
+              "description": "a certain number of IMC008 cell per kg will be infused",
+              "interventionNames": [
+                "Drug: IMC008"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "IMC008",
+              "description": "allowing 10% dose error",
+              "armGroupLabels": [
+                "IMC008 dose 1-3"
+              ],
+              "otherNames": [
+                "NKG2D receptor-modified autologous CAR -T cells targeting CLDN18.2"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07394205",
+          "briefTitle": "Clinical Study of CBG131 CAR-T Cell Injection for the Treatment of CLDN18.2-Positive Advanced Gastric and Pancreatic Cancer"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "CBG131 CAR-T Cell Injection",
+              "type": "EXPERIMENTAL",
+              "description": "This Phase I trial follows a conventional 3 + 3 dose-escalation schema. The dose cohorts are designed as follows: (1) DL1 (de-escalation cohort): 0.5\u00d710\u2078 CAR\u207a T cells; (2) DL1 (starting dose cohort): 1\u00d710\u2078 CAR\u207a T cells; (3) DL2: 2\u00d710\u2078 CAR\u207a T cells. Three subjects are enrolled in each cohort.The dose escalation rule is as follows: Absence of Dose-Limiting Toxicity (DLT) permits escalation to the next higher cohort; one DLT triggers expansion of the current cohort by three additional subjects at the same dose. If one or more additional DLTs occur during the expansion phase: (1) For the DL1 (starting dose cohort), dose escalation is suspended and de-escalation is considered; (2) For DL2 or higher cohorts, dose escalation stops, and the preceding dose is declared as the Maximum Tolerated Dose (MTD). If no further DLTs occur during expansion, dose escalation proceeds.",
+              "interventionNames": [
+                "Drug: CBG131 CAR-T Cell Infusion"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "CBG131 CAR-T Cell Infusion",
+              "description": "This Phase I trial follows a conventional 3 + 3 dose-escalation schema. Cohorts: (1) DL1 (de-escalation cohort): 0.5\u00d710\u2078 CAR\u207a T cells; (2) DL1 (starting dose cohort): 1\u00d710\u2078 CAR\u207a T cells; (3) DL2: 2\u00d710\u2078 CAR\u207a T cells. Three subjects are enrolled in each cohort. Absence of Dose-Limiting Toxicity (DLT) permits dose escalation; one DLT triggers expansion of the cohort by three additional subjects at the same dose. If, during expansion, one or more additional DLTs occur: (1) in the DL1 (starting dose cohort), dose escalation is suspended and de-escalation is considered; (2) in DL2 or higher cohorts, dose escalation stops and the preceding dose is declared the Maximum Tolerated Dose (MTD). If no further DLTs appear, dose escalation proceeds.",
+              "armGroupLabels": [
+                "CBG131 CAR-T Cell Injection"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04683939",
+          "briefTitle": "Safety, Pharmacokinetics, Pharmacodynamics, and Preliminary Efficacy Trial of BNT141 in Patients With Unresectable or Metastatic CLDN18.2-positive Gastric, Pancreatic, Ovarian and Biliary Tract Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part 1A - BNT141 monotherapy escalation",
+              "type": "EXPERIMENTAL",
+              "description": "Administration once every three weeks (Q3W)",
+              "interventionNames": [
+                "Drug: BNT141"
+              ]
+            },
+            {
+              "label": "Part 1B - BNT141 in combination with nab-paclitaxel and gemcitabine",
+              "type": "EXPERIMENTAL",
+              "description": "BNT141 was planned to be administered Q3W. Nab-paclitaxel and gemcitabine was planned to be administered on three days of each 28-day cycle.",
+              "interventionNames": [
+                "Drug: BNT141",
+                "Drug: Nab-paclitaxel",
+                "Drug: Gemcitabine"
+              ]
+            },
+            {
+              "label": "Part 2 - predefined expansion cohorts",
+              "type": "EXPERIMENTAL",
+              "description": "BNT141 in combination with nab-paclitaxel and gemcitabine",
+              "interventionNames": [
+                "Drug: BNT141",
+                "Drug: Nab-paclitaxel",
+                "Drug: Gemcitabine"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "BNT141",
+              "description": "Intravenous (IV)",
+              "armGroupLabels": [
+                "Part 1A - BNT141 monotherapy escalation",
+                "Part 1B - BNT141 in combination with nab-paclitaxel and gemcitabine",
+                "Part 2 - predefined expansion cohorts"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Nab-paclitaxel",
+              "description": "IV",
+              "armGroupLabels": [
+                "Part 1B - BNT141 in combination with nab-paclitaxel and gemcitabine",
+                "Part 2 - predefined expansion cohorts"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Gemcitabine",
+              "description": "IV",
+              "armGroupLabels": [
+                "Part 1B - BNT141 in combination with nab-paclitaxel and gemcitabine",
+                "Part 2 - predefined expansion cohorts"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07460375",
+          "briefTitle": "A Study to Evaluate Claudin 18.2-Directed ADC LCB02A in Advanced Solid Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "LCB02A monotherapy",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: LCB02A"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "LCB02A",
+              "description": "CLDN18.2-directed human monoclonal antibody (Ab) linked to a topoisomerase I inhibiting payload.",
+              "armGroupLabels": [
+                "LCB02A monotherapy"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06587425",
+          "briefTitle": "The Efficacy and Safety of LM-302 in Combination With Candonilimab and Capecitabine for First-Line Treatment in Patients With Unresectable Advanced, Recurrent, or Metastatic CLDN18.2-Positive Gastric or Gastroesophageal Junction Adenocarcinoma"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "LM-302+Cadonilimab+Capecitabine",
+              "type": "EXPERIMENTAL",
+              "description": "LM-302: 1.8mg/kg ivgtt d1, q2w; Canonilimab: 6mg/kg ivgtt d1, q2w; Capecitabine: 1000mg/m\\^2 po bid d1-10, q2w.",
+              "interventionNames": [
+                "Drug: LM-302+Candonilimab+Capecitabine"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "LM-302+Candonilimab+Capecitabine",
+              "description": "LM-302: 1.8mg/kg ivgtt d1, q2w; Canonilimab: 6mg/kg ivgtt d1, q2w; Capecitabine: 1000mg/m\\^2 po bid d1-10, q2w.",
+              "armGroupLabels": [
+                "LM-302+Cadonilimab+Capecitabine"
+              ],
+              "otherNames": [
+                "ADC-Claudin18.2+AK104+Capecitabine"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06792435",
+          "briefTitle": "XNW27011 Study of Advanced Solid Tumor Subjects Who Failed Standard Therapies."
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Phase I Dose Escalation",
+              "type": "EXPERIMENTAL",
+              "description": "Based on the preclinical data of XNW27011, the dose-escalation study will start from the initial dose of 0.6 mg/kg. Dose escalation will be performed by using a modified Fibonacci method with a slightly fine-tuned dose escalation amplitude. The first two dose escalations will be by 100% of the preceding dose and thereafter by 50%, 33%, 25% and 25% of the preceding doses. Therefore, there are 7 dose cohorts for projected dose escalations as follows",
+              "interventionNames": [
+                "Drug: XNW27011"
+              ]
+            },
+            {
+              "label": "Phase II: Expanded cohorts",
+              "type": "EXPERIMENTAL",
+              "description": "The SRC will select up to 3 recommended doses for Phase II study based on the safety, PK, ADA and preliminary efficacy data from Phase I study (dose escalation). Phase \u2161will include 4 patient groups, and up to 3 dose cohorts for each patient group. Approximately 20 Chinese or U.S. patients will be enrolled to each dose cohort with an approximately total of 240 patients in the Phase II study to further evaluate the antitumor activity, safety, tolerability, PK and incidence of ADA for XNW27011.",
+              "interventionNames": [
+                "Drug: XNW27011"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "XNW27011",
+              "description": "Eligible patient(s) in each dose cohort will receive the assigned XNW27011 dose administration every 3 weeks (Q3W, cycle) until intolerable toxicity, progression of the disease without clinical benefit, or withdrawal of informed consent.\n\nAn accelerated titration scheme will be used for the first two dose levels (0.6 mg/kg and 1.2 mg/kg) starting from 0.6 mg/kg dose as follows:\n\nThe first patient will be enrolled for 0.6 mg/kg dose. If the subject shows no significant toxicity in cycle 1 (DLT observation period), the second patient will be enrolled for 1.2 mg/kg.\n\n3 + 3 dose escalation:3 patients will be enrolled to the dose cohort first\uff0cIf 1 of 3 patients experiences a DLT, up to 3 more patients will be enrolled in the same dose cohort.. If none of the additional 3 patients experiences a DLT, dose escalation will continue to the next dose.Dose escalation will be stopped when 2 or more patients out of 3 to 6 patients at the same dose level experience a DLT.",
+              "armGroupLabels": [
+                "Phase I Dose Escalation"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "XNW27011",
+              "description": "Group A: Gastric/gastroesophageal junction adenocarcinoma with CLDN18.2 expression, tentatively expand with 3.6, 3.0, 2.4 mg/kg. Group B: Pancreatic adenocarcinoma with CLDN18.2 expression, tentatively expand with 3.6, 3.0, 2.4 mg/kg. Group C: Ovarian cancer with CLDN18.2 expression, tentatively expand with 3.6, 3.0, 2.4 mg/kg. Group D: Other tumors with CLDN18.2 expression, including but not limited to esophagus adenocarcinoma, lung cancer, colorectal cancer, and biliary tract cancer,tentatively expand with 3.6, 3.0, 2.4 mg/kg.",
+              "armGroupLabels": [
+                "Phase II: Expanded cohorts"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04260191",
+          "briefTitle": "Study of AMG 910 in Subjects With CLDN18.2-Positive Gastric and Gastroesophageal Junction Adenocarcinoma"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Cohort 1: AMG 910 6.5 \u03bcg",
+              "type": "EXPERIMENTAL",
+              "description": "For Cycles 1 and 2, participants received AMG 910 as a short-term intravenous (IV) infusion (approximately 60 minutes) at a dose of 6.5 \u03bcg twice a week on Days 1 and 3 of each week in a 28-day cycle. For Cycles 3 to 6, participants received AMG 910 as a short-term IV infusion (approximately 60 minutes) at a dose of 6.5 \u03bcg weekly, ie, Days 1, 8, 15 and 22 in a 28-day cycle.",
+              "interventionNames": [
+                "Drug: AMG 910"
+              ]
+            },
+            {
+              "label": "Cohort 1b: AMG 910 6.5 \u03bcg",
+              "type": "EXPERIMENTAL",
+              "description": "For Cycle 1 Week 1, participants received AMG 910 as an extended IV (eIV) infusion (approximately 96 hours) at a dose of 6.5 \u03bcg. For the remainder of Cycles 1 and 2, participants received AMG 910 as a short-term IV infusion (approximately 60 minutes) at a dose of 6.5 \u03bcg twice a week on Days 1 and 3 of each week in a 28-day cycle. For Cycles 3 to 6, participants received AMG 910 as a short-term IV infusion (approximately 60 minutes) at a dose of 6.5 \u03bcg weekly, ie, Days 1, 8, 15 and 22 in a 28-day cycle.",
+              "interventionNames": [
+                "Drug: AMG 910"
+              ]
+            },
+            {
+              "label": "Cohort 2b: AMG 910 15 \u03bcg",
+              "type": "EXPERIMENTAL",
+              "description": "For Cycle 1 Week 1, participants received AMG 910 as an eIV infusion (approximately 96 hours) at a dose of 15 \u03bcg. For the remainder of Cycles 1 and 2, participants received AMG 910 as a short-term IV infusion (approximately 60 minutes) at a dose of 15 \u03bcg twice a week on Days 1 and 3 of each week in a 28-day cycle. For Cycles 3 to 6, participants received AMG 910 as a short-term IV infusion (approximately 60 minutes) at a dose of 15 \u03bcg weekly, ie, Days 1, 8, 15 and 22 in a 28-day cycle.",
+              "interventionNames": [
+                "Drug: AMG 910"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "AMG 910",
+              "description": "IV Infusion",
+              "armGroupLabels": [
+                "Cohort 1: AMG 910 6.5 \u03bcg",
+                "Cohort 1b: AMG 910 6.5 \u03bcg",
+                "Cohort 2b: AMG 910 15 \u03bcg"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05065710",
+          "briefTitle": "A Study of ZL-1211 in Patients With Advanced Solid Tumor"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "ZL-1211 monotherapy",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: ZL-1211"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "ZL-1211",
+              "description": "Phase 1 dose escalation part will enroll about 12-42 patients, Phase 2 dose expansion part will enroll about 15-40 patients in each cohort",
+              "armGroupLabels": [
+                "ZL-1211 monotherapy"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07464470",
+          "briefTitle": "Comparison of Molecular-Genetic Concordance of the Primary Tumor and Brain Metastases of Gastroesophageal Cancers"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Gastric Cancer Cohort",
+              "description": "Patients with histologically confirmed gastric adenocarcinoma and paired tissue samples of primary tumor and corresponding brain metastasis.",
+              "interventionNames": [
+                "Diagnostic Test: HER2 Testing",
+                "Diagnostic Test: MSI Testing",
+                "Diagnostic Test: PD-L1 Testing",
+                "Diagnostic Test: CLDN18.2 Testing"
+              ]
+            },
+            {
+              "label": "Esophageal Cancer Cohort",
+              "description": "Patients with histologically confirmed esophageal carcinoma (adenocarcinoma or squamous cell carcinoma) and paired tissue samples of primary tumor and corresponding brain metastasis.",
+              "interventionNames": [
+                "Diagnostic Test: HER2 Testing",
+                "Diagnostic Test: MSI Testing",
+                "Diagnostic Test: PD-L1 Testing",
+                "Diagnostic Test: CLDN18.2 Testing"
+              ]
+            },
+            {
+              "label": "Gastroesophageal Junction Cancer Cohort",
+              "description": "Patients with histologically confirmed adenocarcinoma of the gastroesophageal junction (Siewert types I-III) and paired tissue samples of primary tumor and corresponding brain metastasis.",
+              "interventionNames": [
+                "Diagnostic Test: HER2 Testing",
+                "Diagnostic Test: MSI Testing",
+                "Diagnostic Test: PD-L1 Testing",
+                "Diagnostic Test: CLDN18.2 Testing"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "HER2 Testing",
+              "description": "Assessment of HER2 status by immunohistochemistry (IHC) using SP3 antibody clone (DAKO) on Ventana GX platform with OptiView detection system. Cases with IHC 2+ will undergo confirmatory in situ hybridization (FISH, CISH, or SISH).",
+              "armGroupLabels": [
+                "Esophageal Cancer Cohort",
+                "Gastric Cancer Cohort",
+                "Gastroesophageal Junction Cancer Cohort"
+              ]
+            },
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "MSI Testing",
+              "description": "Determination of microsatellite instability status by immunohistochemistry (IHC) for mismatch repair proteins (MLH1, MSH2, MSH6, PMS2) \u00b1 PCR-based analysis using five mononucleotide repeat markers (BAT25, BAT26, NR21, NR24, NR27).",
+              "armGroupLabels": [
+                "Esophageal Cancer Cohort",
+                "Gastric Cancer Cohort",
+                "Gastroesophageal Junction Cancer Cohort"
+              ]
+            },
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "PD-L1 Testing",
+              "description": "Assessment of PD-L1 expression by immunohistochemistry (IHC) using DAKO 22C3 antibody clone on Dako Link48 platform with EnVision Flex detection system. Results reported as Combined Positive Score (CPS), defined as number of PD-L1-stained cells divided by total viable tumor cells, multiplied by 100.",
+              "armGroupLabels": [
+                "Esophageal Cancer Cohort",
+                "Gastric Cancer Cohort",
+                "Gastroesophageal Junction Cancer Cohort"
+              ]
+            },
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "CLDN18.2 Testing",
+              "description": "Assessment of CLDN18.2 expression by immunohistochemistry (IHC) using VENTANA CLDN18 (43-14A) assay on Ventana platform. Positive expression defined as moderate-to-strong (2+/3+) complete, basolateral, or lateral membranous staining in \u2265 75% of viable tumor cells.",
+              "armGroupLabels": [
+                "Esophageal Cancer Cohort",
+                "Gastric Cancer Cohort",
+                "Gastroesophageal Junction Cancer Cohort"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05393986",
+          "briefTitle": "Claudin18.2-redirected Chimeric Antigen Receptor T Cells With Co-expression of Cytokines in Solid Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Experimental: CAR-CLDN18.2 T-Cells (CT048)",
+              "type": "EXPERIMENTAL",
+              "description": "The subjects will be initially enrolled in the lymphodepletion cohort. Subsequent subjects will be enrolled in the non-lymphodepletion cohort after reviewing the data in the lymphodepletion cohort.",
+              "interventionNames": [
+                "Drug: CT048 Autologous Injection (CT048)"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "CT048 Autologous Injection (CT048)",
+              "description": "up to 3 times CT048 Autologous Injection infusion",
+              "armGroupLabels": [
+                "Experimental: CAR-CLDN18.2 T-Cells (CT048)"
+              ],
+              "otherNames": [
+                "CT048 Autologous CAR T-cell Injection"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05482893",
+          "briefTitle": "Spevatamig (PT886) as Monotherapy or in Combination With Chemo and/or Targeted Therapy and/or ICI, for the Treatment of Patients With Advanced Gastrointestinal Cancers, Including Gastric, Gastroesophageal Junction, Pancreatic Ductal or Biliary Tract Carcinomas (the TWINPEAK Study)"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dose Escalation",
+              "type": "EXPERIMENTAL",
+              "description": "An accelerated titration design will be employed for early dose levels, followed by the standard 3+3 design at higher dose levels.",
+              "interventionNames": [
+                "Drug: Spevatamig (PT886)"
+              ]
+            },
+            {
+              "label": "Dose Expansion",
+              "type": "EXPERIMENTAL",
+              "description": "One or more indications (GC/GEJC, BTC, CRC or PDAC) and/or lines of treatment may be selected for dose expansion at two dose levels (RDE1 and RDE2).",
+              "interventionNames": [
+                "Drug: Spevatamig (PT886)"
+              ]
+            },
+            {
+              "label": "Combination Expansion with Chemotherapy or Targeted Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Part C, substudy C1: patients with 2L m/a GC/GEJ-C will receive Spevatamig (PT886) in combination with Paclitaxel.\n\nPart C, substudy C2: patients with 1L m/a PDAC will receive Spevatamig (PT886) in combination with Gemcitabine plus nab-Paclitaxel (Abraxane).\n\nPart C, substudy C3: patients with 1L m/a PDAC will receive Spevatamig (PT886) in combination with Gemcitabine plus FOLFIRINOX/mFFX or NALIRIFOX.\n\nPart C, substudy C4: patients with 2L BTC will receive PT886 in combination with SOC chemotherapy mFOLFOX6.\n\nPart C, substudy C5: patients with 3L CRC patients will receive PT886 in combination with SOC chemotherapy TAS-102.\n\nPart C, substudy C6: patients with 3L CRC patients will receive PT886 in combination with bevacizumab.\n\nPart C, substudy C7: patients with 3L CRC patients will receive PT886 in combination with SOC chemotherapy TAS-102 and bevacizumab.",
+              "interventionNames": [
+                "Drug: Spevatamig (PT886)",
+                "Drug: Paclitaxel",
+                "Drug: Gemcitabine",
+                "Drug: Abraxane",
+                "Drug: FOLFOX",
+                "Drug: FOLFIRINOX",
+                "Drug: TAS 102",
+                "Drug: Bevacizumab",
+                "Drug: NALIRIFOX"
+              ]
+            },
+            {
+              "label": "Combination Expansion with KEYTRUDA\u00ae (pembrolizumab)",
+              "type": "EXPERIMENTAL",
+              "description": "Part D, substudy D2: patients with 1L BTC will receive Spevatamig (PT886) in combination with KEYTRUDA\u00ae (pembrolizumab) and standard of care chemotherapy GemCis.\n\nPart D, substudy D3: patients with 2L or 3L m/a GC/GEJ-C will receive Spevatamig (PT886) in combination with KEYTRUDA\u00ae (pembrolizumab).\n\nPart D, substudy D4: patients with 1L HER2 negative m/a GC/GEJ-C will receive Spevatamig (PT886) in combination with SOC chemotherapy and KEYTRUDA\u00ae (pembrolizumab).",
+              "interventionNames": [
+                "Drug: Spevatamig (PT886)",
+                "Drug: KEYTRUDA\u00ae (pembrolizumab)",
+                "Drug: FOLFOX",
+                "Drug: CAPOX",
+                "Drug: Gemcitabine Combined With Cisplatin"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Spevatamig (PT886)",
+              "description": "Spevatamig (PT886) monotherapy, a novel bispecific antibody that targets Claudin 18.2 and CD47.",
+              "armGroupLabels": [
+                "Combination Expansion with Chemotherapy or Targeted Therapy",
+                "Combination Expansion with KEYTRUDA\u00ae (pembrolizumab)",
+                "Dose Escalation",
+                "Dose Expansion"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Paclitaxel",
+              "description": "Chemotherapy as a combination partner to Spevatamig (PT886) in Part C: substudy C1",
+              "armGroupLabels": [
+                "Combination Expansion with Chemotherapy or Targeted Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Gemcitabine",
+              "description": "Chemotherapy as a combination partner to Abraxane and Spevatamig (PT886) in Part C: substudy C2",
+              "armGroupLabels": [
+                "Combination Expansion with Chemotherapy or Targeted Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Abraxane",
+              "description": "Chemotherapy as a combination partner to Gemcitabine and Spevatamig (PT886) in Part C: substudy C2",
+              "armGroupLabels": [
+                "Combination Expansion with Chemotherapy or Targeted Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "KEYTRUDA\u00ae (pembrolizumab)",
+              "description": "Immune checkpoint inhibitor as a combination partner to Spevatamig (PT886) in Part D.",
+              "armGroupLabels": [
+                "Combination Expansion with KEYTRUDA\u00ae (pembrolizumab)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "FOLFOX",
+              "description": "Chemotherapy as a combination partner to Spevatamig (PT886) and KEYTRUDA\u00ae (pembrolizumab, Part D only)",
+              "armGroupLabels": [
+                "Combination Expansion with Chemotherapy or Targeted Therapy",
+                "Combination Expansion with KEYTRUDA\u00ae (pembrolizumab)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "CAPOX",
+              "description": "Chemotherapy as a combination partner to KEYTRUDA\u00ae (pembrolizumab) and Spevatamig (PT886)",
+              "armGroupLabels": [
+                "Combination Expansion with KEYTRUDA\u00ae (pembrolizumab)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "FOLFIRINOX",
+              "description": "Chemotherapy as a combination partner to Spevatamig (PT886) in Part C: substudy C3",
+              "armGroupLabels": [
+                "Combination Expansion with Chemotherapy or Targeted Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "TAS 102",
+              "description": "Chemotherapy as a combination partner to Spevatamig (PT886) in Part C: substudies C5 and C7.",
+              "armGroupLabels": [
+                "Combination Expansion with Chemotherapy or Targeted Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Bevacizumab",
+              "description": "Targeted therapy as a combination partner to Spevatamig (PT886) in Part C: substudies C6 and C7.",
+              "armGroupLabels": [
+                "Combination Expansion with Chemotherapy or Targeted Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Gemcitabine Combined With Cisplatin",
+              "description": "Chemotherapy as a combination partner to Spevatamig (PT886) and KEYTRUDA\u00ae (pembrolizumab) in Part D: substudy D2",
+              "armGroupLabels": [
+                "Combination Expansion with KEYTRUDA\u00ae (pembrolizumab)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "NALIRIFOX",
+              "description": "Chemotherapy as a combination partner to Spevatamig (PT886) in Part C: substudy C3.",
+              "armGroupLabels": [
+                "Combination Expansion with Chemotherapy or Targeted Therapy"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07716449",
+          "briefTitle": "QLS31905 in Combination With CAPOX Versus Sintilimab in Combination With CAPOX as First-line Treatment in Patients With GC/GEJ"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "QLS31905+Oxaliplatin+Capecitabine",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: QLS31905",
+                "Drug: Oxaliplatin",
+                "Drug: Capecitabine"
+              ]
+            },
+            {
+              "label": "Sintilimab+Oxaliplatin+Capecitabine",
+              "type": "ACTIVE_COMPARATOR",
+              "interventionNames": [
+                "Drug: Sintilimab",
+                "Drug: Oxaliplatin",
+                "Drug: Capecitabine"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "QLS31905",
+              "description": "QLS31905 will be administered every 3 weeks Intravenous infusion on day 1 of each cycle.",
+              "armGroupLabels": [
+                "QLS31905+Oxaliplatin+Capecitabine"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Sintilimab",
+              "description": "Sintilimab will be administered every 3 weeks Intravenous infusion on day 1 of each cycle.",
+              "armGroupLabels": [
+                "Sintilimab+Oxaliplatin+Capecitabine"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Oxaliplatin",
+              "description": "Oxaliplatin will be administered every 3 weeks Intravenous infusion on day 1 of each cycle.",
+              "armGroupLabels": [
+                "QLS31905+Oxaliplatin+Capecitabine",
+                "Sintilimab+Oxaliplatin+Capecitabine"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Capecitabine",
+              "description": "Capecitabine will be administered orally twice daily (bid).",
+              "armGroupLabels": [
+                "QLS31905+Oxaliplatin+Capecitabine",
+                "Sintilimab+Oxaliplatin+Capecitabine"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06351020",
+          "briefTitle": "LM-302 for the Treatment of Subjects With Claudin18.2-Positive Gastric and Gastroesophageal Junction Adenocarcinoma."
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "LM-302",
+              "type": "EXPERIMENTAL",
+              "description": "Patients will accept LM-302 monotherapy",
+              "interventionNames": [
+                "Drug: LM-302"
+              ]
+            },
+            {
+              "label": "Physician's choice Apatinib or Irinotecan",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Patients will accept Apatinib or Irinotecan monotherapy",
+              "interventionNames": [
+                "Drug: Apatinib",
+                "Drug: Irinotecan"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "LM-302",
+              "description": "LM-302 intravenous-injection every 2 weeks on Day 1 of each 14-day cycle",
+              "armGroupLabels": [
+                "LM-302"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Apatinib",
+              "description": "The subjects will receive Apatinib orally,qd",
+              "armGroupLabels": [
+                "Physician's choice Apatinib or Irinotecan"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Irinotecan",
+              "description": "The subjects will receive Irinotecan intravenous-injection,every 2 weeks on Day 1 of each 14-day cycle",
+              "armGroupLabels": [
+                "Physician's choice Apatinib or Irinotecan"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07680257",
+          "briefTitle": "An Early Clinical Study to Evaluate the Safety and Efficacy of CLDN18.2 CAR T Cell Injection in Subjects With CLDN18.2-Positive Advanced Malignant Solid Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "SUV2208A DL1",
+              "type": "EXPERIMENTAL",
+              "description": "Dose level 1",
+              "interventionNames": [
+                "Biological: SUV2208A cell injection"
+              ]
+            },
+            {
+              "label": "SUV2208A DL2",
+              "type": "EXPERIMENTAL",
+              "description": "Dose level 2",
+              "interventionNames": [
+                "Biological: SUV2208A"
+              ]
+            },
+            {
+              "label": "SUV2208A DL3",
+              "type": "EXPERIMENTAL",
+              "description": "Dose level 3",
+              "interventionNames": [
+                "Biological: SUV2208A"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "SUV2208A cell injection",
+              "description": "SUV2208A, DL1, 2 times, Day 0 and Day 28, IV",
+              "armGroupLabels": [
+                "SUV2208A DL1"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "SUV2208A",
+              "description": "SUV2208A, DL2, 2 times, Day 0 and Day 28, IV",
+              "armGroupLabels": [
+                "SUV2208A DL2"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "SUV2208A",
+              "description": "SUV2208A, DL3, 2 times, Day 0 and Day 28, IV",
+              "armGroupLabels": [
+                "SUV2208A DL3"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07569068",
+          "briefTitle": "Neoadjuvant Tislelizumab + LM-302 + S-1 or Tislelizumab + SOX for CLDN18.2-Positive Gastric/GEJ Adenocarcinoma"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Tislelizumab Combined With LM-302 and S-1",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: Tislelizumab, LM-302 and S-1"
+              ]
+            },
+            {
+              "label": "Tislelizumab Combined With SOX",
+              "type": "ACTIVE_COMPARATOR",
+              "interventionNames": [
+                "Drug: Tislelizumab combined with oxaliplatin and S-1"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Tislelizumab, LM-302 and S-1",
+              "description": "Tislelizumab 200mg and LM-302 2.0mg/kg intravenous (IV) infusion on day 1 plus oral S-1: BSA\\<1.25 m2, 40mg twice/day; BSA1.25-1.5m2, 50mg twice/day; BSA\u22651.5 m2, 60mg twice/day, po, d1-14, q3w.",
+              "armGroupLabels": [
+                "Tislelizumab Combined With LM-302 and S-1"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Tislelizumab combined with oxaliplatin and S-1",
+              "description": "Tislelizumab 200mg and oxaliplatin 130 mg/m2 intravenous (IV) infusion on day 1 plus oral S-1: BSA\\<1.25 m2, 40mg twice/day; BSA1.25-1.5m2, 50mg twice/day; BSA\u22651.5 m2, 60mg twice/day, po, d1-14, q3w.",
+              "armGroupLabels": [
+                "Tislelizumab Combined With SOX"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07284134",
+          "briefTitle": "JS107 vs Investigator's Choice as Second-line or Later Therapy for Advanced CLDN18.2-Positive Gastricor GEJ Adenocarcinoma."
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Experimental group",
+              "type": "EXPERIMENTAL",
+              "description": "JS107: 3mg/kg, intravenous infusion, on Day 1, with a treatment cycle of every 21 days.",
+              "interventionNames": [
+                "Drug: JS107 for Injection"
+              ]
+            },
+            {
+              "label": "Control group",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Including 3 treatment regimens: irinotecan, paclitaxel, and docetaxel. investigators will select one regimen based on the patient's previous treatment medications, clinical benefits, and tolerability, and the administration will follow clinical guidelines and/or clinical practices. In addition, before administration, corresponding premedications (including antiemetics, preventive anti-allergy drugs, etc.) can be given with reference to clinical guidelines or drug instructions.\n\nIrinotecan: 150mg/m\u00b2, intravenous infusion, on days 1 and 15, with a 28-day treatment cycle.\n\nPaclitaxel: 80mg/m\u00b2, intravenous infusion, on days 1, 8, and 15, with a 28-day treatment cycle.\n\nDocetaxel: 75mg/m\u00b2, intravenous infusion, on day 1, with a 21-day treatment cycle.",
+              "interventionNames": [
+                "Drug: Irinotecan",
+                "Drug: Paclitaxel",
+                "Drug: Docetaxel"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "JS107 for Injection",
+              "description": "Subjects who are confirmed to meet the inclusion and exclusion criteria after screening will be randomly assigned in a 1:1 ratio to receive JS107 treatment (experimental group) or investigator's chosen treatment (control group) until the criteria for terminating the study treatment as specified in the protocol are met (including subjects experiencing BICR-confirmed radiological PD, death, loss to follow-up, withdrawal of informed consent, or termination of the study by the sponsor, whichever occurs first).",
+              "armGroupLabels": [
+                "Experimental group"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Irinotecan",
+              "description": "Subjects who are confirmed to meet the inclusion and exclusion criteria after screening will be randomly assigned in a 1:1 ratio to receive JS107 treatment (experimental group) or investigator's chosen treatment (control group) until the criteria for terminating the study treatment as specified in the protocol are met (including subjects experiencing BICR-confirmed radiological PD, death, loss to follow-up, withdrawal of informed consent, or termination of the study by the sponsor, whichever occurs first).",
+              "armGroupLabels": [
+                "Control group"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Paclitaxel",
+              "description": "Subjects who are confirmed to meet the inclusion and exclusion criteria after screening will be randomly assigned in a 1:1 ratio to receive JS107 treatment (experimental group) or investigator's chosen treatment (control group) until the criteria for terminating the study treatment as specified in the protocol are met (including subjects experiencing BICR-confirmed radiological PD, death, loss to follow-up, withdrawal of informed consent, or termination of the study by the sponsor, whichever occurs first).",
+              "armGroupLabels": [
+                "Control group"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Docetaxel",
+              "description": "Subjects who are confirmed to meet the inclusion and exclusion criteria after screening will be randomly assigned in a 1:1 ratio to receive JS107 treatment (experimental group) or investigator's chosen treatment (control group) until the criteria for terminating the study treatment as specified in the protocol are met (including subjects experiencing BICR-confirmed radiological PD, death, loss to follow-up, withdrawal of informed consent, or termination of the study by the sponsor, whichever occurs first).",
+              "armGroupLabels": [
+                "Control group"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06901531",
+          "briefTitle": "A Study of Zolbetuximab Together With Pembrolizumab and Chemotherapy in Adults With Gastric Cancer"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Arm A: zolbetuximab in combination with pembrolizumab and chemotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive zolbetuximab as an intravenous (via a vein) infusion at 800 mg/m2 loading dose at C1D1 followed by subsequent doses of 400 mg/m2 every 2 weeks; or 800 mg/m2 loading dose at C1D1 followed by subsequent doses of 600 mg/m2 every 3 weeks, followed by an intravenous infusion of pembrolizumab at a dose of 200 mg every 3 weeks or 400 mg every 6 weeks. Participants will then receive chemotherapy over 4 or more cycles of either up to 8 CAPOX treatments (oxaliplatin: 130 mg/m2 once every 3 weeks, capecitabine: 1000 mg/m2 twice daily on days 1 through 14 and days 22 through 35 of each cycle), or, up to 12 mFOLFOX6 treatments (oxaliplatin: 85 mg/m2, Folinic acid (leucovorin/local equivalent): 400 mg/m2, 5-FU bolus: 400 mg/m2, 5-FU infusion: 2400 mg/m2) once every 2 weeks (or components of mFOLFOX6 if some components are discontinued due to toxicity). The choice of chemotherapy for each participant is based on investigator's judgment. Each cycle is approximately 42 days.",
+              "interventionNames": [
+                "Drug: zolbetuximab",
+                "Drug: Pembrolizumab",
+                "Drug: Capecitabine",
+                "Drug: Oxaliplatin",
+                "Drug: Folinic acid (leucovorin or local equivalent)",
+                "Drug: 5-fluorouracil (5-FU)"
+              ]
+            },
+            {
+              "label": "Arm B: Placebo in combination with pembrolizumab and chemotherapy",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants will receive matching placebo as an intravenous (via a vein) infusion followed by an intravenous infusion of pembrolizumab at a dose of 200 mg every 3 weeks or 400 mg every 6 weeks. Participants will then receive chemotherapy over 4 or more cycles of either up to 8 CAPOX treatments (oxaliplatin: 130 mg/m2 once every 3 weeks, capecitabine: 1000 mg/m2 twice daily on days 1 through 14 and days 22 through 35 of each cycle), or, up to 12 mFOLFOX6 treatments (oxaliplatin: 85 mg/m2, Folinic acid (leucovorin/local equivalent): 400 mg/m2, 5-FU bolus: 400 mg/m2, 5-FU infusion: 2400 mg/m2) once every 2 weeks (or components of mFOLFOX6 if some components are discontinued due to toxicity). The choice of chemotherapy for each participant is based on investigator's judgment. Each cycle is approximately 42 days.",
+              "interventionNames": [
+                "Drug: Pembrolizumab",
+                "Drug: Capecitabine",
+                "Drug: Oxaliplatin",
+                "Drug: Folinic acid (leucovorin or local equivalent)",
+                "Drug: 5-fluorouracil (5-FU)",
+                "Drug: Placebo"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "zolbetuximab",
+              "description": "Participants will receive an IV infusion of zolbetuximab on Cycle 1 Day 1 (C1D1) followed by subsequent IV infusion every 2 weeks or every 3 weeks.",
+              "armGroupLabels": [
+                "Arm A: zolbetuximab in combination with pembrolizumab and chemotherapy"
+              ],
+              "otherNames": [
+                "IMAB362",
+                "VYLOY"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Pembrolizumab",
+              "description": "Participants will receive an IV infusion of pembrolizumab every 3 weeks or every 6 weeks.",
+              "armGroupLabels": [
+                "Arm A: zolbetuximab in combination with pembrolizumab and chemotherapy",
+                "Arm B: Placebo in combination with pembrolizumab and chemotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Capecitabine",
+              "description": "Participants receiving CAPOX regimen of chemotherapy will receive capecitabine Tablet twice daily orally on days 1 through 14 and days 22 through 35 of each cycle.",
+              "armGroupLabels": [
+                "Arm A: zolbetuximab in combination with pembrolizumab and chemotherapy",
+                "Arm B: Placebo in combination with pembrolizumab and chemotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Oxaliplatin",
+              "description": "Participants receiving CAPOX or mFOLFOX6 regimen of chemotherapy will receive an IV infusion of oxaliplatin once every 2 or 3 weeks.",
+              "armGroupLabels": [
+                "Arm A: zolbetuximab in combination with pembrolizumab and chemotherapy",
+                "Arm B: Placebo in combination with pembrolizumab and chemotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Folinic acid (leucovorin or local equivalent)",
+              "description": "Participants receiving mFOLFOX6 regimen of chemotherapy will receive an IV infusion of Folinic acid (leucovorin or local equivalent) once every 2 weeks.",
+              "armGroupLabels": [
+                "Arm A: zolbetuximab in combination with pembrolizumab and chemotherapy",
+                "Arm B: Placebo in combination with pembrolizumab and chemotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "5-fluorouracil (5-FU)",
+              "description": "Participants receiving mFOLFOX6 regimen of chemotherapy will receive an IV infusion, or IV bolus of 5-FU once every 2 weeks.",
+              "armGroupLabels": [
+                "Arm A: zolbetuximab in combination with pembrolizumab and chemotherapy",
+                "Arm B: Placebo in combination with pembrolizumab and chemotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Participants will receive an IV infusion of placebo (0.9% of sodium chloride) on C1D1 followed by subsequent IV infusion every 2 weeks or every 3 weeks.",
+              "armGroupLabels": [
+                "Arm B: Placebo in combination with pembrolizumab and chemotherapy"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05539430",
+          "briefTitle": "Claudin 18.2-Targeted Chimeric Antigen Receptor T-cells in Subjects With Unresectable, Locally Advanced, or Metastatic Gastric, Gastroesophageal Junction (GEJ), Esophageal, or Pancreatic Adenocarcinoma"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Experimental LB1908",
+              "type": "EXPERIMENTAL",
+              "description": "Claudin 18.2-Targeted Chimeric Antigen Receptor T-cells",
+              "interventionNames": [
+                "Biological: LB1908"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "LB1908",
+              "description": "Claudin 18.2-Targeted autologous Chimeric Antigen Receptor T-cells",
+              "armGroupLabels": [
+                "Experimental LB1908"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01671774",
+          "briefTitle": "Safety and Activity of IMAB362 in Combination With Zoledronic Acid and Interleukin-2 in CLDN18.2-positive Gastric Cancer"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "IMAB362 + ZA",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received IMAB362 on Day 1 of each 3-week cycle (every 3 weeks). Participants received ZA on Day 1.",
+              "interventionNames": [
+                "Drug: IMAB362",
+                "Drug: Zoledronic acid"
+              ]
+            },
+            {
+              "label": "IMAB362 + ZA + IL-2 (1 million IU)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received IMAB362 on Day 1 of each 3-week cycle (every 3 weeks). Participants received ZA on Day 1 and IL-2 on Days 1 to 3 of Cycles 1 and 3 only.",
+              "interventionNames": [
+                "Drug: IMAB362",
+                "Drug: Zoledronic acid",
+                "Drug: Interleukin-2 (1 million IU)"
+              ]
+            },
+            {
+              "label": "IMAB362 + ZA + IL-2 (3 million IU)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received IMAB362 on Day 1 of each 3-week cycle (every 3 weeks). Participants received ZA on Day 1 and IL-2 on Days 1 to 3 of Cycles 1 and 3 only.",
+              "interventionNames": [
+                "Drug: IMAB362",
+                "Drug: Zoledronic acid",
+                "Drug: Interleukin-2 (3 million IU)"
+              ]
+            },
+            {
+              "label": "IMAB362",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants received IMAB362 only on Day 1 of each cycle every 3 weeks.",
+              "interventionNames": [
+                "Drug: IMAB362"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "IMAB362",
+              "description": "800 mg/m2 on d 1 of cycle 1. 600 mg/m2 on d 1 of every other cycle",
+              "armGroupLabels": [
+                "IMAB362",
+                "IMAB362 + ZA",
+                "IMAB362 + ZA + IL-2 (1 million IU)",
+                "IMAB362 + ZA + IL-2 (3 million IU)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Zoledronic acid",
+              "description": "4 mg on d 1 of cycle 1 and cycle 3",
+              "armGroupLabels": [
+                "IMAB362 + ZA",
+                "IMAB362 + ZA + IL-2 (1 million IU)",
+                "IMAB362 + ZA + IL-2 (3 million IU)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Interleukin-2 (1 million IU)",
+              "description": "1 million IU on day 1, 2 and 3 of cycles 1 and 3.",
+              "armGroupLabels": [
+                "IMAB362 + ZA + IL-2 (1 million IU)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Interleukin-2 (3 million IU)",
+              "description": "3 million IU on day 1, 2 and 3 of cycles 1 and 3.",
+              "armGroupLabels": [
+                "IMAB362 + ZA + IL-2 (3 million IU)"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07480928",
+          "briefTitle": "Dual-Targeting CAR-NK Cells Targeting Mesothelin (MSLN) and MUC1 in Advanced Pancreatic Ductal Adenocarcinoma"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "EB-DNK101 (MSLN/MUC1 Dual-CAR NK)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with PDAC whose tumors express MSLN and/or MUC1 per central IHC are assigned to Arm A.\n\nInterventions: Biological: EB-DNK101 dual-targeting CAR-NK cells (MSLN + MUC1); Drug:\n\nlymphodepleting chemotherapy (fludarabine + cyclophosphamide)",
+              "interventionNames": [
+                "Biological: EB-DNK101 dual-targeting CAR-NK cells (MSLN + MUC1)",
+                "Biological: EB-DNK102 dual-targeting CAR-NK cells (CLDN18.2 + MUC1)",
+                "Drug: Lymphodepleting chemotherapy (Flu/Cy)"
+              ]
+            },
+            {
+              "label": "EB-DNK102 (CLDN18.2/MUC1 Dual-CAR NK)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with PDAC whose tumors express CLDN18.2 and/or MUC1 per central IHC are assigned to Arm B.",
+              "interventionNames": [
+                "Biological: EB-DNK101 dual-targeting CAR-NK cells (MSLN + MUC1)",
+                "Biological: EB-DNK102 dual-targeting CAR-NK cells (CLDN18.2 + MUC1)",
+                "Drug: Lymphodepleting chemotherapy (Flu/Cy)"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "EB-DNK101 dual-targeting CAR-NK cells (MSLN + MUC1)",
+              "description": "Allogeneic CAR-NK cells engineered with a dual-recognition CAR targeting MSLN and MUC1. Administered as an IV infusion on Day 0 (dose level dependent).",
+              "armGroupLabels": [
+                "EB-DNK101 (MSLN/MUC1 Dual-CAR NK)",
+                "EB-DNK102 (CLDN18.2/MUC1 Dual-CAR NK)"
+              ],
+              "otherNames": [
+                "MSLN/MUC1 Dual-CAR NK, Dual-target CAR-NK (MSLN/MUC1)"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "EB-DNK102 dual-targeting CAR-NK cells (CLDN18.2 + MUC1)",
+              "description": "Allogeneic CAR-NK cells engineered with a dual-recognition CAR targeting CLDN18.2 and MUC1. Administered as an IV infusion on Day 0 (dose level dependent)",
+              "armGroupLabels": [
+                "EB-DNK101 (MSLN/MUC1 Dual-CAR NK)",
+                "EB-DNK102 (CLDN18.2/MUC1 Dual-CAR NK)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Lymphodepleting chemotherapy (Flu/Cy)",
+              "description": "Example regimen: fludarabine (Days -5 to -3) and cyclophosphamide (Days -5 to\n\n-4) prior to CAR-NK infusion.",
+              "armGroupLabels": [
+                "EB-DNK101 (MSLN/MUC1 Dual-CAR NK)",
+                "EB-DNK102 (CLDN18.2/MUC1 Dual-CAR NK)"
+              ],
+              "otherNames": [
+                "Fludarabine + Cyclophosphamide, Conditioning regimen"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07858500",
+          "briefTitle": "Zolbetuximab and Other Cancer Treatments in People With Advanced Gastric or GEJ Cancer in Clinical Practice (RADIANCE)"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Cohort A: zolbetuximab with platinum-fluoropyrimidine chemotherapy",
+              "description": "Participants with human epidermal growth factor receptor 2-negative (HER2\\[-\\]) and claudin-18 isoform 2-positive (CLDN18.2\\[+\\]) locally advanced unresectable or metastatic (la/m) gastric or gastroesophageal junction (G/GEJ) adenocarcinoma who received first-line (1L) treatment with zolbetuximab in combination with platinum-fluoropyrimidine doublet chemotherapy.",
+              "interventionNames": [
+                "Drug: Zolbetuximab Exposure",
+                "Drug: Platinum-based Chemotherapy Exposure",
+                "Drug: Fluoropyrimidine-based Chemotherapy Exposure"
+              ]
+            },
+            {
+              "label": "Cohort B: 1L treatment which did not contain zolbetuximab",
+              "description": "Participants with HER2(-) and CLDN18.2(+) la/m G/GEJ adenocarcinoma who received 1L treatment which did not contain zolbetuximab.",
+              "interventionNames": [
+                "Drug: 1L Treatment Not Containing Zolbetuximab Exposure"
+              ]
+            },
+            {
+              "label": "Cohort C: off-label treatment with zolbetuximab",
+              "description": "Participants with G/GEJ adenocarcinoma who received off-label treatment with zolbetuximab.",
+              "interventionNames": [
+                "Drug: Zolbetuximab Exposure"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Zolbetuximab Exposure",
+              "description": "Real-world exposure to zolbetuximab.",
+              "armGroupLabels": [
+                "Cohort A: zolbetuximab with platinum-fluoropyrimidine chemotherapy",
+                "Cohort C: off-label treatment with zolbetuximab"
+              ],
+              "otherNames": [
+                "Vyloy",
+                "IMAB362"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Platinum-based Chemotherapy Exposure",
+              "description": "Real-world exposure to platinum-based chemotherapy.",
+              "armGroupLabels": [
+                "Cohort A: zolbetuximab with platinum-fluoropyrimidine chemotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "1L Treatment Not Containing Zolbetuximab Exposure",
+              "description": "Real-world exposure to 1L treatment not containing zolbetuximab.",
+              "armGroupLabels": [
+                "Cohort B: 1L treatment which did not contain zolbetuximab"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Fluoropyrimidine-based Chemotherapy Exposure",
+              "description": "Real-world exposure to fluoropyrimidine-based chemotherapy.",
+              "armGroupLabels": [
+                "Cohort A: zolbetuximab with platinum-fluoropyrimidine chemotherapy"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07627711",
+          "briefTitle": "Dual-Target CAR-NK Cells Targeting Mesothelin (MSLN) and MUC1 in Advanced Pancreatic Ductal Adenocarcinoma"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Arm A: EB-DNK101 (MSLN/MUC1 Dual-CAR NK)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with PDAC whose tumors express MSLN and/or MUC1 per central IHC are assigned to Arm A.",
+              "interventionNames": [
+                "Biological: EB-DNK101 dual-targeting CAR-NK cells (MSLN + MUC1)",
+                "Biological: EB-DNK102 dual-targeting CAR-NK cells (CLDN18.2 + MUC1)",
+                "Drug: Lymphodepleting chemotherapy (Flu/Cy)"
+              ]
+            },
+            {
+              "label": "Arm B: EB-DNK102 (CLDN18.2/MUC1 Dual-CAR NK)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with PDAC whose tumors express CLDN18.2 and/or MUC1 per central IHC are assigned to Arm B.",
+              "interventionNames": [
+                "Biological: EB-DNK101 dual-targeting CAR-NK cells (MSLN + MUC1)",
+                "Biological: EB-DNK102 dual-targeting CAR-NK cells (CLDN18.2 + MUC1)",
+                "Drug: Lymphodepleting chemotherapy (Flu/Cy)"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "EB-DNK101 dual-targeting CAR-NK cells (MSLN + MUC1)",
+              "description": "Allogeneic CAR-NK cells engineered with a dual-recognition CAR targeting MSLN and MUC1. Administered as an IV infusion on Day 0 (dose level dependent).",
+              "armGroupLabels": [
+                "Arm A: EB-DNK101 (MSLN/MUC1 Dual-CAR NK)",
+                "Arm B: EB-DNK102 (CLDN18.2/MUC1 Dual-CAR NK)"
+              ],
+              "otherNames": [
+                "MSLN/MUC1 Dual-CAR NK, Dual-target CAR-NK (MSLN/MUC1)"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "EB-DNK102 dual-targeting CAR-NK cells (CLDN18.2 + MUC1)",
+              "description": "Allogeneic CAR-NK cells engineered with a dual-recognition CAR targeting CLDN18.2 and MUC1. Administered as an IV infusion on Day 0 (dose level dependent).",
+              "armGroupLabels": [
+                "Arm A: EB-DNK101 (MSLN/MUC1 Dual-CAR NK)",
+                "Arm B: EB-DNK102 (CLDN18.2/MUC1 Dual-CAR NK)"
+              ],
+              "otherNames": [
+                "CLDN18.2/MUC1 Dual-CAR NK, Dual-target CAR-NK (CLDN18.2/MUC1)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Lymphodepleting chemotherapy (Flu/Cy)",
+              "description": "fludarabine (Days -5 to -3) and cyclophosphamide (Days -5 to\n\n-4) prior to CAR-NK infusion.",
+              "armGroupLabels": [
+                "Arm A: EB-DNK101 (MSLN/MUC1 Dual-CAR NK)",
+                "Arm B: EB-DNK102 (CLDN18.2/MUC1 Dual-CAR NK)"
+              ],
+              "otherNames": [
+                "Fludarabine + Cyclophosphamide, Conditioning regimen"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05862324",
+          "briefTitle": "TAC T-cells for the Treatment of Claudin 18.2 Positive Solid Tumors (TACTIC-3)"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "TAC01-CLDN18.2",
+              "type": "EXPERIMENTAL",
+              "description": "Lymphodepletion followed by TAC01-CLDN18.2 as a single IV infusion.",
+              "interventionNames": [
+                "Biological: TAC01-CLDN18.2"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "TAC01-CLDN18.2",
+              "description": "TAC01-CLDN18.2 preceded by lymphodepletion with fludarabine or clofarabine, cyclophosphamide, and nab-paclitaxel.",
+              "armGroupLabels": [
+                "TAC01-CLDN18.2"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05525286",
+          "briefTitle": "Clinical Trial of SOT102 Antibody Drug Conjugate in Patients With Advanced Gastric and Pancreatic Adenocarcinoma"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "SOT102 as Monotherapy (Part A) DL1 0.032 mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "Patients with CLDN18.2-positive pancreatic adenocarcinoma were treated with 0.032 mg/kg of SOT102 given once every 14 days via the IV route over 45 (\u00b115) minutes.",
+              "interventionNames": [
+                "Drug: SOT102"
+              ]
+            },
+            {
+              "label": "SOT102 as Monotherapy (Part A) DL2 0.064 mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "Patients with CLDN18.2-positive pancreatic adenocarcinoma were treated with 0.064 mg/kg of SOT102 given once every 14 days via the IV route over 45 (\u00b115) minutes.",
+              "interventionNames": [
+                "Drug: SOT102"
+              ]
+            },
+            {
+              "label": "SOT102 as Monotherapy (Part A) DL3 0.128 mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "Patients with CLDN18.2-positive pancreatic adenocarcinoma were treated with 0.128 mg/kg of SOT102 given once every 14 days via the IV route over 45 (\u00b115) minutes.",
+              "interventionNames": [
+                "Drug: SOT102"
+              ]
+            },
+            {
+              "label": "SOT102 as Monotherapy (Part A) DL4 0.214 mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "Patients with CLDN18.2-positive pancreatic adenocarcinoma were treated with 0.214 mg/kg of SOT102 given once every 14 days via the IV route over 45 (\u00b115) minutes.",
+              "interventionNames": [
+                "Drug: SOT102"
+              ]
+            },
+            {
+              "label": "SOT102 in Combination With SoC (Part B) DL1 0.032 mg/kg",
+              "type": "EXPERIMENTAL",
+              "description": "Patients with CLDN18.2-positive pancreatic adenocarcinoma were treated with 0.,32 mg/kg of SOT102 given once every 14 days via the IV route over 45 (\u00b115) minutes. Upon completion of the SOT102 infusion, first-line SoC treatment was administered. SoC treatment was nab-paclitaxel (125 mg/m2) given as a 30- to 40-minute infusion followed by gemcitabine (1000 mg/m2) given as a 30-minute infusion on days 1, 8, and 15. This treatment was repeated every 28 days.",
+              "interventionNames": [
+                "Drug: SOT102"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "SOT102",
+              "description": "SOT102 is an antibody-drug conjugate (ADC) targeting CLDN18.2 with the anthracycline PNU as cytotoxic moiety.",
+              "armGroupLabels": [
+                "SOT102 as Monotherapy (Part A) DL1 0.032 mg/kg",
+                "SOT102 as Monotherapy (Part A) DL2 0.064 mg/kg",
+                "SOT102 as Monotherapy (Part A) DL3 0.128 mg/kg",
+                "SOT102 as Monotherapy (Part A) DL4 0.214 mg/kg",
+                "SOT102 in Combination With SoC (Part B) DL1 0.032 mg/kg"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05934331",
+          "briefTitle": "A LM-302 Combination With Other Anti-Tumor Therapies Phase ll Study"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "LM-302 in combination with Toripalimab",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: LM-302",
+                "Drug: Toripalimab"
+              ]
+            },
+            {
+              "label": "LM-302 in combination with other therapies",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: LM-302",
+                "Drug: Toripalimab",
+                "Drug: Capecitabine",
+                "Drug: Tegafur, Gimeracil and Oteracil Potassium Capsules",
+                "Drug: Nivolumab",
+                "Drug: Apatinib",
+                "Drug: Gemcitabine",
+                "Drug: Tislelizumab",
+                "Drug: Anlotinib",
+                "Drug: Benmelstobart"
+              ]
+            },
+            {
+              "label": "LM-302 monotherapy",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: LM-302"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "LM-302",
+              "description": "Q2W/Q3W\uff0cAdministered intravenously",
+              "armGroupLabels": [
+                "LM-302 in combination with Toripalimab",
+                "LM-302 in combination with other therapies"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Toripalimab",
+              "description": "Q2W/Q3W,Administered intravenously",
+              "armGroupLabels": [
+                "LM-302 in combination with Toripalimab",
+                "LM-302 in combination with other therapies"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Capecitabine",
+              "description": "BID,Oral Administration",
+              "armGroupLabels": [
+                "LM-302 in combination with other therapies"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Tegafur, Gimeracil and Oteracil Potassium Capsules",
+              "description": "BID,Oral Administration",
+              "armGroupLabels": [
+                "LM-302 in combination with other therapies"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Nivolumab",
+              "description": "Q4W,Administered intravenously",
+              "armGroupLabels": [
+                "LM-302 in combination with other therapies"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Apatinib",
+              "description": "QD,Oral Administration",
+              "armGroupLabels": [
+                "LM-302 in combination with other therapies"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Gemcitabine",
+              "description": "Q4W,Administered intravenously",
+              "armGroupLabels": [
+                "LM-302 in combination with other therapies"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Tislelizumab",
+              "description": "Q2W Administered intravenously",
+              "armGroupLabels": [
+                "LM-302 in combination with other therapies"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Anlotinib",
+              "description": "QD,Oral Administration",
+              "armGroupLabels": [
+                "LM-302 in combination with other therapies"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Benmelstobart",
+              "description": "Q4W Administered intravenously",
+              "armGroupLabels": [
+                "LM-302 in combination with other therapies"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "LM-302",
+              "description": "Q2W Administered intravenously",
+              "armGroupLabels": [
+                "LM-302 monotherapy"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07108504",
+          "briefTitle": "Efficacy and Safety of LM-302 Combined With Gemcitabine CLDN 18.2 Positive Unresectable Locally Advanced or Metastatic Pancreatic Cancer"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "LM-302 combined with Gemcitabine",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: Gemcitabine",
+                "Drug: LM-302"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Gemcitabine",
+              "description": "Gemcitabine, 1000 mg/m\u00b2, d1, 8, 15, q4 week",
+              "armGroupLabels": [
+                "LM-302 combined with Gemcitabine"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "LM-302",
+              "description": "LM-302, 1.8 mg/kg, d1, q2 week",
+              "armGroupLabels": [
+                "LM-302 combined with Gemcitabine"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05608785",
+          "briefTitle": "Single-center, Multi-cohort Exploratory Phase Ib/II Clinical Study of First-line Treatment of Unresectable Locally Advanced/Advanced Adenocarcinoma of the Stomach or Gastroesophageal Junction Based on Different Genotypes"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "HER2 protein positive 3+ or FISH amplification or HER protein 2+ but FISH amplification",
+              "type": "EXPERIMENTAL",
+              "description": "Initial treatment (4-6 cycles): IBI315 injection, oxaliplatin, capecitabine\n\n* IBI315: 1200 mg per cycle d1 dosing, intravenous drip, 3 weeks as one treatment cycle.\n* Oxaliplatin: 130 mg/m2, d1 per cycle, intravenous drip, 3 weeks as a treatment cycle.\n* Capecitabine: 1000 mg/m2 orally twice daily (1 dose in the morning and 1 dose in the evening), d1-d14 per cycle, 2 weeks off 1 week, 3 weeks cycle.\n\nPatients with CR/PR/SD enter maintenance therapy: IBI315 monotherapy maintenance\n\n\\- IBI315: 1200 mg IV drip per cycle d1 for 3 weeks.",
+              "interventionNames": [
+                "Drug: IBI315",
+                "Drug: Oxaliplatin",
+                "Drug: Capecitabine"
+              ]
+            },
+            {
+              "label": "Positive for Claudin 18.2 protein",
+              "type": "EXPERIMENTAL",
+              "description": "Initial treatment (4-6 cycles): PD-L1 monoclonal antibody, TST001 injection, oxaliplatin, capecitabine\n\n* TST001: 3mg, 4.5mg and 6mg dose levels for hill climbing trial, dose per cycle d1, IV drip, 3 weeks for one treatment cycle. 3-6 patients were enrolled in each dose level (3 patients were enrolled if no DLT was present, if present extended to 6 patients)\n* TQB2450 injection: 1200 mg per cycle d1 dosing, IV drip, 3 weeks as a treatment cycle.\n* Oxaliplatin: 130 mg/m2 per cycle d1 dosing, intravenous drip, 3 weeks as a treatment cycle.\n* Capecitabine: 1000 mg/m2 orally twice daily (1 dose in the morning and 1 dose in the evening), d1-d14 per cycle, 2 weeks off 1 week, 3 weeks cycle.\n\nPatients with CR/PR/SD enter maintenance therapy: TQB2450 injection + TST001\n\n* TST001: maintenance at the dose level used (3mg/4.5mg/6mg), dosed d1 per cycle, IV drip, 3 weeks as a treatment cycle.\n* TQB2450 injection: 1200mg, dosed d1 per cycle, intravenous drip, 3 weeks as a treatment cycle.",
+              "interventionNames": [
+                "Drug: Oxaliplatin",
+                "Drug: Capecitabine",
+                "Drug: TST001",
+                "Drug: TQB2450"
+              ]
+            },
+            {
+              "label": "Her2 protein, Claudin18.2 protein were negative",
+              "type": "EXPERIMENTAL",
+              "description": "Initial treatment (4-6 cycles): TQB2450 injection, Anrotinib, Oxaliplatin, Capecitabine\n\n* TQB2450 injection: 1200mg per cycle d1 dosing, intravenous drip, 3 weeks as a treatment cycle.\n* Anrotinib: 1 capsule (10 mg) once daily, dosed every cycle d1-d14, stopping for 2 consecutive weeks, 3 weeks as a treatment cycle\n* Oxaliplatin: 130 mg/m2, d1 per cycle, intravenous drip, 3-week treatment cycle.\n* Capecitabine: 1000 mg/m2 orally twice daily (1 dose in the morning and 1 dose in the evening), d1-d14 per cycle, 2 weeks off 1 week, 3 weeks as a treatment cycle.\n\nPatients with CR/PR/SD enter maintenance therapy: PD-L1 inhibitor, anlotinib\n\n* PD-L1 monoclonal antibody (TQB2450): 1200 mg d1 per cycle, intravenous drip, 3 weeks as a treatment cycle.\n* Anlotinib: 1 capsule (10mg) once daily, d1-d14 per cycle, stopping for 2 weeks, 3 weeks as a treatment cycle.",
+              "interventionNames": [
+                "Drug: Oxaliplatin",
+                "Drug: Capecitabine",
+                "Drug: TQB2450",
+                "Drug: Anrotinib"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "IBI315",
+              "description": "IBI315 is a recombinant fully humanized anti-programmed death receptor 1 (PD-1) and humanized anti-human epidermal growth factor receptor 2 (HER2) bispecific antibody injection.",
+              "armGroupLabels": [
+                "HER2 protein positive 3+ or FISH amplification or HER protein 2+ but FISH amplification"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Oxaliplatin",
+              "description": "Oxaliplatin is a type of chemotherapy. It is used as a treatment for different types of cancer, including gastric cancer.",
+              "armGroupLabels": [
+                "HER2 protein positive 3+ or FISH amplification or HER protein 2+ but FISH amplification",
+                "Her2 protein, Claudin18.2 protein were negative",
+                "Positive for Claudin 18.2 protein"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Capecitabine",
+              "description": "Capecitabine is a type of chemotherapy. It is used as a treatment for different types of cancer, including gastric cancer.",
+              "armGroupLabels": [
+                "HER2 protein positive 3+ or FISH amplification or HER protein 2+ but FISH amplification",
+                "Her2 protein, Claudin18.2 protein were negative",
+                "Positive for Claudin 18.2 protein"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "TST001",
+              "description": "TST001 is a high-affinity humanized monoclonal antibody targeting Claudin 18.2 with enhanced antibody-dependent cytotoxic (ADCC) and complement-dependent cytotoxic (CDC) activity, showing potent antitumor activity in xenograft assays.",
+              "armGroupLabels": [
+                "Positive for Claudin 18.2 protein"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "TQB2450",
+              "description": "TQB2450 is a humanized monoclonal antibody targeting programmed death ligand-1 (PD-L1), which prevents PD-L1 from binding to PD-1 and B7.1 receptors on T cell surface, restores T cell activity, thus enhancing immune response and has potential to treat various types of tumors.",
+              "armGroupLabels": [
+                "Her2 protein, Claudin18.2 protein were negative",
+                "Positive for Claudin 18.2 protein"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Anrotinib",
+              "description": "Anlotinib is a novel multitarget tyrosine kinase inhibitor for tumor angiogenesis and proliferative signaling.",
+              "armGroupLabels": [
+                "Her2 protein, Claudin18.2 protein were negative"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07523529",
+          "briefTitle": "Biomarker-Guided Dual-Target CAR-T Cells for Advanced Solid Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Biomarker-guided dual-target CAR-T therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants undergo central antigen-pair screening and receive the bestmatched autologous dual-target CAR-T construct from the predefined library after lymphodepletion with fludarabine / cyclophosphamide. A second infusion may be permitted in selected participants if product is available, the assigned dose level remains safe, and retreatment criteria are met.",
+              "interventionNames": [
+                "Biological: Autologous dual-target CAR-T cells selected from the predefined target library.",
+                "Drug: Fludarabine",
+                "Drug: Cyclophosphamide"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "Autologous dual-target CAR-T cells selected from the predefined target library.",
+              "description": "Autologous dual-target CAR-T cells are patient-derived T cells engineered to recognize two tumor-associated antigens selected from a predefined target library. In clinical trials, they are administered to enhance tumor targeting and reduce antigen escape, with evaluation of safety, tolerability, and preliminary anti-tumor activity.",
+              "armGroupLabels": [
+                "Biomarker-guided dual-target CAR-T therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Fludarabine",
+              "description": "chemotherapy preconditioning regimen used before cell therapy to reduce the patient's existing lymphocytes and create space for infused cells. In clinical trials, it is given prior to CAR-T infusion to enhance cell expansion, persistence, and overall treatment efficacy.",
+              "armGroupLabels": [
+                "Biomarker-guided dual-target CAR-T therapy"
+              ],
+              "otherNames": [
+                "lymphodepletion"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cyclophosphamide",
+              "description": "Cyclophosphamide lymphodepletion is a chemotherapy preconditioning regimen administered prior to cell therapy to suppress existing immune cells and improve the environment for infused cells. In clinical trials, it is given before CAR-T infusion to support cell expansion, persistence, and enhance therapeutic effectiveness.",
+              "armGroupLabels": [
+                "Biomarker-guided dual-target CAR-T therapy"
+              ],
+              "otherNames": [
+                "lymphodepletion"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07431281",
+          "briefTitle": "Sonesitatug Vedotin in Combination With Capecitabine With or Without Rilvegostomig in Participants With Advanced or Metastatic Gastric, Gastroesophageal Junction, or Esophageal Adenocarcinoma Expressing Claudin18.2"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Arm A",
+              "type": "EXPERIMENTAL",
+              "description": "Sonesitatug vedotin + Rilvegostomig + Capecitabine",
+              "interventionNames": [
+                "Drug: Sonesitatug vedotin",
+                "Drug: Rilvegostomig",
+                "Drug: Capecitabine"
+              ]
+            },
+            {
+              "label": "Arm B",
+              "type": "EXPERIMENTAL",
+              "description": "Sonesitatug vedotin + Nivolumab + Capecitabine",
+              "interventionNames": [
+                "Drug: Sonesitatug vedotin",
+                "Drug: Nivolumab",
+                "Drug: Capecitabine"
+              ]
+            },
+            {
+              "label": "Arm C",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Nivolumab + CAPOX OR Nivolumab + FOLFOX\n\n* nivolumab, capecitabine, oxaliplatin\n* nivolumab, 5-Fluorouracil, leucovorin, oxaliplatin",
+              "interventionNames": [
+                "Drug: Nivolumab",
+                "Drug: Capecitabine",
+                "Drug: 5-Fluorouracil",
+                "Drug: Oxaliplatin",
+                "Drug: Leucovorin"
+              ]
+            },
+            {
+              "label": "Arm D",
+              "type": "EXPERIMENTAL",
+              "description": "Sonesitatug vedotin + Capecitabine",
+              "interventionNames": [
+                "Drug: Sonesitatug vedotin",
+                "Drug: Capecitabine"
+              ]
+            },
+            {
+              "label": "Arm E",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Zolbetuximab + CAPOX or Zolbetuximab + FOLFOX:\n\n* zolbetuximab, capecitabine, oxaliplatin\n* zolbetuximab, 5-Fluorouracil, leucovorin, oxaliplatin\n\nCAPOX or FOLFOX:\n\n* oxaliplatin, capecitabine,\n* 5-Fluorouracil, leucovorin, oxaliplatin",
+              "interventionNames": [
+                "Drug: Capecitabine",
+                "Drug: 5-Fluorouracil",
+                "Drug: Oxaliplatin",
+                "Drug: Zolbetuximab",
+                "Drug: Leucovorin"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Sonesitatug vedotin",
+              "description": "Intravenous",
+              "armGroupLabels": [
+                "Arm A",
+                "Arm B",
+                "Arm D"
+              ],
+              "otherNames": [
+                "AZD0901"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Rilvegostomig",
+              "description": "Intravenous",
+              "armGroupLabels": [
+                "Arm A"
+              ],
+              "otherNames": [
+                "AZD2936"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Nivolumab",
+              "description": "Intravenous",
+              "armGroupLabels": [
+                "Arm B",
+                "Arm C"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Capecitabine",
+              "description": "Oral",
+              "armGroupLabels": [
+                "Arm A",
+                "Arm B",
+                "Arm C",
+                "Arm D",
+                "Arm E"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "5-Fluorouracil",
+              "description": "Intravenous",
+              "armGroupLabels": [
+                "Arm C",
+                "Arm E"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Oxaliplatin",
+              "description": "Intravenous",
+              "armGroupLabels": [
+                "Arm C",
+                "Arm E"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Zolbetuximab",
+              "description": "Intravenous",
+              "armGroupLabels": [
+                "Arm E"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Leucovorin",
+              "description": "Intravenous",
+              "armGroupLabels": [
+                "Arm C",
+                "Arm E"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06353152",
+          "briefTitle": "Claudin 18.2-Targeted Chimeric Antigen Receptor T-cells for Gastric/Gastroesophageal Junction Adenocarcinoma"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Claudin18.2-Targeted Chimeric Antigen Receptor T Cell Injection",
+              "type": "EXPERIMENTAL",
+              "description": "The subjects enrolled will be sequentially assigned to the corresponding dose level.",
+              "interventionNames": [
+                "Drug: Claudin18.2-Targeted Chimeric Antigen Receptor T Cell Injection"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Claudin18.2-Targeted Chimeric Antigen Receptor T Cell Injection",
+              "description": "single-/multiple-dose infusion",
+              "armGroupLabels": [
+                "Claudin18.2-Targeted Chimeric Antigen Receptor T Cell Injection"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07415525",
+          "briefTitle": "IBI343 Combined With Chemotherapy as Neoadjuvant Therapy in Borderline Resectable Pancreatic Cancer"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "treatment group",
+              "type": "EXPERIMENTAL",
+              "description": "Subjects will receive 4 cycles of neoadjuvant therapy with the following regimen: IBI343 6mg/kg IV D1 Q3W + Gemcitabine 800mg/m\u00b2 IV D1, D8 Q3W + Nab-paclitaxel 100mg/m\u00b2 IV D1, D8 Q3W. During or after neoadjuvant therapy, subjects who are unable to undergo radical surgical resection due to disease progression or other reasons will discontinue study treatment. After imaging assessment, subjects deemed eligible for radical resection by a multidisciplinary team (MDT) will undergo radical surgery 14-28 days after the last dose of neoadjuvant therapy (for subjects unable to undergo surgery within this window due to adverse events or other reasons, radical surgery must be performed no later than 42 days after the last dose of neoadjuvant therapy). Following surgery, subjects will receive adjuvant therapy with the AG regimen or investigator-selected adjuvant chemotherapy (gemcitabine monotherapy or gemcitabine combined with capecitabine).",
+              "interventionNames": [
+                "Drug: IBI343"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "IBI343",
+              "description": "Subjects will receive 4 cycles of neoadjuvant therapy with the following regimen: IBI343 6mg/kg IV D1 Q3W + Gemcitabine 800mg/m\u00b2 IV D1, D8 Q3W + Nab-paclitaxel 100mg/m\u00b2 IV D1, D8 Q3W. During or after neoadjuvant therapy, subjects who are unable to undergo radical surgical resection due to disease progression (based on RECIST v1.1) or other reasons will discontinue study treatment. After imaging assessment, subjects deemed eligible for radical resection by a multidisciplinary team (MDT) will undergo radical surgery 14-28 days after the last dose of neoadjuvant therapy (for subjects unable to undergo surgery within this window due to adverse events or other reasons, radical surgery must be performed no later than 42 days after the last dose of neoadjuvant therapy). Following surgery, subjects will receive adjuvant therapy with the AG regimen or investigator-selected adjuvant chemotherapy (gemcitabine monotherapy or gemcitabine combined with capecitabine).",
+              "armGroupLabels": [
+                "treatment group"
+              ],
+              "otherNames": [
+                "AG regimen"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06203613",
+          "briefTitle": "Clinical Study of CLDN18.2 PET/CT for Noninvasive Diagnosis of Gastric and Pancreatic Cancer"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "patients with gastric cancer",
+              "type": "EXPERIMENTAL",
+              "description": "Subjects were recruited from the Department of General Surgery, Huashan Hospital, Fudan University, Shanghai, China.",
+              "interventionNames": [
+                "Radiation: [18F]F-H3RESCA-3A12\u53ca[68Ga]Ga-NOTA-3A12"
+              ]
+            },
+            {
+              "label": "patients with pancreatic cancer",
+              "type": "EXPERIMENTAL",
+              "description": "Subjects were recruited from the Department of General Surgery, Huashan Hospital, Fudan University, Shanghai, China.",
+              "interventionNames": [
+                "Radiation: [18F]F-H3RESCA-3A12\u53ca[68Ga]Ga-NOTA-3A12"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "RADIATION",
+              "name": "[18F]F-H3RESCA-3A12\u53ca[68Ga]Ga-NOTA-3A12",
+              "description": "The dose of \\[18F\\]RCCB6 was calculated based on the patient's body weight to be 3.7 MBq \\[0.1 MCi\\]/kg, and the method of administration was intravenous push, with a single visualization administered once.",
+              "armGroupLabels": [
+                "patients with gastric cancer",
+                "patients with pancreatic cancer"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06942767",
+          "briefTitle": "Combination of QLS31905, QL2107 and Chemotherapy as First-line Therapy in CLDN18.2-positive Unresectable Locally Advanced or Metastatic Gastric or Gastroesophageal Junction (GEJ) Adenocarcinoma"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "QLS31905+QL2107+ XELOX",
+              "type": "EXPERIMENTAL",
+              "description": "QLS31905+QL2107+ oxaliplatin + capecitabine",
+              "interventionNames": [
+                "Drug: QLS31905 for Injection",
+                "Drug: QL2107 Injection",
+                "Drug: Oxaliplatin Injection",
+                "Drug: Capecitabine Tablets"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "QLS31905 for Injection",
+              "description": "QLS31905 for Injection",
+              "armGroupLabels": [
+                "QLS31905+QL2107+ XELOX"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "QL2107 Injection",
+              "description": "QL2107 Injection",
+              "armGroupLabels": [
+                "QLS31905+QL2107+ XELOX"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Oxaliplatin Injection",
+              "description": "Oxaliplatin Injection",
+              "armGroupLabels": [
+                "QLS31905+QL2107+ XELOX"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Capecitabine Tablets",
+              "description": "Capecitabine Tablets",
+              "armGroupLabels": [
+                "QLS31905+QL2107+ XELOX"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06005493",
+          "briefTitle": "Study of AZD5863 in Adult Participants With Advanced or Metastatic Solid Tumors"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Module 1: AZD5863 Monotherapy Intravenous (IV)",
+              "type": "EXPERIMENTAL",
+              "description": "Module 1: AZD5863 Intravenous (IV) Monotherapy",
+              "interventionNames": [
+                "Drug: AZD5863"
+              ]
+            },
+            {
+              "label": "Module 2: AZD5863 Monotherapy Subcutaneous (SC)",
+              "type": "EXPERIMENTAL",
+              "description": "Module 2: AZD5863 Subcutaneous (SC) Monotherapy",
+              "interventionNames": [
+                "Drug: AZD5863"
+              ]
+            },
+            {
+              "label": "Module 3: AZD5863 Combination and Rilvegostomig",
+              "type": "EXPERIMENTAL",
+              "description": "Module 3: AZD5863 Combination and Rilvegostomig",
+              "interventionNames": [
+                "Drug: AZD5863",
+                "Drug: AZD2936"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "AZD5863",
+              "description": "T cell-engaging bi-specific antibody that targets CLDN18.2 (Claudin18.2) on tumor cells and CD3 on T cells",
+              "armGroupLabels": [
+                "Module 1: AZD5863 Monotherapy Intravenous (IV)",
+                "Module 2: AZD5863 Monotherapy Subcutaneous (SC)",
+                "Module 3: AZD5863 Combination and Rilvegostomig"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "AZD2936",
+              "description": "Rilvegostomig is a bi-specific antibody targeting the immunosuppressive PD-1 and TIGIT pathways.",
+              "armGroupLabels": [
+                "Module 3: AZD5863 Combination and Rilvegostomig"
+              ],
+              "otherNames": [
+                "Rilvegostomig"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05980416",
+          "briefTitle": "Study of EO-3021 in Adult Patients With Solid Tumors Likely to Express CLDN18.2"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "EO-3021 Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "In escalation, adult patients with advanced unresectable or metastatic gastric/GEJ adenocarcinoma will receive EO-3021 monotherapy at various doses every 3 weeks to determine MTD/RP2D(s).\n\nIn expansion, adult patients with advanced unresectable or metastatic gastric/GEJ adenocarcinoma expressing CLDN18.2 who have received one and no more than three lines of prior systemic therapy in the advanced metastatic setting will be randomized to one of two doses of EO-3021 dosed every 3 weeks to confirm RP2D.",
+              "interventionNames": [
+                "Drug: EO-3021"
+              ]
+            },
+            {
+              "label": "EO-3021 in combination with ramucirumab",
+              "type": "EXPERIMENTAL",
+              "description": "In escalation, adult patients with advanced unresectable or metastatic gastric/GEJ adenocarcinoma will receive EO-3021 at various doses in combination with ramucirumab every 3 weeks to determine MTD/RP2D(s).\n\nIn expansion, adult patients with advanced unresectable or metastatic gastric/GEJ adenocarcinoma expressing CLDN18.2 who have received only one prior systemic therapy in the advanced metastatic setting will be treated with EO-3021 in combination with ramucirumab every 3 weeks to confirm RP2D.",
+              "interventionNames": [
+                "Drug: EO-3021",
+                "Drug: Ramucirumab (CYRAMZA\u00ae)"
+              ]
+            },
+            {
+              "label": "EO-3021 in combination with dostarlimab",
+              "type": "EXPERIMENTAL",
+              "description": "In escalation, adult patients with advanced unresectable or metastatic gastric/GEJ adenocarcinoma will receive EO-3021 at various doses in combination with dostarlimab every 3 weeks to determine MTD/RP2D(s).\n\nIn expansion, adult patients with advanced unresectable or metastatic gastric/GEJ adenocarcinoma expressing CLDN18.2 who have not received any prior systemic therapies in the advanced metastatic setting will be treated with EO-3021 in combination with dostarlimab every 3 weeks to confirm RP2D.",
+              "interventionNames": [
+                "Drug: EO-3021",
+                "Drug: Dostarlimab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "EO-3021",
+              "description": "Anti-Claudin 18.2 antibody drug conjugate",
+              "armGroupLabels": [
+                "EO-3021 Monotherapy",
+                "EO-3021 in combination with dostarlimab",
+                "EO-3021 in combination with ramucirumab"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Ramucirumab (CYRAMZA\u00ae)",
+              "description": "VEGFR2 inhibitor",
+              "armGroupLabels": [
+                "EO-3021 in combination with ramucirumab"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Dostarlimab",
+              "description": "anti-PD-1 antibody",
+              "armGroupLabels": [
+                "EO-3021 in combination with dostarlimab"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9CcCtpqbumpOQJJxuZ_Wj3PAckA"
+}

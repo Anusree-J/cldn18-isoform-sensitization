@@ -1,0 +1,301 @@
+drug_name,chembl_id,in_tahoe,tier,moa,cell_line,organ,dose,cldn18_lfc_mean,cldn18_lfc_std,cldn18_up_rate,cldn18_down_rate,cldn18_best_up_rank,ag_tf_count_mean,ag_tf_lfc_mean,core_tf_count_mean,core_tf_lfc_mean,ag_tfs_seen
+4EGI-1,,True,wetlab_positive_benchmark,Protein synthesis inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+4EGI-1,,True,wetlab_positive_benchmark,Protein synthesis inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+4EGI-1,,True,wetlab_positive_benchmark,Protein synthesis inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+4EGI-1,,True,wetlab_positive_benchmark,Protein synthesis inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+4EGI-1,,True,wetlab_positive_benchmark,Protein synthesis inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Acetohexamide,,True,wetlab_negative_control,unclear,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Acetohexamide,,True,wetlab_negative_control,unclear,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Acetohexamide,,True,wetlab_negative_control,unclear,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.5,0.01337231339130085,0.5,0.026316035178024322,JUN
+Acetohexamide,,True,wetlab_negative_control,unclear,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,1.0,0.006424634251743555,1.0,0.01279689073562622,JUN
+Acetohexamide,,True,wetlab_negative_control,unclear,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.0,0.011444098388892598,1.0,0.02176613323390484,JUN
+Adagrasib,,True,wetlab_negative_control,RAS inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Adagrasib,,True,wetlab_negative_control,RAS inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Adagrasib,,True,wetlab_negative_control,RAS inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Adagrasib,,True,wetlab_negative_control,RAS inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Adagrasib,,True,wetlab_negative_control,RAS inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Adefovir Dipivoxil,CHEMBL922,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Adefovir Dipivoxil,CHEMBL922,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Adefovir Dipivoxil,CHEMBL922,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Adefovir Dipivoxil,CHEMBL922,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Adefovir Dipivoxil,CHEMBL922,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.5,0.005189763641101308,0.0,0.008070258423686028,FOS
+Alpelisib,,True,wetlab_positive_benchmark,PI3K/AKT inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Alpelisib,,True,wetlab_positive_benchmark,PI3K/AKT inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Alpelisib,,True,wetlab_positive_benchmark,PI3K/AKT inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,1.0,0.013632685106131248,0.5,0.026904467132408173,"FOS,JUN"
+Alpelisib,,True,wetlab_positive_benchmark,PI3K/AKT inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Alpelisib,,True,wetlab_positive_benchmark,PI3K/AKT inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.00017286453221458943,0.0,0.008070258423686028,
+Apomorphine,CHEMBL53,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0044087344780564305,0.0,0.008765090256929398,
+Apomorphine,CHEMBL53,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00417400762962643,0.0,0.008295636624097824,
+Apomorphine,CHEMBL53,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0013027148059336468,0.0,0.008070260670501738,
+Apomorphine,CHEMBL53,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Apomorphine,CHEMBL53,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Azacitidine,CHEMBL1489,False,unseen_fda_analog,DNMT epigenetic inhibitor (FDA),A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Azacitidine,CHEMBL1489,False,unseen_fda_analog,DNMT epigenetic inhibitor (FDA),CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Azacitidine,CHEMBL1489,False,unseen_fda_analog,DNMT epigenetic inhibitor (FDA),Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Azacitidine,CHEMBL1489,False,unseen_fda_analog,DNMT epigenetic inhibitor (FDA),KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Azacitidine,CHEMBL1489,False,unseen_fda_analog,DNMT epigenetic inhibitor (FDA),Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.5,0.004417017733794637,0.5,0.0077119719237089155,JUN
+Belumosudil,CHEMBL2005186,True,unseen_fda_analog,ROCK2 inhibitor (FDA analog of Hydroxyfasudil),A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Belumosudil,CHEMBL2005186,True,unseen_fda_analog,ROCK2 inhibitor (FDA analog of Hydroxyfasudil),CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.5,0.00387844905781094,0.5,0.007704519480466843,JUN
+Belumosudil,CHEMBL2005186,True,unseen_fda_analog,ROCK2 inhibitor (FDA analog of Hydroxyfasudil),Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,1.0,0.017231092762085606,1.0,0.03403359391959384,JUN
+Belumosudil,CHEMBL2005186,True,unseen_fda_analog,ROCK2 inhibitor (FDA analog of Hydroxyfasudil),KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,1.0,0.021243992540985343,1.0,0.04243560731410981,JUN
+Belumosudil,CHEMBL2005186,True,unseen_fda_analog,ROCK2 inhibitor (FDA analog of Hydroxyfasudil),Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.5,0.0023246436176123098,0.5,0.0035272236913442613,JUN
+Belzutifan,,True,wetlab_positive_benchmark,unclear,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Belzutifan,,True,wetlab_positive_benchmark,unclear,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Belzutifan,,True,wetlab_positive_benchmark,unclear,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.5,0.010179499324294738,0.0,0.008070260670501738,FOS
+Belzutifan,,True,wetlab_positive_benchmark,unclear,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.5,0.009900327119976281,0.5,0.019748276472091673,JUN
+Belzutifan,,True,wetlab_positive_benchmark,unclear,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Betamethasone dipropionate,,True,wetlab_negative_control,Glucocorticoid receptor agonist,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Betamethasone dipropionate,,True,wetlab_negative_control,Glucocorticoid receptor agonist,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Betamethasone dipropionate,,True,wetlab_negative_control,Glucocorticoid receptor agonist,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Betamethasone dipropionate,,True,wetlab_negative_control,Glucocorticoid receptor agonist,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.00228377440944314,0.0,0.004515171051025391,
+Betamethasone dipropionate,,True,wetlab_negative_control,Glucocorticoid receptor agonist,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.5,0.0071699700114550066,0.5,0.013217876479029656,JUN
+Bortezomib,,True,wetlab_positive_benchmark,Proteasome inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Bortezomib,,True,wetlab_positive_benchmark,Proteasome inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Bortezomib,,True,wetlab_positive_benchmark,Proteasome inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Bortezomib,,True,wetlab_positive_benchmark,Proteasome inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,-0.0010745960287749767,0.0,-0.0022015698254108425,
+Bortezomib,,True,wetlab_positive_benchmark,Proteasome inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.0,0.016426388060790487,0.5,0.016643689200282096,"FOS,JUN"
+Bosentan,CHEMBL957,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Bosentan,CHEMBL957,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Bosentan,CHEMBL957,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.5,0.013423419903847388,0.0,0.008070260670501738,FOS
+Bosentan,CHEMBL957,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Bosentan,CHEMBL957,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Canagliflozin,,True,wetlab_negative_control,Glucose transporter inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Canagliflozin,,True,wetlab_negative_control,Glucose transporter inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Canagliflozin,,True,wetlab_negative_control,Glucose transporter inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Canagliflozin,,True,wetlab_negative_control,Glucose transporter inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Canagliflozin,,True,wetlab_negative_control,Glucose transporter inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.0,0.004834559446317143,0.0,0.008070258423686028,FOS
+Cannabidiol,CHEMBL190461,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Cannabidiol,CHEMBL190461,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Cannabidiol,CHEMBL190461,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Cannabidiol,CHEMBL190461,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Cannabidiol,CHEMBL190461,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Capivasertib,CHEMBL2325741,True,unseen_fda_analog,AKT1/2/3 inhibitor (FDA analog of Ipatasertib),A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Capivasertib,CHEMBL2325741,True,unseen_fda_analog,AKT1/2/3 inhibitor (FDA analog of Ipatasertib),CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Capivasertib,CHEMBL2325741,True,unseen_fda_analog,AKT1/2/3 inhibitor (FDA analog of Ipatasertib),Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Capivasertib,CHEMBL2325741,True,unseen_fda_analog,AKT1/2/3 inhibitor (FDA analog of Ipatasertib),KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Capivasertib,CHEMBL2325741,True,unseen_fda_analog,AKT1/2/3 inhibitor (FDA analog of Ipatasertib),Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Carbachol,CHEMBL14,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Carbachol,CHEMBL14,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,1.5,0.004642794435494579,0.5,0.005211117118597031,"FOS,GATA6"
+Carbachol,CHEMBL14,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Carbachol,CHEMBL14,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Carbachol,CHEMBL14,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.5,0.0037008850631536916,0.5,0.007121137902140617,"FOS,JUN"
+Carfilzomib,CHEMBL451887,False,unseen_fda_analog,Proteasome inhibitor (FDA analog of Bortezomib),A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Carfilzomib,CHEMBL451887,False,unseen_fda_analog,Proteasome inhibitor (FDA analog of Bortezomib),CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Carfilzomib,CHEMBL451887,False,unseen_fda_analog,Proteasome inhibitor (FDA analog of Bortezomib),Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,1.0,0.021539410363766366,1.0,0.04265022912295535,JUN
+Carfilzomib,CHEMBL451887,False,unseen_fda_analog,Proteasome inhibitor (FDA analog of Bortezomib),KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.0005527251400053502,0.0,0.0010530725121498108,
+Carfilzomib,CHEMBL451887,False,unseen_fda_analog,Proteasome inhibitor (FDA analog of Bortezomib),Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Ciprofloxacin,CHEMBL8,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Ciprofloxacin,CHEMBL8,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,1.0,0.013608935629599727,0.0,0.008070262521505356,FOS
+Ciprofloxacin,CHEMBL8,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,1.0,0.004943131442996674,0.5,0.012538603332359344,"FOS,JUN"
+Ciprofloxacin,CHEMBL8,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.5,0.009633171651512385,0.5,0.019213965535163878,JUN
+Ciprofloxacin,CHEMBL8,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,2.0,0.035094021892291494,1.0,0.04457688145339489,"FOS,JUN"
+Clobazam,CHEMBL70418,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Clobazam,CHEMBL70418,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Clobazam,CHEMBL70418,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Clobazam,CHEMBL70418,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Clobazam,CHEMBL70418,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Cocaine,CHEMBL370805,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Cocaine,CHEMBL370805,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Cocaine,CHEMBL370805,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Cocaine,CHEMBL370805,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Cocaine,CHEMBL370805,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.5,0.002638986593228765,0.5,0.004155909642577171,JUN
+Edaravone,CHEMBL290916,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Edaravone,CHEMBL290916,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Edaravone,CHEMBL290916,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Edaravone,CHEMBL290916,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.5,0.004394120816141368,0.5,0.008735863864421843,HNF1B
+Edaravone,CHEMBL290916,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.5,0.01978771973226685,1.0,0.044134048745036125,"FOS,KLF5"
+Fasudil,CHEMBL38380,False,unseen_fda_analog,ROCK1/2 inhibitor (clinical parent of Hydroxyfasudil),A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Fasudil,CHEMBL38380,False,unseen_fda_analog,ROCK1/2 inhibitor (clinical parent of Hydroxyfasudil),CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Fasudil,CHEMBL38380,False,unseen_fda_analog,ROCK1/2 inhibitor (clinical parent of Hydroxyfasudil),Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Fasudil,CHEMBL38380,False,unseen_fda_analog,ROCK1/2 inhibitor (clinical parent of Hydroxyfasudil),KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Fasudil,CHEMBL38380,False,unseen_fda_analog,ROCK1/2 inhibitor (clinical parent of Hydroxyfasudil),Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Forodesine,CHEMBL218291,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Forodesine,CHEMBL218291,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Forodesine,CHEMBL218291,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.003071963574620895,0.0,0.008070260670501738,
+Forodesine,CHEMBL218291,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Forodesine,CHEMBL218291,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Furosemide,,True,wetlab_negative_control,unclear,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.5,0.0039681484922766685,0.0,0.008070262521505356,FOS
+Furosemide,,True,wetlab_negative_control,unclear,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,1.0,0.020265935515635648,0.0,0.008070262521505356,FOS
+Furosemide,,True,wetlab_negative_control,unclear,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Furosemide,,True,wetlab_negative_control,unclear,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Furosemide,,True,wetlab_negative_control,unclear,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,2.5,0.03018321979616303,1.5,0.025131582841277124,"FOS,GATA6,JUN"
+Gepirone,CHEMBL284092,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Gepirone,CHEMBL284092,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Gepirone,CHEMBL284092,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Gepirone,CHEMBL284092,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Gepirone,CHEMBL284092,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Harringtonine,,True,wetlab_positive_benchmark,Protein synthesis inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Harringtonine,,True,wetlab_positive_benchmark,Protein synthesis inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.5,0.005153662120574154,0.5,0.010254945605993271,JUN
+Harringtonine,,True,wetlab_positive_benchmark,Protein synthesis inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.5,0.006134186845156364,0.5,0.01183978208573535,JUN
+Harringtonine,,True,wetlab_positive_benchmark,Protein synthesis inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,2.0,0.02362159797921777,2.0,0.04719081819057465,"JUN,KLF5"
+Harringtonine,,True,wetlab_positive_benchmark,Protein synthesis inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.5,0.015974364316207357,1.5,0.030826665088534357,"GATA6,JUN"
+Hydroxyfasudil,,True,wetlab_positive_benchmark,unclear,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Hydroxyfasudil,,True,wetlab_positive_benchmark,unclear,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.5,0.013038390284054912,0.0,0.008070262521505356,FOS
+Hydroxyfasudil,,True,wetlab_positive_benchmark,unclear,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,1.0,0.013603294055792503,0.0,0.008070260670501738,FOS
+Hydroxyfasudil,,True,wetlab_positive_benchmark,unclear,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Hydroxyfasudil,,True,wetlab_positive_benchmark,unclear,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.0,0.013354902600985952,0.0,0.008070258423686028,FOS
+Imatinib,CHEMBL941,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Imatinib,CHEMBL941,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Imatinib,CHEMBL941,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Imatinib,CHEMBL941,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Imatinib,CHEMBL941,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Imipramine,CHEMBL11,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Imipramine,CHEMBL11,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Imipramine,CHEMBL11,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Imipramine,CHEMBL11,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Imipramine,CHEMBL11,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Inavolisib,CHEMBL4650215,False,unseen_fda_analog,PI3Ka inhibitor (FDA analog of Alpelisib),A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Inavolisib,CHEMBL4650215,False,unseen_fda_analog,PI3Ka inhibitor (FDA analog of Alpelisib),CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Inavolisib,CHEMBL4650215,False,unseen_fda_analog,PI3Ka inhibitor (FDA analog of Alpelisib),Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.5,0.013880895983311346,0.5,0.02733320036204532,JUN
+Inavolisib,CHEMBL4650215,False,unseen_fda_analog,PI3Ka inhibitor (FDA analog of Alpelisib),KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Inavolisib,CHEMBL4650215,False,unseen_fda_analog,PI3Ka inhibitor (FDA analog of Alpelisib),Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.0,0.005265774464351124,1.0,0.009409485384821892,JUN
+Ipatasertib,,True,wetlab_positive_benchmark,PI3K/AKT inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Ipatasertib,,True,wetlab_positive_benchmark,PI3K/AKT inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Ipatasertib,,True,wetlab_positive_benchmark,PI3K/AKT inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Ipatasertib,,True,wetlab_positive_benchmark,PI3K/AKT inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Ipatasertib,,True,wetlab_positive_benchmark,PI3K/AKT inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,2.0,0.03180121544573922,2.0,0.06248036734759808,"JUN,KLF5"
+Irinotecan (hydrochloride),,True,wetlab_positive_benchmark,DNA synthesis/repair inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0035665186122059824,0.0,0.0070806585252285005,
+Irinotecan (hydrochloride),,True,wetlab_positive_benchmark,DNA synthesis/repair inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Irinotecan (hydrochloride),,True,wetlab_positive_benchmark,DNA synthesis/repair inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Irinotecan (hydrochloride),,True,wetlab_positive_benchmark,DNA synthesis/repair inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Irinotecan (hydrochloride),,True,wetlab_positive_benchmark,DNA synthesis/repair inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Isosorbide Dinitrate,CHEMBL6622,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Isosorbide Dinitrate,CHEMBL6622,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Isosorbide Dinitrate,CHEMBL6622,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Isosorbide Dinitrate,CHEMBL6622,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Isosorbide Dinitrate,CHEMBL6622,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.5,0.009636894499999472,1.0,0.017438126727938652,"FOS,JUN"
+Ixazomib,,True,wetlab_positive_benchmark,Proteasome inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Ixazomib,,True,wetlab_positive_benchmark,Proteasome inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Ixazomib,,True,wetlab_positive_benchmark,Proteasome inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,1.0,0.008434280913206749,1.0,0.01643997022183612,JUN
+Ixazomib,,True,wetlab_positive_benchmark,Proteasome inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,1.0,0.008150409255176783,1.0,0.016248440742492674,JUN
+Ixazomib,,True,wetlab_positive_benchmark,Proteasome inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.5,0.004509419834357686,0.0,0.008070258423686028,FOS
+Levacetylleucine,CHEMBL56021,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Levacetylleucine,CHEMBL56021,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Levacetylleucine,CHEMBL56021,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Levacetylleucine,CHEMBL56021,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Levacetylleucine,CHEMBL56021,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Macimorelin,CHEMBL278623,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Macimorelin,CHEMBL278623,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Macimorelin,CHEMBL278623,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Macimorelin,CHEMBL278623,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Macimorelin,CHEMBL278623,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.0,0.0029965980706037954,0.5,0.007450003549456597,"FOS,JUN"
+Maralixibat Chloride,CHEMBL17879,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Maralixibat Chloride,CHEMBL17879,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Maralixibat Chloride,CHEMBL17879,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Maralixibat Chloride,CHEMBL17879,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Maralixibat Chloride,CHEMBL17879,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Memantine,CHEMBL807,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Memantine,CHEMBL807,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Memantine,CHEMBL807,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Memantine,CHEMBL807,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Memantine,CHEMBL807,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.0,0.009128533935290761,1.0,0.017135004326701165,JUN
+Nalidixic Acid,CHEMBL5,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Nalidixic Acid,CHEMBL5,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Nalidixic Acid,CHEMBL5,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.5,0.012570975135895425,0.5,0.02471335866721347,JUN
+Nalidixic Acid,CHEMBL5,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,1.0,0.008754503820091486,1.0,0.017456629872322084,KLF5
+Nalidixic Acid,CHEMBL5,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Nebivolol,CHEMBL434394,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Nebivolol,CHEMBL434394,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.003575619464390911,0.0,0.008070262521505356,
+Nebivolol,CHEMBL434394,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0019310747942654417,0.0,0.008070260670501738,
+Nebivolol,CHEMBL434394,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Nebivolol,CHEMBL434394,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Netarsudil,CHEMBL4594250,False,unseen_fda_analog,ROCK1/2 inhibitor (FDA analog of Hydroxyfasudil),A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Netarsudil,CHEMBL4594250,False,unseen_fda_analog,ROCK1/2 inhibitor (FDA analog of Hydroxyfasudil),CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Netarsudil,CHEMBL4594250,False,unseen_fda_analog,ROCK1/2 inhibitor (FDA analog of Hydroxyfasudil),Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Netarsudil,CHEMBL4594250,False,unseen_fda_analog,ROCK1/2 inhibitor (FDA analog of Hydroxyfasudil),KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Netarsudil,CHEMBL4594250,False,unseen_fda_analog,ROCK1/2 inhibitor (FDA analog of Hydroxyfasudil),Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Norfloxacin,CHEMBL9,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Norfloxacin,CHEMBL9,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Norfloxacin,CHEMBL9,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,1.0,0.01195309774193447,1.0,0.023477603879291566,JUN
+Norfloxacin,CHEMBL9,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Norfloxacin,CHEMBL9,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Omacetaxine Mepesuccinate,CHEMBL46286,False,unseen_fda_analog,Protein synthesis inhibitor (FDA analog of Harringtonine),A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,2.0,0.020734494365751744,2.0,0.04141661003232002,"FOXA2,JUN"
+Omacetaxine Mepesuccinate,CHEMBL46286,False,unseen_fda_analog,Protein synthesis inhibitor (FDA analog of Harringtonine),CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,1.0,0.01252841368841473,1.0,0.025004448741674422,JUN
+Omacetaxine Mepesuccinate,CHEMBL46286,False,unseen_fda_analog,Protein synthesis inhibitor (FDA analog of Harringtonine),Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,1.0,0.005503604348632507,0.5,0.011290389683563263,"FOS,JUN"
+Omacetaxine Mepesuccinate,CHEMBL46286,False,unseen_fda_analog,Protein synthesis inhibitor (FDA analog of Harringtonine),KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,1.0,0.018970391247421503,1.0,0.037888404726982114,JUN
+Omacetaxine Mepesuccinate,CHEMBL46286,False,unseen_fda_analog,Protein synthesis inhibitor (FDA analog of Harringtonine),Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.0,0.017091288304072805,1.0,0.03306051306426525,JUN
+Oxaliplatin,,True,wetlab_negative_control,DNA synthesis/repair inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Oxaliplatin,,True,wetlab_negative_control,DNA synthesis/repair inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.004402819430106319,0.0,0.008070262521505356,
+Oxaliplatin,,True,wetlab_negative_control,DNA synthesis/repair inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.002773900117608719,0.0,0.008070260670501738,
+Oxaliplatin,,True,wetlab_negative_control,DNA synthesis/repair inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,-0.0035395960323512552,0.0,-0.007131569832563401,
+Oxaliplatin,,True,wetlab_negative_control,DNA synthesis/repair inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Plerixafor,CHEMBL18442,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Plerixafor,CHEMBL18442,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Plerixafor,CHEMBL18442,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Plerixafor,CHEMBL18442,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Plerixafor,CHEMBL18442,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Pregabalin,CHEMBL1059,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Pregabalin,CHEMBL1059,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Pregabalin,CHEMBL1059,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.5,0.01145002336415928,0.0,0.008070260670501738,FOS
+Pregabalin,CHEMBL1059,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Pregabalin,CHEMBL1059,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,2.0,0.024146501606446692,1.0,0.028232816979289053,"FOS,JUN"
+Quinestrol,,True,wetlab_negative_control,unclear,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Quinestrol,,True,wetlab_negative_control,unclear,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Quinestrol,,True,wetlab_negative_control,unclear,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,1.0,0.01697679811331909,0.5,0.025992900517303498,"FOS,JUN"
+Quinestrol,,True,wetlab_negative_control,unclear,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,-0.001222702767699957,0.0,-0.0024977833032608036,
+Quinestrol,,True,wetlab_negative_control,unclear,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.5,0.013731755947810597,0.0,0.008070258423686028,FOS
+Rasagiline,CHEMBL887,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Rasagiline,CHEMBL887,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Rasagiline,CHEMBL887,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Rasagiline,CHEMBL887,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Rasagiline,CHEMBL887,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.5,0.004390887057525106,0.5,0.007659710571169853,JUN
+Romidepsin,CHEMBL343448,False,unseen_fda_analog,HDAC1/2 epigenetic inhibitor (FDA),A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Romidepsin,CHEMBL343448,False,unseen_fda_analog,HDAC1/2 epigenetic inhibitor (FDA),CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Romidepsin,CHEMBL343448,False,unseen_fda_analog,HDAC1/2 epigenetic inhibitor (FDA),Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.5,0.002381496291491203,0.5,0.004334400978405028,JUN
+Romidepsin,CHEMBL343448,False,unseen_fda_analog,HDAC1/2 epigenetic inhibitor (FDA),KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Romidepsin,CHEMBL343448,False,unseen_fda_analog,HDAC1/2 epigenetic inhibitor (FDA),Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.0,0.016562484836322257,1.0,0.03200290612876415,JUN
+Sapanisertib,,True,wetlab_positive_benchmark,MTOR inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Sapanisertib,,True,wetlab_positive_benchmark,MTOR inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Sapanisertib,,True,wetlab_positive_benchmark,MTOR inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Sapanisertib,,True,wetlab_positive_benchmark,MTOR inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,1.5,0.022860065940767525,1.5,0.045667754113674165,"GATA6,KLF5"
+Sapanisertib,,True,wetlab_positive_benchmark,MTOR inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Seladelpar,CHEMBL230158,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Seladelpar,CHEMBL230158,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Seladelpar,CHEMBL230158,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Seladelpar,CHEMBL230158,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Seladelpar,CHEMBL230158,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Sitaxentan,CHEMBL282724,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Sitaxentan,CHEMBL282724,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Sitaxentan,CHEMBL282724,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Sitaxentan,CHEMBL282724,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Sitaxentan,CHEMBL282724,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Tafenoquine,CHEMBL298470,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Tafenoquine,CHEMBL298470,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Tafenoquine,CHEMBL298470,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Tafenoquine,CHEMBL298470,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Tafenoquine,CHEMBL298470,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.0,0.010844863092643209,0.5,0.022662810608744623,"FOS,JUN"
+Tazemetostat,CHEMBL3414621,False,unseen_fda_analog,EZH2 epigenetic inhibitor (FDA),A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Tazemetostat,CHEMBL3414621,False,unseen_fda_analog,EZH2 epigenetic inhibitor (FDA),CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0019798138790065424,0.0,0.008070262521505356,
+Tazemetostat,CHEMBL3414621,False,unseen_fda_analog,EZH2 epigenetic inhibitor (FDA),Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.004437160279485397,0.0,0.008070260670501738,
+Tazemetostat,CHEMBL3414621,False,unseen_fda_analog,EZH2 epigenetic inhibitor (FDA),KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.5,0.009601320419460536,0.5,0.01915026307106018,JUN
+Tazemetostat,CHEMBL3414621,False,unseen_fda_analog,EZH2 epigenetic inhibitor (FDA),Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Temsirolimus,,True,wetlab_positive_benchmark,MTOR inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Temsirolimus,,True,wetlab_positive_benchmark,MTOR inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Temsirolimus,,True,wetlab_positive_benchmark,MTOR inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Temsirolimus,,True,wetlab_positive_benchmark,MTOR inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Temsirolimus,,True,wetlab_positive_benchmark,MTOR inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Tetracaine,CHEMBL698,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Tetracaine,CHEMBL698,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Tetracaine,CHEMBL698,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Tetracaine,CHEMBL698,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Tetracaine,CHEMBL698,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Trimetrexate,,True,wetlab_negative_control,DNA synthesis/repair inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Trimetrexate,,True,wetlab_negative_control,DNA synthesis/repair inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Trimetrexate,,True,wetlab_negative_control,DNA synthesis/repair inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,2.5,0.03575995356950443,1.5,0.042221254494506866,"FOS,GATA6,JUN"
+Trimetrexate,,True,wetlab_negative_control,DNA synthesis/repair inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Trimetrexate,,True,wetlab_negative_control,DNA synthesis/repair inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,2.0,0.037165506815654226,1.0,0.041212807223200795,"FOS,JUN"
+Troglitazone,CHEMBL408,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Troglitazone,CHEMBL408,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Troglitazone,CHEMBL408,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Troglitazone,CHEMBL408,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Troglitazone,CHEMBL408,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,0.004596160983783193,0.0,0.008070258423686028,
+Viloxazine,CHEMBL306700,False,unseen_fda_broad,ChEMBL_FDA_Approved,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+Viloxazine,CHEMBL306700,False,unseen_fda_broad,ChEMBL_FDA_Approved,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+Viloxazine,CHEMBL306700,False,unseen_fda_broad,ChEMBL_FDA_Approved,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+Viloxazine,CHEMBL306700,False,unseen_fda_broad,ChEMBL_FDA_Approved,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.004061320517212153,0.0,0.008070263266563415,
+Viloxazine,CHEMBL306700,False,unseen_fda_broad,ChEMBL_FDA_Approved,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,0.0,-0.0050184932741103696,0.0,0.008070258423686028,
+vincristine,,True,wetlab_positive_benchmark,Microtubule inhibitor,A549,Lung,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.00406132061034441,0.0,0.008070262521505356,
+vincristine,,True,wetlab_positive_benchmark,Microtubule inhibitor,CFPAC-1,Pancreas,0.5 uM,-0.000139718409627676,0.0,0.0,0.0,-1,0.0,0.0040613205783301964,0.0,0.008070262521505356,
+vincristine,,True,wetlab_positive_benchmark,Microtubule inhibitor,Hs 766T,Pancreas,0.5 uM,-0.00013971887528896332,0.0,0.0,0.0,-1,0.0,0.0042494261375395585,0.0,0.008070260670501738,
+vincristine,,True,wetlab_positive_benchmark,Microtubule inhibitor,KATO III,Gastric,0.5 uM,-0.0001397170126438141,0.0,0.0,0.0,-1,0.0,0.0023653739131987094,0.0,0.004678370058536529,
+vincristine,,True,wetlab_positive_benchmark,Microtubule inhibitor,Panc 03.27,Pancreas,0.5 uM,0.0,0.0,0.0,0.0,-1,1.5,0.005828917658072896,1.5,0.010535771772265435,"JUN,KLF5"

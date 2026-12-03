@@ -1,0 +1,17 @@
+drug_name,chembl_id,in_tahoe,moa,Gastric,Lung,Pancreas,tumor_hit_rate,tumor_ag_tf_hits,tumor_ag_tf_lfc,selectivity_index
+Afatinib,,True,EGFR/ERBB inhibitor,0.0,0.0,0.0,0.0,0.5,0.0052839157469861675,0.0
+Apomorphine,CHEMBL53,False,ChEMBL_FDA_Approved,0.0,0.0,0.0,0.0,0.0625,0.003892065754189389,0.0
+Azacitidine,CHEMBL1489,False,Targeted_GI_Epigenetic_FDA,0.0,0.0,0.0,0.0,0.5625,0.00729951619359781,0.0
+Clobazam,CHEMBL70418,False,ChEMBL_FDA_Approved,0.0,0.0,0.0,0.0,0.125,0.0040874905716918875,0.0
+Larotrectinib,,True,Other TK inhibitor,0.0,0.0,0.0,0.0,0.8125,0.008799180441565113,0.0
+Larotrectinib sulfate,,True,Other TK inhibitor,0.0,0.0,0.0,0.0,0.75,0.011080157414107816,0.0
+Maralixibat Chloride,CHEMBL17879,False,ChEMBL_FDA_Approved,0.0,0.0,0.0,0.0,0.375,0.004611659312649862,0.0
+Nalidixic Acid,CHEMBL5,False,ChEMBL_FDA_Approved,0.0,0.0,0.0,0.0,0.4375,0.006908596197172301,0.0
+Omacetaxine Mepesuccinate,CHEMBL46286,False,ChEMBL_FDA_Approved,0.0,0.0,0.0,0.0,1.8125,0.0312467407733493,0.0
+Pioglitazone,,True,unclear,0.0,0.0,0.0,0.0,0.375,0.006668310316308634,0.0
+Plerixafor,CHEMBL18442,False,ChEMBL_FDA_Approved,0.0,0.0,0.0,0.0,0.375,0.006629469228937524,0.0
+Rasagiline,CHEMBL887,False,ChEMBL_FDA_Approved,0.0,0.0,0.0,0.0,0.5,0.00599250680024852,0.0
+Sitaxentan,CHEMBL282724,False,ChEMBL_FDA_Approved,0.0,0.0,0.0,0.0,0.125,0.004981631023838418,0.0
+Trametinib,,True,MEK inhibitor,0.0,0.0,0.0,0.0,0.5625,0.004812290432892041,0.0
+Viloxazine,CHEMBL306700,False,ChEMBL_FDA_Approved,0.0,0.0,0.0,0.0,0.5,0.009408729995629982,0.0
+palbociclib,,True,CDK inhibitor,0.0,0.0,0.0,0.0,0.5625,0.007047670830070274,0.0

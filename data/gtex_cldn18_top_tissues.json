@@ -1,0 +1,92 @@
+[
+  {
+    "median": 427.671,
+    "tissueSiteDetailId": "Stomach",
+    "ontologyId": "UBERON:0000945",
+    "datasetId": "gtex_v10",
+    "gencodeId": "ENSG00000066405.13",
+    "geneSymbol": "CLDN18",
+    "unit": "TPM"
+  },
+  {
+    "median": 150.959,
+    "tissueSiteDetailId": "Lung",
+    "ontologyId": "UBERON:0008952",
+    "datasetId": "gtex_v10",
+    "gencodeId": "ENSG00000066405.13",
+    "geneSymbol": "CLDN18",
+    "unit": "TPM"
+  },
+  {
+    "median": 2.36498,
+    "tissueSiteDetailId": "Testis",
+    "ontologyId": "UBERON:0000473",
+    "datasetId": "gtex_v10",
+    "gencodeId": "ENSG00000066405.13",
+    "geneSymbol": "CLDN18",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.975404,
+    "tissueSiteDetailId": "Ovary",
+    "ontologyId": "UBERON:0000992",
+    "datasetId": "gtex_v10",
+    "gencodeId": "ENSG00000066405.13",
+    "geneSymbol": "CLDN18",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.942146,
+    "tissueSiteDetailId": "Uterus",
+    "ontologyId": "UBERON:0000995",
+    "datasetId": "gtex_v10",
+    "gencodeId": "ENSG00000066405.13",
+    "geneSymbol": "CLDN18",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.910689,
+    "tissueSiteDetailId": "Fallopian_Tube",
+    "ontologyId": "UBERON:0003889",
+    "datasetId": "gtex_v10",
+    "gencodeId": "ENSG00000066405.13",
+    "geneSymbol": "CLDN18",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.755641,
+    "tissueSiteDetailId": "Cervix_Endocervix",
+    "ontologyId": "UBERON:0000458",
+    "datasetId": "gtex_v10",
+    "gencodeId": "ENSG00000066405.13",
+    "geneSymbol": "CLDN18",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.755139,
+    "tissueSiteDetailId": "Artery_Aorta",
+    "ontologyId": "UBERON:0001496",
+    "datasetId": "gtex_v10",
+    "gencodeId": "ENSG00000066405.13",
+    "geneSymbol": "CLDN18",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.726522,
+    "tissueSiteDetailId": "Pituitary",
+    "ontologyId": "UBERON:0000007",
+    "datasetId": "gtex_v10",
+    "gencodeId": "ENSG00000066405.13",
+    "geneSymbol": "CLDN18",
+    "unit": "TPM"
+  },
+  {
+    "median": 0.688376,
+    "tissueSiteDetailId": "Kidney_Medulla",
+    "ontologyId": "UBERON:0001293",
+    "datasetId": "gtex_v10",
+    "gencodeId": "ENSG00000066405.13",
+    "geneSymbol": "CLDN18",
+    "unit": "TPM"
+  }
+]

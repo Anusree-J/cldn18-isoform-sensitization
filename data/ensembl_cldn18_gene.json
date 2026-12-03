@@ -1,0 +1,18 @@
+{
+  "description": "claudin 18 [Source:HGNC Symbol;Acc:HGNC:2039]",
+  "display_name": "CLDN18",
+  "id": "ENSG00000066405",
+  "source": "ensembl_havana",
+  "object_type": "Gene",
+  "species": "human",
+  "logic_name": "ensembl_havana_gene_homo_sapiens",
+  "strand": 1,
+  "canonical_transcript": "ENST00000183605.10",
+  "seq_region_name": "3",
+  "version": 15,
+  "db_type": "core",
+  "biotype": "protein_coding",
+  "assembly_name": "GRCh38",
+  "start": 137998735,
+  "end": 138033655
+}

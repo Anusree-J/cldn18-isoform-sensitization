@@ -1,0 +1,121 @@
+{
+  "ens_canon_extended": 0,
+  "gencode_primary": 1,
+  "db_type": "core",
+  "logic_name": "ensembl_havana_transcript_homo_sapiens",
+  "length": 3355,
+  "version": 10,
+  "biotype": "protein_coding",
+  "is_canonical": 1,
+  "seq_region_name": "3",
+  "id": "ENST00000183605",
+  "source": "ensembl_havana",
+  "Exon": [
+    {
+      "assembly_name": "GRCh38",
+      "species": "homo_sapiens",
+      "strand": 1,
+      "start": 138010165,
+      "seq_region_name": "3",
+      "id": "ENSE00001919606",
+      "version": 2,
+      "db_type": "core",
+      "end": 138010445,
+      "object_type": "Exon"
+    },
+    {
+      "assembly_name": "GRCh38",
+      "species": "homo_sapiens",
+      "start": 138023658,
+      "id": "ENSE00000778670",
+      "seq_region_name": "3",
+      "version": 1,
+      "strand": 1,
+      "db_type": "core",
+      "object_type": "Exon",
+      "end": 138023822
+    },
+    {
+      "end": 138024724,
+      "object_type": "Exon",
+      "db_type": "core",
+      "strand": 1,
+      "version": 1,
+      "start": 138024607,
+      "seq_region_name": "3",
+      "id": "ENSE00000778672",
+      "assembly_name": "GRCh38",
+      "species": "homo_sapiens"
+    },
+    {
+      "species": "homo_sapiens",
+      "assembly_name": "GRCh38",
+      "strand": 1,
+      "version": 1,
+      "start": 138029797,
+      "seq_region_name": "3",
+      "id": "ENSE00003518647",
+      "end": 138029907,
+      "object_type": "Exon",
+      "db_type": "core"
+    },
+    {
+      "object_type": "Exon",
+      "end": 138033649,
+      "db_type": "core",
+      "version": 2,
+      "start": 138030970,
+      "seq_region_name": "3",
+      "id": "ENSE00001546979",
+      "strand": 1,
+      "assembly_name": "GRCh38",
+      "species": "homo_sapiens"
+    }
+  ],
+  "MANE": [
+    {
+      "type": "MANE_Select",
+      "species": "homo_sapiens",
+      "assembly_name": "GRCh38",
+      "refseq_match": "NM_016369.4",
+      "strand": 1,
+      "version": 10,
+      "Parent": "ENSG00000066405",
+      "id": "ENST00000183605",
+      "start": 138010165,
+      "seq_region_name": "3",
+      "object_type": "mane",
+      "end": 138033649,
+      "db_type": "core"
+    }
+  ],
+  "species": "homo_sapiens",
+  "display_name": "CLDN18-201",
+  "assembly_name": "GRCh38",
+  "object_type": "Transcript",
+  "end": 138033649,
+  "Translation": {
+    "species": "homo_sapiens",
+    "start": 138010226,
+    "id": "ENSP00000183605",
+    "Parent": "ENST00000183605",
+    "version": 5,
+    "length": 261,
+    "db_type": "core",
+    "end": 138031141,
+    "object_type": "Translation"
+  },
+  "strand": 1,
+  "Parent": "ENSG00000066405",
+  "start": 138010165,
+  "_computed_utrs": {
+    "5_prime": {
+      "start": 138010165,
+      "end": 138010225
+    },
+    "3_prime": {
+      "start": 138031142,
+      "end": 138033649
+    }
+  }
+}

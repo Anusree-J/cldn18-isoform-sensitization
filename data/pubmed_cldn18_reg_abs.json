@@ -1,0 +1,129 @@
+[
+  {
+    "pmid": "19047087",
+    "title": "Claudin-18 splice variant 2 is a pan-cancer target suitable for therapeutic antibody development.",
+    "authors": [
+      "Sahin U",
+      "Koslowski M",
+      "Dhaene K",
+      "Usener D",
+      "Brandenburg G",
+      "Seitz G",
+      "Huber C",
+      "T\u00fcreci O"
+    ],
+    "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+    "pubdate": "2008 Dec 01",
+    "doi": "10.1158/1078-0432.CCR-08-1547",
+    "abstract": "PURPOSE: Antibody-based cancer therapies have emerged as the most promising therapeutics in oncology. The purpose of this study was to discover novel targets for therapeutic antibodies in solid cancer.\nEXPERIMENTAL DESIGN: We combined data mining and wet-bench experiments to identify strictly gastrocyte lineage-specific cell surface molecules and to validate them as therapeutic antibody targets.\nRESULTS: We identified isoform 2 of the tight junction molecule claudin-18 (CLDN18.2) as a highly selective cell lineage marker. Its expression in normal tissues is strictly confined to differentiated epithelial cells of the gastric mucosa, but it is absent from the gastric stem cell zone. CLDN18.2 is retained on malignant transformation and is expressed in a significant proportion of primary gastric cancers and the metastases thereof. In addition to its orthotopic expression, we found frequent ectopic activation of CLDN18.2 in pancreatic, esophageal, ovarian, and lung tumors, correlating with distinct histologic subtypes. The activation of CLDN18.2 depends on the binding of the transcription factor cyclic AMP-responsive element binding protein to its unmethylated consensus site. Most importantly, we were able to raise monoclonal antibodies that bind to CLDN18.2 but not to its lung-specific splice variant and recognize the antigen on the surface of cancer cells.\nCONCLUSIONS: Its highly restricted expression pattern in normal tissues, its frequent ectopic activation in a diversity of human cancers, and the ability to specifically target this molecule at the cell surface of tumor cells qualify CLDN18.2 as a novel, highly attractive pan-cancer target for the antibody therapy of epithelial tumors."
+  },
+  {
+    "pmid": "31894255",
+    "title": "Precision medicine for human cancers with Notch signaling dysregulation (Review).",
+    "authors": [
+      "Katoh M",
+      "Katoh M"
+    ],
+    "journal": "International journal of molecular medicine",
+    "pubdate": "2020 Feb",
+    "doi": "10.3892/ijmm.2019.4418",
+    "abstract": "NOTCH1, NOTCH2, NOTCH3 and NOTCH4 are transmembrane receptors that transduce juxtacrine signals of the delta\u2011like canonical Notch ligand (DLL)1, DLL3, DLL4, jagged canonical Notch ligand (JAG)1 and JAG2. Canonical Notch signaling activates the transcription of BMI1 proto\u2011oncogene polycomb ring finger, cyclin D1, CD44, cyclin dependent kinase inhibitor 1A, hes family bHLH transcription factor 1, hes related family bHLH transcription factor with YRPW motif 1, MYC, NOTCH3, RE1 silencing transcription factor and transcription factor 7 in a cellular context\u2011dependent manner, while non\u2011canonical Notch signaling activates NF\u2011\u03baB and Rac family small GTPase 1. Notch signaling is aberrantly activated in breast cancer, non\u2011small\u2011cell lung cancer and hematological malignancies, such as T\u2011cell acute lymphoblastic leukemia and diffuse large B\u2011cell lymphoma. However, Notch signaling is inactivated in small\u2011cell lung cancer and squamous cell carcinomas. Loss\u2011of\u2011function NOTCH1 mutations are early events during esophageal tumorigenesis, whereas gain\u2011of\u2011function NOTCH1 mutations are late events during T\u2011cell leukemogenesis and B\u2011cell lymphomagenesis. Notch signaling cascades crosstalk with fibroblast growth factor and WNT signaling cascades in the tumor microenvironment to maintain cancer stem cells and remodel the tumor microenvironment. The Notch signaling network exerts oncogenic and tumor\u2011suppressive effects in a cancer stage\u2011 or (sub)type\u2011dependent manner. Small\u2011molecule \u03b3\u2011secretase inhibitors (AL101, MRK\u2011560, nirogacestat and others) and antibody\u2011based biologics targeting Notch ligands or receptors [ABT\u2011165, AMG 119, rovalpituzumab tesirine (Rova\u2011T) and others] have been developed as investigational drugs. The DLL3\u2011targeting antibody\u2011drug conjugate (ADC) Rova\u2011T, and DLL3\u2011targeting chimeric antigen receptor\u2011modified T\u00a0cells (CAR\u2011Ts), AMG 119, are promising anti\u2011cancer therapeutics, as are other ADCs or CAR\u2011Ts targeting tumor necrosis factor receptor superfamily member\u00a017, CD19, CD22, CD30, CD79B, CD205, Claudin 18.2, fibroblast growth factor receptor (FGFR)2, FGFR3, receptor\u2011type tyrosine\u2011protein kinase FLT3, HER2, hepatocyte growth factor receptor, NECTIN4, inactive tyrosine\u2011protein kinase 7, inactive tyrosine\u2011protein kinase transmembrane receptor ROR1 and tumor\u2011associated calcium signal transducer 2. ADCs and CAR\u2011Ts could alter the therapeutic framework for refractory cancers, especially diffuse\u2011type gastric cancer, ovarian cancer and pancreatic cancer with peritoneal dissemination. Phase\u00a0III clinical trials of Rova\u2011T for patients with small\u2011cell lung cancer and a phase\u00a0III clinical trial of nirogacestat for patients with desmoid tumors are ongoing. Integration of human intelligence, cognitive computing and explainable artificial intelligence is necessary to construct a Notch\u2011related knowledge\u2011base and optimize Notch\u2011targeted therapy for patients with cancer."
+  },
+  {
+    "pmid": "39040881",
+    "title": "Potential diagnostic, prognostic, and predictive biomarkers of gastric cancer.",
+    "authors": [
+      "Mohammed O",
+      "Gizaw ST",
+      "Degef M"
+    ],
+    "journal": "Health science reports",
+    "pubdate": "2024 Jul",
+    "doi": "10.1002/hsr2.2261",
+    "abstract": "BACKGROUND: Gastric cancer (GC), a malignant epithelial tumor, is the fourth leading cause of cancer-related death worldwide. Therapeutic strategies for GC, despite the biggest challenges, can significantly improve survival rates through early detection and effective screening methods.\nAIM: To provide brief information on the necessity of multiple specific diagnostic, prognostic, and predictive markers for GC.\nMETHODS: This review was conducted using a variety of search engines, including PubMed Central, Scopus, Web of Science, Google Scholar, and others.\nRESULTS: Some potential biomarkers that provide essential information include circulating tumor cells (CTCs), DNA methylation, claudin 18.2, fibroblast growth factor receptor 2 (FGFR2), long noncoding RNAs (lncRNAs), cell-free DNA (cfDNA), microRNAs, and serum pepsinogens.\nCONCLUSION: Multiple tumor markers are essential for screening, tumor identification, staging, prognostic assessment, and monitoring recurrence after therapy due to the absence of a single tumor indicator for diagnosing, prognosticating, and predicting GC."
+  },
+  {
+    "pmid": "39025403",
+    "title": "The Clinicopathological and Molecular Characteristics of Endocervical Gastric-Type Adenocarcinoma and the Use of Claudin18.2 as a Potential Therapeutic Target.",
+    "authors": [
+      "Yang J",
+      "Peng Y",
+      "Ding Y",
+      "Liu Y",
+      "Wang Y",
+      "Liu Y",
+      "Liu C"
+    ],
+    "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+    "pubdate": "2024 Oct",
+    "doi": "10.1016/j.modpat.2024.100569",
+    "abstract": "Endocervical gastric-type adenocarcinoma (GAS) is an aggressive type of endocervical mucinous adenocarcinoma characterized as being unrelated to human papillomavirus (HPV) and resistant to chemo/radiotherapy. In this study, we investigated the histology, immunohistochemistry patterns, and molecular characteristics in a large cohort of GAS (n\u00a0= 62). Histologically, the majority of GAS cases exhibited a distinct morphology resembling gastric glands, although 2 exceptional cases exhibited HPV-associated adenocarcinoma morphology while retaining the characteristic histology of GAS at the invasive front. By immunohistochemistry, Claudin18.2 emerged as a highly sensitive and specific marker for GAS. Additionally, the strong expression of Claudin18.2 in patients with GAS indicated the potential of anti-Claudin18.2 therapy in the treatment of GAS. Other immunohistochemistry markers, including Muc6, p16, p53, Pax8, ER, and PR, may provide additional diagnostic clues for GAS. Quantitative methylation analysis revealed that the overexpression of Claudin18.2 in GAS was governed by the hypomethylation of the CLDN18.2 promoter CpG islands. To further elucidate the pathogenic mechanisms of GAS and its relationship with gastric adenocarcinoma, we performed whole exome sequencing on 11 GAS and 9 gastric adenocarcinomas. TP53, CDKN2A, STK11, and TTN emerged as the most frequently mutated genes in GAS. Mutations in these genes primarily affected cell growth, cell cycle regulation, senescence, and apoptosis. Intriguingly, these top mutated genes in GAS were also commonly mutated in gastric and pancreaticobiliary adenocarcinomas. Regarding germline variants, we identified a probably pathogenic variant in SPINK1, a gene linked to hereditary pancreatic cancer syndrome, in one GAS sample. This finding suggests a potential pathogenic link between pancreatic cancers and GAS. Overall, GAS exhibits molecular characteristics that resemble those observed in gastric and pancreaticobiliary adenocarcinomas, thereby lending support to the aggressive nature of GAS compared with HPV-associated adenocarcinoma."
+  },
+  {
+    "pmid": "37453097",
+    "title": "Transcriptomic profile of the porcine oviductal epithelial cells during the peri-conceptional period.",
+    "authors": [
+      "Martyniak M",
+      "Drzewiecka EM",
+      "Zmijewska A",
+      "Franczak A",
+      "Kotwica G"
+    ],
+    "journal": "Journal of physiology and pharmacology : an official journal of the Polish Physiological Society",
+    "pubdate": "2023 Apr",
+    "doi": "10.26402/jpp.2023.2.09",
+    "abstract": "The optimal environment in the oviduct is created by adjusting its ultrastructure and secretory activity to serve the most suitable protection of gametes and to support embryo development. Through gametes/embryo's presence inside the oviduct, the oviductal transcriptomic profile may be altered, and these changes may be caused by DNA methylation. The results of the present study documented that in the epithelial cells of the ampulla and isthmus of the oviducts collected from pigs during the peri-conceptional period, the most differentially expressed genes (DEGs) were down-regulated. Identified DEGs were classified into gene ontology categories as well as annotated into different biological pathways. From evaluated DEGs, genes important for embryo development were selected and the level of DNA methylation was determined. It was documented CLDN18, MUC1, CYP19A3, SOCS1, and ESR1 methylation level have been altered. The presence of embryos in the oviduct changed the transcriptomic profile and the level of DNA methylation in the epithelial cells of ampulla and isthmus during the peri-conceptional period."
+  },
+  {
+    "pmid": "37996637",
+    "title": "Comprehensive Multiomics Analyses Establish the Optimal Prognostic Model for Resectable Gastric Cancer : Prognosis Prediction for Resectable GC.",
+    "authors": [
+      "Guo S",
+      "Wang E",
+      "Wang B",
+      "Xue Y",
+      "Kuang Y",
+      "Liu H"
+    ],
+    "journal": "Annals of surgical oncology",
+    "pubdate": "2024 Mar",
+    "doi": "10.1245/s10434-023-14249-x",
+    "abstract": "BACKGROUND: Prognostic models based on multiomics data may provide better predictive capability than those established at the single-omics level. Here we aimed to establish a prognostic model for resectable gastric cancer (GC) with multiomics information involving mutational, copy number, transcriptional, methylation, and clinicopathological alterations.\nPATIENTS AND METHODS: The mutational, copy number, transcriptional, methylation data of 268, 265, 226, and 252 patients with stages I-III GC were downloaded from the TCGA database, respectively. Alterations from all omics were characterized, and prognostic models were established at the individual omics level and optimized at the multiomics level. All models were validated with a cohort of 99 patients with stages I-III GC.\nRESULTS: TTN, TP53, and MUC16 were among the genes with the highest mutational frequency, while UBR5, ZFHX4, PREX2, and ARID1A exhibited the most prominent copy number variations (CNVs). Upregulated COL10A1, CST1, and HOXC10 and downregulated GAST represented the biggest transcriptional alterations. Aberrant methylation of some well-known genes was revealed, including CLDN18, NDRG4, and SDC2. Many alterations were found to predict the patient prognosis by univariate analysis, while four mutant genes, two CNVs, five transcriptionally altered genes, and seven aberrantly methylated genes were identified as independent risk factors in multivariate analysis. Prognostic models at the single-omics level were established with these alterations, and optimized combination of selected alterations with clinicopathological factors was used to establish a final multiomics model. All single-omics models and the final multiomics model were validated by an independent cohort. The optimal area under the curve (AUC) was 0.73, 0.71, 0.71, and 0.85 for mutational, CNV, transcriptional, and methylation models, respectively. The final multiomics model significantly increased the AUC to 0.92 (P < 0.05).\nCONCLUSIONS: Multiomics model exhibited significantly better capability in predicting the prognosis of resectable GC than single-omics models."
+  },
+  {
+    "pmid": "34090884",
+    "title": "Hybrid Stomach-Intestinal Chromatin States Underlie Human Barrett's Metaplasia.",
+    "authors": [
+      "Singh H",
+      "Ha K",
+      "Hornick JL",
+      "Madha S",
+      "Cejas P",
+      "Jajoo K",
+      "Singh P",
+      "Polak P",
+      "Lee H",
+      "Shivdasani RA"
+    ],
+    "journal": "Gastroenterology",
+    "pubdate": "2021 Sep",
+    "doi": "10.1053/j.gastro.2021.05.057",
+    "abstract": "BACKGROUND & AIMS: Tissue metaplasia is uncommon in adults because established cis-element programs resist rewiring. In Barrett's esophagus, the distal esophageal mucosa acquires a predominantly intestinal character, with notable gastric features, and is predisposed to developing invasive cancers. We sought to understand the chromatin underpinnings of Barrett's metaplasia and why it commonly displays simultaneous gastric and intestinal properties.\nMETHODS: We profiled cis-regulatory elements with active histone modifications in primary human biopsy materials using chromatin immunoprecipitation followed by DNA sequencing. Mutations in Barrett's esophagus were examined in relation to tissue-specific enhancer landscapes using a random forest machine-learning algorithm. We also profiled open chromatin at single-cell resolution in primary Barrett's biopsy specimens using the assay for transposase-accessible chromatin. We used 1- and 2-color immunohistochemistry to examine protein expression of tissue-restricted genes.\nRESULTS: Barrett's esophagus bears epigenome fingerprints of human stomach and intestinal columnar, but not esophageal squamous, epithelia. Mutational patterns were best explained as arising on the epigenome background of active gastric cis-elements, supporting the view that adjoining stomach epithelium is a likely tissue source. Individual cells in Barrett's metaplasia coexpress gastric and intestinal genes, reflecting concomitant chromatin access at enhancers ordinarily restricted to one or the other epithelium. Protein expression of stomach-specific mucins; CLDN18; and a novel gastric marker, ANXA10, showed extensive tissue and subclonal heterogeneity of dual stomach-intestinal cell states.\nCONCLUSIONS: These findings reveal mixed and dynamic tissue-restricted chromatin states and phenotypic heterogeneity in Barrett's esophagus. Pervasive intragland variation argues against stem-cell governance of this phenotype."
+  },
+  {
+    "pmid": "39555091",
+    "title": "Pan-cancer analysis of CLDN18.2 shed new insights on the targeted therapy of upper gastrointestinal tract cancers.",
+    "authors": [
+      "Wu J",
+      "Lu J",
+      "Chen Q",
+      "Chen H",
+      "Zheng Y",
+      "Cheng M"
+    ],
+    "journal": "Frontiers in pharmacology",
+    "pubdate": "2024",
+    "doi": "10.3389/fphar.2024.1494131",
+    "abstract": "BACKGROUND: CLDN18.2 is a widely researched drug target. However, previous research has primarily been based on immunohistochemistry results and focused on gastric cancer.\nMETHODS: To analyze the potential cancer-targeting effect of CLDN18.2 from a multi-omics perspective, this study quantified CLDN18.2 expression in The Cancer Genome Atlas (TCGA) pan-cancer cohort. Thus, the relationships between CLDN18.2 expression and genomic alterations, immune infiltration, and prognosis were analyzed. Additionally, we performed analyses of the differentially expressed genes and enriched pathways between the high- and low-CLDN18.2 expression groups, as well as the corresponding drug sensitivity analyses.\nRESULTS: The results indicated that CLDN18.2 was highly expressed in pancreatic adenocarcinoma (PAAD), stomach adenocarcinoma (STAD), colorectal cancer (CRC), and esophageal carcinoma (ESCA). Moreover, the high- and low-CLDN18.2 expression groups presented significant differences in terms of genomic alterations and immune infiltration, such as the levels of methylation and CD4+ T cell infiltration. Furthermore, high CLDN18.2 expression was significantly associated with poor prognosis in bladder urothelial carcinoma (BLCA), ESCA, and PAAD. In upper gastrointestinal tract cancers (STAD, ESCA, and PAAD), downregulated gene-enriched pathways were associated with cell signaling, whereas upregulated gene-enriched pathways were associated with angiogenesis. Finally, we identified drugs associated with CLDN18.2 expression to which samples with different levels of expression were differentially sensitive.\nCONCLUSION: CLDN18.2 was highly expressed in upper gastrointestinal tract cancers, and its expression had a significant effect on genomic alterations and the tumor microenvironment. Additionally, low CLDN18.2 expression was linked to favorable prognosis. Our study reveals the potential value of CLDN18.2 for tumor prognosis and targeted therapy in various cancers, especially upper gastrointestinal tract cancers."
+  }
+]
