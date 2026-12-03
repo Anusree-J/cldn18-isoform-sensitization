@@ -2,7 +2,7 @@
 
 **Anusree Jayakrishnan**¹
 
-¹Independent Researcher  
+¹Independent Researcher · ORCID: `0009-0003-2373-7849`  
 *Correspondence: jayakrishnananusree@gmail.com*
 
 <div class="abstract-block">
@@ -199,11 +199,19 @@ External human proteogenomic validation queried `paad_cptac_2021` (*n* = 140 tum
 
 ## 5. Data and Code Availability
 
-All scripts, curated compound panels, TCGA and CPTAC tables, UCSC Xena isoform analyses, Tahoe cross-plate replicate audits, and figure-generation code are openly available under the MIT License (`scripts/01`–`scripts/13`; archived at Zenodo DOI `10.5281/zenodo.24771650`). Primary data and models are publicly accessible from AlphaGenome (`deepmind.google/science/alphagenome`), CellGemma (`huggingface.co/google/cellgemma-e4b`, Apache 2.0), Tahoe-100M (`huggingface.co/datasets/tahoebio/Tahoe-100M`, CC0-1.0), TCGA and CPTAC via cBioPortal (`cbioportal.org`), UCSC Xena TOIL (`toil.xenahubs.net`), Ensembl (`ensembl.org`), GTEx (`gtexportal.org`), and ChEMBL (`ebi.ac.uk/chembl`).
+All analysis scripts (`scripts/01`–`scripts/13`), curated compound panels, TCGA and CPTAC tables, UCSC Xena isoform analyses, Tahoe cross-plate replicate audits, and figure-generation code are openly available under the MIT License at `https://github.com/Anusree-J/cldn18-isoform-sensitization` (archived software DOI: `10.5281/zenodo.24771650`). Primary datasets and models are publicly accessible from AlphaGenome (`deepmind.google/science/alphagenome`), CellGemma (`huggingface.co/google/cellgemma-e4b`, Apache 2.0), Tahoe-100M (`huggingface.co/datasets/tahoebio/Tahoe-100M`, CC0-1.0), TCGA and CPTAC via cBioPortal (`cbioportal.org`), UCSC Xena TOIL (`toil.xenahubs.net`), Ensembl (`ensembl.org`), GTEx (`gtexportal.org`), and ChEMBL (`ebi.ac.uk/chembl`).
+
+## 6. Declarations
+
+**Competing Interests:** The author declares no competing financial or non-financial interests.
+
+**Funding:** This work received no external grant or commercial funding.
+
+**Ethics Statement:** All analyses exclusively utilized publicly available, de-identified human multi-omic datasets (TCGA, CPTAC, GTEx) and public cancer cell-line perturbation atlases (Tahoe-100M); no new human participants, identifiable patient information, or animal experiments were involved.
 
 ---
 
-## 6. References
+## 7. References
 
 1. Shitara K, Lordick F, Bang YJ, et al. Zolbetuximab plus mFOLFOX6 in patients with CLDN18.2-positive, HER2-negative, untreated, locally advanced unresectable or metastatic gastric or gastro-oesophageal junction adenocarcinoma (SPOTLIGHT): a multicentre, randomised, double-blind, phase 3 trial. *Lancet*. 2023;401:1655–1668. doi:10.1016/S0140-6736(23)00620-7 (PMID: 37068504).
 2. Shah MA, Shitara K, Ajani JA, et al. Zolbetuximab plus CAPOX in CLDN18.2-positive gastric or gastroesophageal junction adenocarcinoma: the randomized, phase 3 GLOW trial. *Nat Med*. 2023;29:2133–2141. doi:10.1038/s41591-023-02465-7 (PMID: 37524953).
