@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Isoform-Selective Pharmacological Induction of CLDN18.2 in Pancreatic and Gastric Cancer via Cis-Regulatory, Single-Cell, and Human Tumor Modeling"
+message: "If you use this preprint, code, or processed datasets, please cite the Zenodo preprint DOI."
+type: software
+authors:
+  - family-names: "Jayakrishnan"
+    given-names: "Anusree"
+    orcid: "https://orcid.org/0009-0003-2373-7849"
+repository-code: "https://github.com/Anusree-J/cldn18-isoform-sensitization"
+url: "https://doi.org/10.5281/zenodo.24772342"
+license: MIT
+doi: "10.5281/zenodo.24771650"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Jayakrishnan"
+      given-names: "Anusree"
+      orcid: "https://orcid.org/0009-0003-2373-7849"
+  title: "Isoform-Selective Pharmacological Induction of CLDN18.2 in Pancreatic and Gastric Cancer via Cis-Regulatory, Single-Cell, and Human Tumor Modeling"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.24772342"
+  url: "https://doi.org/10.5281/zenodo.24772342"
