@@ -102,11 +102,25 @@ p {
 }
 
 .abstract-block {
-  margin-top: 12pt;
+  margin-top: 11pt;
   margin-bottom: 10pt;
-  font-size: 9.2pt;
-  line-height: 1.38;
+  font-size: 9.0pt;
+  line-height: 1.36;
   color: #0f172a;
+}
+
+.abstract-label {
+  font-family: "STIX Two Text", "Times New Roman", serif;
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 4pt;
+  letter-spacing: 0.01em;
+}
+
+.abstract-label p {
+  margin: 0 0 4pt 0;
+  text-align: left;
 }
 
 .abstract-block p {
